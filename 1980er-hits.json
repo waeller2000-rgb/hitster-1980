@@ -1,0 +1,305 @@
+{
+  "name": "1980er Hits (Startauswahl 1980)",
+  "songs": [
+    {
+      "id": 1,
+      "title": "Call Me",
+      "artist": "Blondie",
+      "year": 1980
+    },
+    {
+      "id": 2,
+      "title": "Another One Bites the Dust",
+      "artist": "Queen",
+      "year": 1980
+    },
+    {
+      "id": 3,
+      "title": "Funkytown",
+      "artist": "Lipps Inc.",
+      "year": 1980
+    },
+    {
+      "id": 4,
+      "title": "Upside Down",
+      "artist": "Diana Ross",
+      "year": 1980
+    },
+    {
+      "id": 5,
+      "title": "Woman in Love",
+      "artist": "Barbra Streisand",
+      "year": 1980
+    },
+    {
+      "id": 6,
+      "title": "The Winner Takes It All",
+      "artist": "ABBA",
+      "year": 1980
+    },
+    {
+      "id": 7,
+      "title": "Super Trouper",
+      "artist": "ABBA",
+      "year": 1980
+    },
+    {
+      "id": 8,
+      "title": "Don't Stand So Close to Me",
+      "artist": "The Police",
+      "year": 1980
+    },
+    {
+      "id": 9,
+      "title": "Ashes to Ashes",
+      "artist": "David Bowie",
+      "year": 1980
+    },
+    {
+      "id": 10,
+      "title": "Fame",
+      "artist": "Irene Cara",
+      "year": 1980
+    },
+    {
+      "id": 11,
+      "title": "Celebration",
+      "artist": "Kool & The Gang",
+      "year": 1980
+    },
+    {
+      "id": 12,
+      "title": "9 to 5",
+      "artist": "Dolly Parton",
+      "year": 1980
+    },
+    {
+      "id": 13,
+      "title": "(Just Like) Starting Over",
+      "artist": "John Lennon",
+      "year": 1980
+    },
+    {
+      "id": 14,
+      "title": "Master Blaster (Jammin')",
+      "artist": "Stevie Wonder",
+      "year": 1980
+    },
+    {
+      "id": 15,
+      "title": "Give Me the Night",
+      "artist": "George Benson",
+      "year": 1980
+    },
+    {
+      "id": 16,
+      "title": "Xanadu",
+      "artist": "Olivia Newton-John & ELO",
+      "year": 1980
+    },
+    {
+      "id": 17,
+      "title": "Emotional Rescue",
+      "artist": "The Rolling Stones",
+      "year": 1980
+    },
+    {
+      "id": 18,
+      "title": "Back in Black",
+      "artist": "AC/DC",
+      "year": 1980
+    },
+    {
+      "id": 19,
+      "title": "You Shook Me All Night Long",
+      "artist": "AC/DC",
+      "year": 1980
+    },
+    {
+      "id": 20,
+      "title": "Hit Me with Your Best Shot",
+      "artist": "Pat Benatar",
+      "year": 1980
+    },
+    {
+      "id": 21,
+      "title": "Coming Up",
+      "artist": "Paul McCartney",
+      "year": 1980
+    },
+    {
+      "id": 22,
+      "title": "It's Still Rock and Roll to Me",
+      "artist": "Billy Joel",
+      "year": 1980
+    },
+    {
+      "id": 23,
+      "title": "Sailing",
+      "artist": "Christopher Cross",
+      "year": 1980
+    },
+    {
+      "id": 24,
+      "title": "Ride Like the Wind",
+      "artist": "Christopher Cross",
+      "year": 1980
+    },
+    {
+      "id": 25,
+      "title": "Going Underground",
+      "artist": "The Jam",
+      "year": 1980
+    },
+    {
+      "id": 26,
+      "title": "Geno",
+      "artist": "Dexys Midnight Runners",
+      "year": 1980
+    },
+    {
+      "id": 27,
+      "title": "Baggy Trousers",
+      "artist": "Madness",
+      "year": 1980
+    },
+    {
+      "id": 28,
+      "title": "De Do Do Do, De Da Da Da",
+      "artist": "The Police",
+      "year": 1980
+    },
+    {
+      "id": 29,
+      "title": "The Tide Is High",
+      "artist": "Blondie",
+      "year": 1980
+    },
+    {
+      "id": 30,
+      "title": "Atomic",
+      "artist": "Blondie",
+      "year": 1980
+    },
+    {
+      "id": 31,
+      "title": "Fade to Grey",
+      "artist": "Visage",
+      "year": 1980
+    },
+    {
+      "id": 32,
+      "title": "Love Will Tear Us Apart",
+      "artist": "Joy Division",
+      "year": 1980
+    },
+    {
+      "id": 33,
+      "title": "I Will Follow",
+      "artist": "U2",
+      "year": 1980
+    },
+    {
+      "id": 34,
+      "title": "Play for Today",
+      "artist": "The Cure",
+      "year": 1980
+    },
+    {
+      "id": 35,
+      "title": "Happy House",
+      "artist": "Siouxsie and the Banshees",
+      "year": 1980
+    },
+    {
+      "id": 36,
+      "title": "Private Idaho",
+      "artist": "The B-52's",
+      "year": 1980
+    },
+    {
+      "id": 37,
+      "title": "The Magnificent Seven",
+      "artist": "The Clash",
+      "year": 1980
+    },
+    {
+      "id": 38,
+      "title": "Talk of the Town",
+      "artist": "The Pretenders",
+      "year": 1980
+    },
+    {
+      "id": 39,
+      "title": "Turning Japanese",
+      "artist": "The Vapors",
+      "year": 1980
+    },
+    {
+      "id": 40,
+      "title": "Echo Beach",
+      "artist": "Martha and the Muffins",
+      "year": 1980
+    },
+    {
+      "id": 41,
+      "title": "Stomp!",
+      "artist": "The Brothers Johnson",
+      "year": 1980
+    },
+    {
+      "id": 42,
+      "title": "Take Your Time (Do It Right)",
+      "artist": "The S.O.S. Band",
+      "year": 1980
+    },
+    {
+      "id": 43,
+      "title": "And the Beat Goes On",
+      "artist": "The Whispers",
+      "year": 1980
+    },
+    {
+      "id": 44,
+      "title": "Everybody's Got to Learn Sometime",
+      "artist": "The Korgis",
+      "year": 1980
+    },
+    {
+      "id": 45,
+      "title": "Passion",
+      "artist": "Rod Stewart",
+      "year": 1980
+    },
+    {
+      "id": 46,
+      "title": "Keep On Loving You",
+      "artist": "REO Speedwagon",
+      "year": 1980
+    },
+    {
+      "id": 47,
+      "title": "All Out of Love",
+      "artist": "Air Supply",
+      "year": 1980
+    },
+    {
+      "id": 48,
+      "title": "He's So Shy",
+      "artist": "The Pointer Sisters",
+      "year": 1980
+    },
+    {
+      "id": 49,
+      "title": "Burn Rubber on Me",
+      "artist": "The Gap Band",
+      "year": 1980
+    },
+    {
+      "id": 50,
+      "title": "Misunderstanding",
+      "artist": "Genesis",
+      "year": 1980
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Punk (Startauswahl)",
+  "songs": [
+    {
+      "id": 1,
+      "title": "New Rose",
+      "artist": "The Damned",
+      "year": 1976
+    },
+    {
+      "id": 2,
+      "title": "Anarchy in the U.K.",
+      "artist": "Sex Pistols",
+      "year": 1976
+    },
+    {
+      "id": 3,
+      "title": "White Riot",
+      "artist": "The Clash",
+      "year": 1977
+    },
+    {
+      "id": 4,
+      "title": "Boredom",
+      "artist": "Buzzcocks",
+      "year": 1977
+    },
+    {
+      "id": 5,
+      "title": "(Get a) Grip (On Yourself)",
+      "artist": "The Stranglers",
+      "year": 1977
+    },
+    {
+      "id": 6,
+      "title": "Marquee Moon",
+      "artist": "Television",
+      "year": 1977
+    },
+    {
+      "id": 7,
+      "title": "In the City",
+      "artist": "The Jam",
+      "year": 1977
+    },
+    {
+      "id": 8,
+      "title": "One Chord Wonders",
+      "artist": "The Adverts",
+      "year": 1977
+    },
+    {
+      "id": 9,
+      "title": "Sheena Is a Punk Rocker",
+      "artist": "Ramones",
+      "year": 1977
+    },
+    {
+      "id": 10,
+      "title": "Oh Bondage Up Yours!",
+      "artist": "X-Ray Spex",
+      "year": 1977
+    },
+    {
+      "id": 11,
+      "title": "Blank Generation",
+      "artist": "Richard Hell & The Voidoids",
+      "year": 1977
+    },
+    {
+      "id": 12,
+      "title": "Psycho Killer",
+      "artist": "Talking Heads",
+      "year": 1977
+    },
+    {
+      "id": 13,
+      "title": "Suspect Device",
+      "artist": "Stiff Little Fingers",
+      "year": 1978
+    },
+    {
+      "id": 14,
+      "title": "If the Kids Are United",
+      "artist": "Sham 69",
+      "year": 1978
+    },
+    {
+      "id": 15,
+      "title": "Hong Kong Garden",
+      "artist": "Siouxsie and the Banshees",
+      "year": 1978
+    },
+    {
+      "id": 16,
+      "title": "Teenage Kicks",
+      "artist": "The Undertones",
+      "year": 1978
+    },
+    {
+      "id": 17,
+      "title": "California Über Alles",
+      "artist": "Dead Kennedys",
+      "year": 1979
+    },
+    {
+      "id": 18,
+      "title": "Babylon's Burning",
+      "artist": "The Ruts",
+      "year": 1979
+    },
+    {
+      "id": 19,
+      "title": "London Calling",
+      "artist": "The Clash",
+      "year": 1979
+    },
+    {
+      "id": 20,
+      "title": "Ever Fallen in Love (With Someone You Shouldn't've)",
+      "artist": "Buzzcocks",
+      "year": 1978
+    }
+  ]
+}

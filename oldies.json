@@ -1,0 +1,125 @@
+{
+  "name": "Oldies (Startauswahl)",
+  "songs": [
+    {
+      "id": 1,
+      "title": "Rock Around the Clock",
+      "artist": "Bill Haley & His Comets",
+      "year": 1954
+    },
+    {
+      "id": 2,
+      "title": "Heartbreak Hotel",
+      "artist": "Elvis Presley",
+      "year": 1956
+    },
+    {
+      "id": 3,
+      "title": "Wake Up Little Susie",
+      "artist": "The Everly Brothers",
+      "year": 1957
+    },
+    {
+      "id": 4,
+      "title": "Johnny B. Goode",
+      "artist": "Chuck Berry",
+      "year": 1958
+    },
+    {
+      "id": 5,
+      "title": "Mack the Knife",
+      "artist": "Bobby Darin",
+      "year": 1959
+    },
+    {
+      "id": 6,
+      "title": "The Twist",
+      "artist": "Chubby Checker",
+      "year": 1960
+    },
+    {
+      "id": 7,
+      "title": "Please Mr. Postman",
+      "artist": "The Marvelettes",
+      "year": 1961
+    },
+    {
+      "id": 8,
+      "title": "Monster Mash",
+      "artist": "Bobby Pickett",
+      "year": 1962
+    },
+    {
+      "id": 9,
+      "title": "Be My Baby",
+      "artist": "The Ronettes",
+      "year": 1963
+    },
+    {
+      "id": 10,
+      "title": "I Want to Hold Your Hand",
+      "artist": "The Beatles",
+      "year": 1964
+    },
+    {
+      "id": 11,
+      "title": "Stop! In the Name of Love",
+      "artist": "The Supremes",
+      "year": 1965
+    },
+    {
+      "id": 12,
+      "title": "Good Vibrations",
+      "artist": "The Beach Boys",
+      "year": 1966
+    },
+    {
+      "id": 13,
+      "title": "Respect",
+      "artist": "Aretha Franklin",
+      "year": 1967
+    },
+    {
+      "id": 14,
+      "title": "Hey Jude",
+      "artist": "The Beatles",
+      "year": 1968
+    },
+    {
+      "id": 15,
+      "title": "Aquarius / Let the Sunshine In",
+      "artist": "The 5th Dimension",
+      "year": 1969
+    },
+    {
+      "id": 16,
+      "title": "Like a Rolling Stone",
+      "artist": "Bob Dylan",
+      "year": 1965
+    },
+    {
+      "id": 17,
+      "title": "Imagine",
+      "artist": "John Lennon",
+      "year": 1971
+    },
+    {
+      "id": 18,
+      "title": "What's Going On",
+      "artist": "Marvin Gaye",
+      "year": 1971
+    },
+    {
+      "id": 19,
+      "title": "Strawberry Fields Forever",
+      "artist": "The Beatles",
+      "year": 1967
+    },
+    {
+      "id": 20,
+      "title": "Dreams",
+      "artist": "Fleetwood Mac",
+      "year": 1977
+    }
+  ]
+}
