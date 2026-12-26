@@ -1,5 +1,5 @@
 {
-  "name": "Punk (Startauswahl)",
+  "name": "Punk",
   "songs": [
     {
       "id": 1,
@@ -120,6 +120,126 @@
       "title": "Ever Fallen in Love (With Someone You Shouldn't've)",
       "artist": "Buzzcocks",
       "year": 1978
+    },
+    {
+      "id": 21,
+      "title": "Blitzkrieg Bop",
+      "artist": "Ramones",
+      "year": 1976
+    },
+    {
+      "id": 22,
+      "title": "I Wanna Be Sedated",
+      "artist": "Ramones",
+      "year": 1978
+    },
+    {
+      "id": 23,
+      "title": "God Save the Queen",
+      "artist": "Sex Pistols",
+      "year": 1977
+    },
+    {
+      "id": 24,
+      "title": "Pretty Vacant",
+      "artist": "Sex Pistols",
+      "year": 1977
+    },
+    {
+      "id": 25,
+      "title": "Rockaway Beach",
+      "artist": "Ramones",
+      "year": 1977
+    },
+    {
+      "id": 26,
+      "title": "What Do I Get?",
+      "artist": "Buzzcocks",
+      "year": 1978
+    },
+    {
+      "id": 27,
+      "title": "Everybody's Happy Nowadays",
+      "artist": "Buzzcocks",
+      "year": 1979
+    },
+    {
+      "id": 28,
+      "title": "Alternative Ulster",
+      "artist": "Stiff Little Fingers",
+      "year": 1978
+    },
+    {
+      "id": 29,
+      "title": "Neat Neat Neat",
+      "artist": "The Damned",
+      "year": 1977
+    },
+    {
+      "id": 30,
+      "title": "Search and Destroy",
+      "artist": "The Stooges",
+      "year": 1973
+    },
+    {
+      "id": 31,
+      "title": "Gloria",
+      "artist": "Patti Smith",
+      "year": 1975
+    },
+    {
+      "id": 32,
+      "title": "See No Evil",
+      "artist": "Television",
+      "year": 1977
+    },
+    {
+      "id": 33,
+      "title": "Uncontrollable Urge",
+      "artist": "Devo",
+      "year": 1978
+    },
+    {
+      "id": 34,
+      "title": "Nervous Breakdown",
+      "artist": "Black Flag",
+      "year": 1979
+    },
+    {
+      "id": 35,
+      "title": "Human Fly",
+      "artist": "The Cramps",
+      "year": 1978
+    },
+    {
+      "id": 36,
+      "title": "Where Eagles Dare",
+      "artist": "Misfits",
+      "year": 1979
+    },
+    {
+      "id": 37,
+      "title": "Attitude",
+      "artist": "Misfits",
+      "year": 1978
+    },
+    {
+      "id": 38,
+      "title": "Chinese Rocks",
+      "artist": "The Heartbreakers",
+      "year": 1977
+    },
+    {
+      "id": 39,
+      "title": "We're Desperate",
+      "artist": "X",
+      "year": 1978
+    },
+    {
+      "id": 40,
+      "title": "Typical Girls",
+      "artist": "The Slits",
+      "year": 1979
     }
   ]
 }

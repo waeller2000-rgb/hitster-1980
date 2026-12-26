@@ -1,5 +1,5 @@
 {
-  "name": "1980er Hits (Startauswahl 1980)",
+  "name": "1980er Hits",
   "songs": [
     {
       "id": 1,
@@ -94,7 +94,7 @@
     {
       "id": 16,
       "title": "Xanadu",
-      "artist": "Olivia Newton-John & ELO",
+      "artist": "Olivia Newton-John & Electric Light Orchestra",
       "year": 1980
     },
     {
@@ -300,6 +300,474 @@
       "title": "Misunderstanding",
       "artist": "Genesis",
       "year": 1980
+    },
+    {
+      "id": 51,
+      "title": "Don't You Want Me",
+      "artist": "The Human League",
+      "year": 1981
+    },
+    {
+      "id": 52,
+      "title": "Tainted Love",
+      "artist": "Soft Cell",
+      "year": 1981
+    },
+    {
+      "id": 53,
+      "title": "In the Air Tonight",
+      "artist": "Phil Collins",
+      "year": 1981
+    },
+    {
+      "id": 54,
+      "title": "Every Little Thing She Does Is Magic",
+      "artist": "The Police",
+      "year": 1981
+    },
+    {
+      "id": 55,
+      "title": "I Can't Go for That (No Can Do)",
+      "artist": "Hall & Oates",
+      "year": 1981
+    },
+    {
+      "id": 56,
+      "title": "Endless Love",
+      "artist": "Diana Ross & Lionel Richie",
+      "year": 1981
+    },
+    {
+      "id": 57,
+      "title": "Start Me Up",
+      "artist": "The Rolling Stones",
+      "year": 1981
+    },
+    {
+      "id": 58,
+      "title": "Woman",
+      "artist": "John Lennon",
+      "year": 1981
+    },
+    {
+      "id": 59,
+      "title": "Eye of the Tiger",
+      "artist": "Survivor",
+      "year": 1982
+    },
+    {
+      "id": 60,
+      "title": "Down Under",
+      "artist": "Men at Work",
+      "year": 1982
+    },
+    {
+      "id": 61,
+      "title": "Ebony and Ivory",
+      "artist": "Paul McCartney & Stevie Wonder",
+      "year": 1982
+    },
+    {
+      "id": 62,
+      "title": "Come On Eileen",
+      "artist": "Dexys Midnight Runners",
+      "year": 1982
+    },
+    {
+      "id": 63,
+      "title": "Do You Really Want to Hurt Me",
+      "artist": "Culture Club",
+      "year": 1982
+    },
+    {
+      "id": 64,
+      "title": "Africa",
+      "artist": "Toto",
+      "year": 1982
+    },
+    {
+      "id": 65,
+      "title": "Abracadabra",
+      "artist": "Steve Miller Band",
+      "year": 1982
+    },
+    {
+      "id": 66,
+      "title": "Hard to Say I'm Sorry",
+      "artist": "Chicago",
+      "year": 1982
+    },
+    {
+      "id": 67,
+      "title": "Mickey",
+      "artist": "Toni Basil",
+      "year": 1982
+    },
+    {
+      "id": 68,
+      "title": "Hungry Like the Wolf",
+      "artist": "Duran Duran",
+      "year": 1982
+    },
+    {
+      "id": 69,
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "year": 1983
+    },
+    {
+      "id": 70,
+      "title": "Beat It",
+      "artist": "Michael Jackson",
+      "year": 1983
+    },
+    {
+      "id": 71,
+      "title": "Sweet Dreams (Are Made of This)",
+      "artist": "Eurythmics",
+      "year": 1983
+    },
+    {
+      "id": 72,
+      "title": "Karma Chameleon",
+      "artist": "Culture Club",
+      "year": 1983
+    },
+    {
+      "id": 73,
+      "title": "Total Eclipse of the Heart",
+      "artist": "Bonnie Tyler",
+      "year": 1983
+    },
+    {
+      "id": 74,
+      "title": "Uptown Girl",
+      "artist": "Billy Joel",
+      "year": 1983
+    },
+    {
+      "id": 75,
+      "title": "True",
+      "artist": "Spandau Ballet",
+      "year": 1983
+    },
+    {
+      "id": 76,
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "year": 1983
+    },
+    {
+      "id": 77,
+      "title": "Girls Just Want to Have Fun",
+      "artist": "Cyndi Lauper",
+      "year": 1983
+    },
+    {
+      "id": 78,
+      "title": "Time After Time",
+      "artist": "Cyndi Lauper",
+      "year": 1983
+    },
+    {
+      "id": 79,
+      "title": "All Night Long (All Night)",
+      "artist": "Lionel Richie",
+      "year": 1983
+    },
+    {
+      "id": 80,
+      "title": "Let's Dance",
+      "artist": "David Bowie",
+      "year": 1983
+    },
+    {
+      "id": 81,
+      "title": "Purple Rain",
+      "artist": "Prince",
+      "year": 1984
+    },
+    {
+      "id": 82,
+      "title": "When Doves Cry",
+      "artist": "Prince",
+      "year": 1984
+    },
+    {
+      "id": 83,
+      "title": "Careless Whisper",
+      "artist": "George Michael",
+      "year": 1984
+    },
+    {
+      "id": 84,
+      "title": "Wake Me Up Before You Go-Go",
+      "artist": "Wham!",
+      "year": 1984
+    },
+    {
+      "id": 85,
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "year": 1984
+    },
+    {
+      "id": 86,
+      "title": "I Just Called to Say I Love You",
+      "artist": "Stevie Wonder",
+      "year": 1984
+    },
+    {
+      "id": 87,
+      "title": "Ghostbusters",
+      "artist": "Ray Parker Jr.",
+      "year": 1984
+    },
+    {
+      "id": 88,
+      "title": "The Reflex",
+      "artist": "Duran Duran",
+      "year": 1984
+    },
+    {
+      "id": 89,
+      "title": "What's Love Got to Do with It",
+      "artist": "Tina Turner",
+      "year": 1984
+    },
+    {
+      "id": 90,
+      "title": "Against All Odds (Take a Look at Me Now)",
+      "artist": "Phil Collins",
+      "year": 1984
+    },
+    {
+      "id": 91,
+      "title": "Take on Me",
+      "artist": "a-ha",
+      "year": 1985
+    },
+    {
+      "id": 92,
+      "title": "Everybody Wants to Rule the World",
+      "artist": "Tears for Fears",
+      "year": 1985
+    },
+    {
+      "id": 93,
+      "title": "Shout",
+      "artist": "Tears for Fears",
+      "year": 1984
+    },
+    {
+      "id": 94,
+      "title": "Money for Nothing",
+      "artist": "Dire Straits",
+      "year": 1985
+    },
+    {
+      "id": 95,
+      "title": "Into the Groove",
+      "artist": "Madonna",
+      "year": 1985
+    },
+    {
+      "id": 96,
+      "title": "Saving All My Love for You",
+      "artist": "Whitney Houston",
+      "year": 1985
+    },
+    {
+      "id": 97,
+      "title": "How Will I Know",
+      "artist": "Whitney Houston",
+      "year": 1985
+    },
+    {
+      "id": 98,
+      "title": "I Want to Know What Love Is",
+      "artist": "Foreigner",
+      "year": 1984
+    },
+    {
+      "id": 99,
+      "title": "The Power of Love",
+      "artist": "Jennifer Rush",
+      "year": 1985
+    },
+    {
+      "id": 100,
+      "title": "Sledgehammer",
+      "artist": "Peter Gabriel",
+      "year": 1986
+    },
+    {
+      "id": 101,
+      "title": "Papa Don't Preach",
+      "artist": "Madonna",
+      "year": 1986
+    },
+    {
+      "id": 102,
+      "title": "True Blue",
+      "artist": "Madonna",
+      "year": 1986
+    },
+    {
+      "id": 103,
+      "title": "Open Your Heart",
+      "artist": "Madonna",
+      "year": 1986
+    },
+    {
+      "id": 104,
+      "title": "The Final Countdown",
+      "artist": "Europe",
+      "year": 1986
+    },
+    {
+      "id": 105,
+      "title": "Livin' on a Prayer",
+      "artist": "Bon Jovi",
+      "year": 1986
+    },
+    {
+      "id": 106,
+      "title": "You Keep Me Hangin' On",
+      "artist": "Kim Wilde",
+      "year": 1986
+    },
+    {
+      "id": 107,
+      "title": "Rock Me Amadeus",
+      "artist": "Falco",
+      "year": 1986
+    },
+    {
+      "id": 108,
+      "title": "Never Gonna Give You Up",
+      "artist": "Rick Astley",
+      "year": 1987
+    },
+    {
+      "id": 109,
+      "title": "I Wanna Dance with Somebody (Who Loves Me)",
+      "artist": "Whitney Houston",
+      "year": 1987
+    },
+    {
+      "id": 110,
+      "title": "The Way You Make Me Feel",
+      "artist": "Michael Jackson",
+      "year": 1987
+    },
+    {
+      "id": 111,
+      "title": "Bad",
+      "artist": "Michael Jackson",
+      "year": 1987
+    },
+    {
+      "id": 112,
+      "title": "With or Without You",
+      "artist": "U2",
+      "year": 1987
+    },
+    {
+      "id": 113,
+      "title": "La Bamba",
+      "artist": "Los Lobos",
+      "year": 1987
+    },
+    {
+      "id": 114,
+      "title": "Heaven Is a Place on Earth",
+      "artist": "Belinda Carlisle",
+      "year": 1987
+    },
+    {
+      "id": 115,
+      "title": "Got My Mind Set on You",
+      "artist": "George Harrison",
+      "year": 1987
+    },
+    {
+      "id": 116,
+      "title": "Faith",
+      "artist": "George Michael",
+      "year": 1987
+    },
+    {
+      "id": 117,
+      "title": "Together Forever",
+      "artist": "Rick Astley",
+      "year": 1988
+    },
+    {
+      "id": 118,
+      "title": "One Moment in Time",
+      "artist": "Whitney Houston",
+      "year": 1988
+    },
+    {
+      "id": 119,
+      "title": "Smooth Criminal",
+      "artist": "Michael Jackson",
+      "year": 1988
+    },
+    {
+      "id": 120,
+      "title": "A Groovy Kind of Love",
+      "artist": "Phil Collins",
+      "year": 1988
+    },
+    {
+      "id": 121,
+      "title": "Girl You Know It's True",
+      "artist": "Milli Vanilli",
+      "year": 1988
+    },
+    {
+      "id": 122,
+      "title": "Like a Prayer",
+      "artist": "Madonna",
+      "year": 1989
+    },
+    {
+      "id": 123,
+      "title": "Eternal Flame",
+      "artist": "The Bangles",
+      "year": 1989
+    },
+    {
+      "id": 124,
+      "title": "Another Day in Paradise",
+      "artist": "Phil Collins",
+      "year": 1989
+    },
+    {
+      "id": 125,
+      "title": "Right Here Waiting",
+      "artist": "Richard Marx",
+      "year": 1989
+    },
+    {
+      "id": 126,
+      "title": "The Living Years",
+      "artist": "Mike + the Mechanics",
+      "year": 1989
+    },
+    {
+      "id": 127,
+      "title": "Love Shack",
+      "artist": "The B-52's",
+      "year": 1989
+    },
+    {
+      "id": 128,
+      "title": "Back to Life (However Do You Want Me)",
+      "artist": "Soul II Soul",
+      "year": 1989
     }
   ]
 }

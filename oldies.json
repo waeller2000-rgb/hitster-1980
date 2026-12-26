@@ -1,5 +1,5 @@
 {
-  "name": "Oldies (Startauswahl)",
+  "name": "Oldies",
   "songs": [
     {
       "id": 1,
@@ -59,7 +59,7 @@
       "id": 10,
       "title": "I Want to Hold Your Hand",
       "artist": "The Beatles",
-      "year": 1964
+      "year": 1963
     },
     {
       "id": 11,
@@ -120,6 +120,246 @@
       "title": "Dreams",
       "artist": "Fleetwood Mac",
       "year": 1977
+    },
+    {
+      "id": 21,
+      "title": "Rhythm of the Rain",
+      "artist": "The Cascades",
+      "year": 1963
+    },
+    {
+      "id": 22,
+      "title": "Everybody's Somebody's Fool",
+      "artist": "Connie Francis",
+      "year": 1960
+    },
+    {
+      "id": 23,
+      "title": "Downtown",
+      "artist": "Petula Clark",
+      "year": 1964
+    },
+    {
+      "id": 24,
+      "title": "Where Did Our Love Go",
+      "artist": "The Supremes",
+      "year": 1964
+    },
+    {
+      "id": 25,
+      "title": "It's My Party",
+      "artist": "Lesley Gore",
+      "year": 1963
+    },
+    {
+      "id": 26,
+      "title": "Yellow Submarine",
+      "artist": "The Beatles",
+      "year": 1966
+    },
+    {
+      "id": 27,
+      "title": "Sunshine Superman",
+      "artist": "Donovan",
+      "year": 1966
+    },
+    {
+      "id": 28,
+      "title": "Wild Thing",
+      "artist": "The Troggs",
+      "year": 1966
+    },
+    {
+      "id": 29,
+      "title": "Ruby Tuesday",
+      "artist": "The Rolling Stones",
+      "year": 1967
+    },
+    {
+      "id": 30,
+      "title": "You Can't Hurry Love",
+      "artist": "The Supremes",
+      "year": 1966
+    },
+    {
+      "id": 31,
+      "title": "Will You Love Me Tomorrow?",
+      "artist": "The Shirelles",
+      "year": 1960
+    },
+    {
+      "id": 32,
+      "title": "Travelin' Man",
+      "artist": "Ricky Nelson",
+      "year": 1961
+    },
+    {
+      "id": 33,
+      "title": "The Game of Love",
+      "artist": "Wayne Fontana",
+      "year": 1965
+    },
+    {
+      "id": 34,
+      "title": "Bad Moon Rising",
+      "artist": "Creedence Clearwater Revival",
+      "year": 1969
+    },
+    {
+      "id": 35,
+      "title": "(Sittin' on) The Dock of the Bay",
+      "artist": "Otis Redding",
+      "year": 1968
+    },
+    {
+      "id": 36,
+      "title": "King of the Road",
+      "artist": "Roger Miller",
+      "year": 1965
+    },
+    {
+      "id": 37,
+      "title": "The House of the Rising Sun",
+      "artist": "The Animals",
+      "year": 1964
+    },
+    {
+      "id": 38,
+      "title": "Do Wah Diddy Diddy",
+      "artist": "Manfred Mann",
+      "year": 1964
+    },
+    {
+      "id": 39,
+      "title": "A Hard Day's Night",
+      "artist": "The Beatles",
+      "year": 1964
+    },
+    {
+      "id": 40,
+      "title": "Can't Buy Me Love",
+      "artist": "The Beatles",
+      "year": 1964
+    },
+    {
+      "id": 41,
+      "title": "Oh, Pretty Woman",
+      "artist": "Roy Orbison",
+      "year": 1964
+    },
+    {
+      "id": 42,
+      "title": "Only the Lonely (Know How I Feel)",
+      "artist": "Roy Orbison",
+      "year": 1960
+    },
+    {
+      "id": 43,
+      "title": "Paperback Writer",
+      "artist": "The Beatles",
+      "year": 1966
+    },
+    {
+      "id": 44,
+      "title": "Paint It Black",
+      "artist": "The Rolling Stones",
+      "year": 1966
+    },
+    {
+      "id": 45,
+      "title": "These Boots Are Made for Walkin'",
+      "artist": "Nancy Sinatra",
+      "year": 1966
+    },
+    {
+      "id": 46,
+      "title": "Penny Lane",
+      "artist": "The Beatles",
+      "year": 1967
+    },
+    {
+      "id": 47,
+      "title": "Suspicious Minds",
+      "artist": "Elvis Presley",
+      "year": 1969
+    },
+    {
+      "id": 48,
+      "title": "I'm a Believer",
+      "artist": "The Monkees",
+      "year": 1966
+    },
+    {
+      "id": 49,
+      "title": "Can't Help Falling in Love",
+      "artist": "Elvis Presley",
+      "year": 1961
+    },
+    {
+      "id": 50,
+      "title": "Ticket to Ride",
+      "artist": "The Beatles",
+      "year": 1965
+    },
+    {
+      "id": 51,
+      "title": "Mr. Tambourine Man",
+      "artist": "The Byrds",
+      "year": 1965
+    },
+    {
+      "id": 52,
+      "title": "Help!",
+      "artist": "The Beatles",
+      "year": 1965
+    },
+    {
+      "id": 53,
+      "title": "We Can Work It Out",
+      "artist": "The Beatles",
+      "year": 1965
+    },
+    {
+      "id": 54,
+      "title": "Return to Sender",
+      "artist": "Elvis Presley",
+      "year": 1962
+    },
+    {
+      "id": 55,
+      "title": "I Heard It Through the Grapevine",
+      "artist": "Marvin Gaye",
+      "year": 1968
+    },
+    {
+      "id": 56,
+      "title": "Sugar, Sugar",
+      "artist": "The Archies",
+      "year": 1969
+    },
+    {
+      "id": 57,
+      "title": "Honky Tonk Women",
+      "artist": "The Rolling Stones",
+      "year": 1969
+    },
+    {
+      "id": 58,
+      "title": "Get Back",
+      "artist": "The Beatles",
+      "year": 1969
+    },
+    {
+      "id": 59,
+      "title": "The Sound of Silence",
+      "artist": "Simon & Garfunkel",
+      "year": 1965
+    },
+    {
+      "id": 60,
+      "title": "My Girl",
+      "artist": "The Temptations",
+      "year": 1964
     }
   ]
 }
