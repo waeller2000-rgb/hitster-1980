@@ -1,0 +1,4505 @@
+{
+  "name": "Platinum",
+  "songs": [
+    {
+      "number": 1,
+      "artist": "Vanessa Williams",
+      "title": "Colors Of The Wind",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=IsVqO83OYow",
+      "youtube_id": "IsVqO83OYow",
+      "youtube_title": "Vanessa Williams - Colors Of The Wind HD"
+    },
+    {
+      "number": 2,
+      "artist": "GAYLE",
+      "title": "abcdefu",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=NaFd8ucHLuo",
+      "youtube_id": "NaFd8ucHLuo",
+      "youtube_title": "GAYLE - abcdefu (Official Music Video)"
+    },
+    {
+      "number": 3,
+      "artist": "JoJo",
+      "title": "Leave (Get Out)",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=PLhphe6dC60",
+      "youtube_id": "PLhphe6dC60",
+      "youtube_title": "JoJo - Leave (Get Out) (Original Video)"
+    },
+    {
+      "number": 4,
+      "artist": "Lady Gaga",
+      "title": "Shallow",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=BpIf43m2ZQI",
+      "youtube_id": "BpIf43m2ZQI",
+      "youtube_title": "Shallow (Radio Edit)"
+    },
+    {
+      "number": 5,
+      "artist": "Bill Haley & His Comets",
+      "title": "(We're Gonna) Rock Around The Clock",
+      "year": 1954,
+      "youtube_url": "https://www.youtube.com/watch?v=_hXxX7ymRJc",
+      "youtube_id": "_hXxX7ymRJc",
+      "youtube_title": "Bill Haley & His Comets - Rock Around The Clock [Official Music Video]"
+    },
+    {
+      "number": 6,
+      "artist": "Frank Sinatra",
+      "title": "Theme From New York, New York",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=TK0Vdb1RUCk",
+      "youtube_id": "TK0Vdb1RUCk",
+      "youtube_title": "Frank Sinatra - New York; New York (Live At Budokan Hall; Tokyo; 1985)"
+    },
+    {
+      "number": 7,
+      "artist": "Jackie Wilson",
+      "title": "(Your Love Keeps Lifting Me) Higher & Higher",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=0GaKMeX7t3c",
+      "youtube_id": "0GaKMeX7t3c",
+      "youtube_title": "(Your Love Keeps Lifting Me) Higher and Higher - Jackie Wilson - Fred Astaire an"
+    },
+    {
+      "number": 8,
+      "artist": "Avril Lavigne",
+      "title": "Sk8er Boi",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=TIy3n2b7V9k",
+      "youtube_id": "TIy3n2b7V9k",
+      "youtube_title": "Avril Lavigne - Sk8er Boi (Official Video)"
+    },
+    {
+      "number": 9,
+      "artist": "Keri Hilson",
+      "title": "Knock You Down",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=p_RqWocthcc",
+      "youtube_id": "p_RqWocthcc",
+      "youtube_title": "Keri Hilson - Knock You Down (Official Music Video) ft. Kanye West; Ne-Yo"
+    },
+    {
+      "number": 10,
+      "artist": "Gloria Estefan",
+      "title": "Can't Stay Away from You",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=DYweHGwASKU",
+      "youtube_id": "DYweHGwASKU",
+      "youtube_title": "Gloria Estefan - Can't Stay Away From You (Official Video)"
+    },
+    {
+      "number": 11,
+      "artist": "Guns N' Roses",
+      "title": "Sweet Child O' Mine",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=1w7OgIMMRc4",
+      "youtube_id": "1w7OgIMMRc4",
+      "youtube_title": "Guns N' Roses - Sweet Child O' Mine (Official Music Video)"
+    },
+    {
+      "number": 12,
+      "artist": "Vanessa Carlton",
+      "title": "A Thousand Miles",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=z04o40nPQMU",
+      "youtube_id": "z04o40nPQMU",
+      "youtube_title": "Vanessa Carlton - A Thousand Miles (Lyrics)"
+    },
+    {
+      "number": 13,
+      "artist": "Sam & Dave",
+      "title": "Soul Man",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=S_OX2HwWy-o",
+      "youtube_id": "S_OX2HwWy-o",
+      "youtube_title": "Sam & Dave - Soul Man (Official Audio)"
+    },
+    {
+      "number": 14,
+      "artist": "The Shangri-Las",
+      "title": "Leader Of The Pack",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=y9dX41uChIg",
+      "youtube_id": "y9dX41uChIg",
+      "youtube_title": "NEW * Leader Of The Pack - The Shangri-Las {Stereo} 1964"
+    },
+    {
+      "number": 15,
+      "artist": "Stacie Orrico",
+      "title": "Stuck",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=gF-Rke2sLPY",
+      "youtube_id": "gF-Rke2sLPY",
+      "youtube_title": "Stacie Orrico - Stuck (Official Video) [HD]"
+    },
+    {
+      "number": 16,
+      "artist": "The Pussycat Dolls",
+      "title": "Stickwitu",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=K1uNjmxJQUo",
+      "youtube_id": "K1uNjmxJQUo",
+      "youtube_title": "The Pussycat Dolls - Stickwitu (Official Music Video) ft. Avant"
+    },
+    {
+      "number": 17,
+      "artist": "Deep Purple",
+      "title": "Child in Time",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=4wAPTsjhrjM",
+      "youtube_id": "4wAPTsjhrjM",
+      "youtube_title": "Deep Purple - Child in Time (Official Video) [HQ]"
+    },
+    {
+      "number": 18,
+      "artist": "Fine Young Cannibals",
+      "title": "She Drives Me Crazy",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=UtvmTu4zAMg",
+      "youtube_id": "UtvmTu4zAMg",
+      "youtube_title": "Fine Young Cannibals - She Drives Me Crazy (Official Video)"
+    },
+    {
+      "number": 19,
+      "artist": "Dionne Warwick",
+      "title": "Do You Know the Way to San Jose",
+      "year": 1968,
+      "youtube_url": "https://www.youtube.com/watch?v=5zA4w5TYztc",
+      "youtube_id": "5zA4w5TYztc",
+      "youtube_title": "Do You Know the Way to San Jose?"
+    },
+    {
+      "number": 20,
+      "artist": "Sheena Easton",
+      "title": "For Your Eyes Only",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=itAEnpJsbx8",
+      "youtube_id": "itAEnpJsbx8",
+      "youtube_title": "Sheena Easton - For Your Eyes Only (Official Music Video) 1981"
+    },
+    {
+      "number": 21,
+      "artist": "Red Hot Chili Peppers",
+      "title": "Snow (Hey Oh)",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=yuFI5KSPAt4",
+      "youtube_id": "yuFI5KSPAt4",
+      "youtube_title": "Red Hot Chili Peppers - Snow (Hey Oh) (Official Music Video)"
+    },
+    {
+      "number": 22,
+      "artist": "Lil Nas X",
+      "title": "Old Town Road",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=loSuMqwQA38",
+      "youtube_id": "loSuMqwQA38",
+      "youtube_title": "Lil Nas X & Billy Ray Cyrus feat. Young Thug & Mason Ramsey - Old Town Road (Rem"
+    },
+    {
+      "number": 23,
+      "artist": "Diana Ross",
+      "title": "My Old Piano",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=2ykMkMrBaf8",
+      "youtube_id": "2ykMkMrBaf8",
+      "youtube_title": "Diana Ross - My Old Piano (Official Video)"
+    },
+    {
+      "number": 24,
+      "artist": "Journey",
+      "title": "Don't Stop Believin'",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=VcjzHMhBtf0",
+      "youtube_id": "VcjzHMhBtf0",
+      "youtube_title": "Journey - Don't Stop Believin' (Live 1981: Escape Tour -[NO-BREAK SPACE]2022 HD "
+    },
+    {
+      "number": 25,
+      "artist": "Sam Smith",
+      "title": "Stay With Me",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=pB-5XG-DbAA",
+      "youtube_id": "pB-5XG-DbAA",
+      "youtube_title": "Sam Smith - Stay With Me (Official Music Video)"
+    },
+    {
+      "number": 26,
+      "artist": "David Bowie",
+      "title": "Let's Dance",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=VbD_kBJc_gI",
+      "youtube_id": "VbD_kBJc_gI",
+      "youtube_title": "David Bowie - Let's Dance (Official Video) [HD]"
+    },
+    {
+      "number": 27,
+      "artist": "Gladys Knight",
+      "title": "Licence To Kill",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=v6Mzz9mLcsg",
+      "youtube_id": "v6Mzz9mLcsg",
+      "youtube_title": "Gladys Knight ~ Licence To Kill (Official Music Video) HD"
+    },
+    {
+      "number": 28,
+      "artist": "Ritchie Valens",
+      "title": "La Bamba",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=BycLmWI97Nc",
+      "youtube_id": "BycLmWI97Nc",
+      "youtube_title": "La Bamba"
+    },
+    {
+      "number": 29,
+      "artist": "P!nk",
+      "title": "What About Us",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=ClU3fctbGls",
+      "youtube_id": "ClU3fctbGls",
+      "youtube_title": "P!NK - What About Us (Official Video)"
+    },
+    {
+      "number": 30,
+      "artist": "Johnny Cash",
+      "title": "Ring of Fire",
+      "year": 1963,
+      "youtube_url": "https://www.youtube.com/watch?v=1WaV2x8GXj0",
+      "youtube_id": "1WaV2x8GXj0",
+      "youtube_title": "Ring of Fire"
+    },
+    {
+      "number": 31,
+      "artist": "Janet Jackson",
+      "title": "All For You",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=J551f-TyqjY",
+      "youtube_id": "J551f-TyqjY",
+      "youtube_title": "Janet Jackson - All For You"
+    },
+    {
+      "number": 32,
+      "artist": "Lorde",
+      "title": "Royals",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=nlcIKh6sBtc",
+      "youtube_id": "nlcIKh6sBtc",
+      "youtube_title": "Lorde - Royals (US Version)"
+    },
+    {
+      "number": 33,
+      "artist": "Michael Jackson",
+      "title": "Billie Jean",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=Kr4EQDVETuA",
+      "youtube_id": "Kr4EQDVETuA",
+      "youtube_title": "Billie Jean"
+    },
+    {
+      "number": 34,
+      "artist": "TOTO",
+      "title": "Africa",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=FTQbiNvZqaY",
+      "youtube_id": "FTQbiNvZqaY",
+      "youtube_title": "Toto - Africa (Official HD Video)"
+    },
+    {
+      "number": 35,
+      "artist": "Jerry Lee Lewis",
+      "title": "Whole Lotta Shakin' Going On",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=GN8VV8CHnrk",
+      "youtube_id": "GN8VV8CHnrk",
+      "youtube_title": "Whole Lotta Shakin' Goin' On"
+    },
+    {
+      "number": 36,
+      "artist": "Little Richard",
+      "title": "Tutti Frutti",
+      "year": 1955,
+      "youtube_url": "https://www.youtube.com/watch?v=ivhauEr3KxU",
+      "youtube_id": "ivhauEr3KxU",
+      "youtube_title": "Little Richard - Tutti Frutti (Official Lyric Video)"
+    },
+    {
+      "number": 37,
+      "artist": "Ultravox",
+      "title": "Vienna",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=xJeWySiuq1I",
+      "youtube_id": "xJeWySiuq1I",
+      "youtube_title": "Ultravox - Vienna (Official Music Video)"
+    },
+    {
+      "number": 38,
+      "artist": "Lionel Richie",
+      "title": "Hello",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=mHONNcZbwDY",
+      "youtube_id": "mHONNcZbwDY",
+      "youtube_title": "Lionel Richie - Hello (Official Music Video)"
+    },
+    {
+      "number": 39,
+      "artist": "ROSÉ",
+      "title": "APT.",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=ekr2nIex040",
+      "youtube_id": "ekr2nIex040",
+      "youtube_title": "ROSE[COMBINING ACUTE ACCENT] & Bruno Mars - APT. (Official Music Video)"
+    },
+    {
+      "number": 40,
+      "artist": "Sheppard",
+      "title": "Die Young",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=7ikKAN42JU0",
+      "youtube_id": "7ikKAN42JU0",
+      "youtube_title": "Sheppard - Die Young (Official Music Video)"
+    },
+    {
+      "number": 41,
+      "artist": "Blu Cantrell",
+      "title": "Hit 'Em Up Style (Oops!)",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=LMOKlXfXn50",
+      "youtube_id": "LMOKlXfXn50",
+      "youtube_title": "Blu Cantrell - Hit 'Em Up Style (Oops!) (Official Video)"
+    },
+    {
+      "number": 42,
+      "artist": "Carly Rae Jepsen",
+      "title": "Call Me Maybe",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=fWNaR-rxAic",
+      "youtube_id": "fWNaR-rxAic",
+      "youtube_title": "Carly Rae Jepsen - Call Me Maybe"
+    },
+    {
+      "number": 43,
+      "artist": "Bob Marley & The Wailers",
+      "title": "No Woman No Cry",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=pHlSE9j5FGY",
+      "youtube_id": "pHlSE9j5FGY",
+      "youtube_title": "Bob Marley - No Women No Cry (Original)"
+    },
+    {
+      "number": 44,
+      "artist": "Niall Horan",
+      "title": "Slow Hands",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=nBmNcLBaPUE",
+      "youtube_id": "nBmNcLBaPUE",
+      "youtube_title": "Niall Horan - Slow Hands (Official Lyric Video)"
+    },
+    {
+      "number": 45,
+      "artist": "Jason Mraz",
+      "title": "I'm Yours",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=J2TKTLOwjeg",
+      "youtube_id": "J2TKTLOwjeg",
+      "youtube_title": "JASON MRAZ - I'm Yours (Lyrics Video) \"Well open up your mind and see like me\""
+    },
+    {
+      "number": 46,
+      "artist": "Simon & Garfunkel",
+      "title": "Bridge Over Troubled Water",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=4G-YQA_bsOU",
+      "youtube_id": "4G-YQA_bsOU",
+      "youtube_title": "Simon & Garfunkel - Bridge Over Troubled Water (Audio)"
+    },
+    {
+      "number": 47,
+      "artist": "Bill Withers",
+      "title": "Ain't No Sunshine",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=YuKfiH0Scao",
+      "youtube_id": "YuKfiH0Scao",
+      "youtube_title": "Bill Withers - Ain't No Sunshine (Official Audio)"
+    },
+    {
+      "number": 48,
+      "artist": "Train",
+      "title": "Hey, Soul Sister",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=kVpv8-5XWOI",
+      "youtube_id": "kVpv8-5XWOI",
+      "youtube_title": "Train - Hey, Soul Sister (Official Video)"
+    },
+    {
+      "number": 49,
+      "artist": "Coolio",
+      "title": "Gangsta's Paradise",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=Tw0_qHNRAEA",
+      "youtube_id": "Tw0_qHNRAEA",
+      "youtube_title": "Gangsta's Paradise"
+    },
+    {
+      "number": 50,
+      "artist": "Jessie J",
+      "title": "Price Tag",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=wukKxuxKZMU",
+      "youtube_id": "wukKxuxKZMU",
+      "youtube_title": "Price Tag - Jessie J (Lyrics) 🎵"
+    },
+    {
+      "number": 51,
+      "artist": "The Platters",
+      "title": "The Great Pretender",
+      "year": 1955,
+      "youtube_url": "https://www.youtube.com/watch?v=RBj2HN2uuNA",
+      "youtube_id": "RBj2HN2uuNA",
+      "youtube_title": "The Platters - The Great Pretender (1959) 4K"
+    },
+    {
+      "number": 52,
+      "artist": "Brenda Lee",
+      "title": "Sweet Nothin's",
+      "year": 1959,
+      "youtube_url": "https://www.youtube.com/watch?v=SIQTssuCS1s",
+      "youtube_id": "SIQTssuCS1s",
+      "youtube_title": "Brenda Lee - Sweet Nothin's (1959)"
+    },
+    {
+      "number": 53,
+      "artist": "Paul Johnson",
+      "title": "Get Get Down",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=3YZLI26HYo8",
+      "youtube_id": "3YZLI26HYo8",
+      "youtube_title": "Paul Johnson - Get Get Down (Official music video)"
+    },
+    {
+      "number": 54,
+      "artist": "Feargal Sharkey",
+      "title": "A Good Heart",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=jjL_tpjv5yA",
+      "youtube_id": "jjL_tpjv5yA",
+      "youtube_title": "Feargal Sharkey - A Good Heart (Official Video); Full HD (Digitally Remastered a"
+    },
+    {
+      "number": 55,
+      "artist": "Bob Dylan",
+      "title": "Hurricane",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=bpZvg_FjL3Q",
+      "youtube_id": "bpZvg_FjL3Q",
+      "youtube_title": "Bob Dylan - Hurricane (Official Audio)"
+    },
+    {
+      "number": 56,
+      "artist": "Dolly Parton",
+      "title": "Jolene",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=Ixrje2rXLMA",
+      "youtube_id": "Ixrje2rXLMA",
+      "youtube_title": "Dolly Parton - Jolene (Audio)"
+    },
+    {
+      "number": 57,
+      "artist": "Christina Aguilera",
+      "title": "Come on over Baby (All I Want Is You)",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=0RQDIJ2CvbA",
+      "youtube_id": "0RQDIJ2CvbA",
+      "youtube_title": "Christina Aguilera - Come On Over (All I Want Is You) (Official Video)"
+    },
+    {
+      "number": 58,
+      "artist": "Sean Kingston",
+      "title": "Beautiful Girls",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=v7EgkZnYRZE",
+      "youtube_id": "v7EgkZnYRZE",
+      "youtube_title": "Beautiful Girls (Radio Edit)"
+    },
+    {
+      "number": 59,
+      "artist": "Jennifer Paige",
+      "title": "Crush",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=EIhSnaqou0I",
+      "youtube_id": "EIhSnaqou0I",
+      "youtube_title": "JENNIFER PAIGE 'CRUSH' - Original Version (Official Video) HQ"
+    },
+    {
+      "number": 60,
+      "artist": "Mariah Carey",
+      "title": "Hero",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=0IA3ZvCkRkQ",
+      "youtube_id": "0IA3ZvCkRkQ",
+      "youtube_title": "Mariah Carey - Hero (Official HD Video)"
+    },
+    {
+      "number": 61,
+      "artist": "Nicole",
+      "title": "Ein bisschen Frieden",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=9CGM_kb03rw",
+      "youtube_id": "9CGM_kb03rw",
+      "youtube_title": "Nicole - Ein bisschen Frieden (Lyric Video)"
+    },
+    {
+      "number": 62,
+      "artist": "Cheryl",
+      "title": "Fight For This Love",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=4umc87T5UMs",
+      "youtube_id": "4umc87T5UMs",
+      "youtube_title": "Cheryl Cole - Fight For This Love"
+    },
+    {
+      "number": 63,
+      "artist": "Marvin Gaye",
+      "title": "It Takes Two",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=imHJc7qrpcA",
+      "youtube_id": "imHJc7qrpcA",
+      "youtube_title": "1966 - Marvin Gaye & Kim Weston - It Takes Two"
+    },
+    {
+      "number": 64,
+      "artist": "The Drifters",
+      "title": "Under the Boardwalk",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=yKmKezVBdOQ",
+      "youtube_id": "yKmKezVBdOQ",
+      "youtube_title": "The Drifters - Under The Boardwalk  (Official Video) Re-Mastered"
+    },
+    {
+      "number": 65,
+      "artist": "Fats Domino",
+      "title": "Blueberry Hill",
+      "year": 1956,
+      "youtube_url": "https://www.youtube.com/watch?v=N0mxBFlgaS4",
+      "youtube_id": "N0mxBFlgaS4",
+      "youtube_title": "Fats Domino: Blueberry Hill - Single Version (1956)"
+    },
+    {
+      "number": 66,
+      "artist": "Elvis Presley",
+      "title": "Heartbreak Hotel",
+      "year": 1956,
+      "youtube_url": "https://www.youtube.com/watch?v=WT7gcUEX_Dc",
+      "youtube_id": "WT7gcUEX_Dc",
+      "youtube_title": "Elvis Presley - Heartbreak Hotel (Official Lyric Video)"
+    },
+    {
+      "number": 67,
+      "artist": "Nina Simone",
+      "title": "My Baby Just Cares for Me",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=u5wj0iWyjhk",
+      "youtube_id": "u5wj0iWyjhk",
+      "youtube_title": "My Baby Just Cares for Me"
+    },
+    {
+      "number": 68,
+      "artist": "Maxi Priest",
+      "title": "Close To You",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=MbcPSXkRVgQ",
+      "youtube_id": "MbcPSXkRVgQ",
+      "youtube_title": "Maxi Priest - Close To You"
+    },
+    {
+      "number": 69,
+      "artist": "Milli Vanilli",
+      "title": "Girl I'm Gonna Miss You",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=QLMUf1IN24c",
+      "youtube_id": "QLMUf1IN24c",
+      "youtube_title": "Milli Vanilli - Girl I'm Gonna Miss You"
+    },
+    {
+      "number": 70,
+      "artist": "Daryl Hall & John Oates",
+      "title": "Rich Girl",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=AmHE65RAkSY",
+      "youtube_id": "AmHE65RAkSY",
+      "youtube_title": "Daryl Hall & John Oates - Rich Girl (Official Audio)"
+    },
+    {
+      "number": 71,
+      "artist": "Dana",
+      "title": "All Kinds of Everything",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=R58EEjNqmw8",
+      "youtube_id": "R58EEjNqmw8",
+      "youtube_title": "All Kinds Of Everything"
+    },
+    {
+      "number": 72,
+      "artist": "Wamdue Project",
+      "title": "King of My Castle",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=DXSyQjppqG0",
+      "youtube_id": "DXSyQjppqG0",
+      "youtube_title": "Wamdue Project - King of My Castle (Official HD Video)"
+    },
+    {
+      "number": 73,
+      "artist": "Kelly Clarkson",
+      "title": "Breakaway",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=c-3vPxKdj6o",
+      "youtube_id": "c-3vPxKdj6o",
+      "youtube_title": "Kelly Clarkson - Breakaway (Official Video)"
+    },
+    {
+      "number": 74,
+      "artist": "Dave Stewart (feat. Candy Dulfer)",
+      "title": "Lily Was Here",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=ypbjIwbTR8c",
+      "youtube_id": "ypbjIwbTR8c",
+      "youtube_title": "David A. Stewart - Lily Was Here ft. Candy Dulfer"
+    },
+    {
+      "number": 75,
+      "artist": "The Isley Brothers",
+      "title": "Twist And Shout",
+      "year": 1961,
+      "youtube_url": "https://www.youtube.com/watch?v=cTaqn8_gMR0",
+      "youtube_id": "cTaqn8_gMR0",
+      "youtube_title": "Isley Brothers - Twist and Shout"
+    },
+    {
+      "number": 76,
+      "artist": "Julie Covington",
+      "title": "Don't Cry For Me Argentina",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=KD_1Z8iUDho",
+      "youtube_id": "KD_1Z8iUDho",
+      "youtube_title": "Madonna - Don't Cry For Me Argentina (Official Video)"
+    },
+    {
+      "number": 77,
+      "artist": "Leona Lewis",
+      "title": "Bleeding Love",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=CFJtRiKgLhE",
+      "youtube_id": "CFJtRiKgLhE",
+      "youtube_title": "Bleeding Love"
+    },
+    {
+      "number": 78,
+      "artist": "Ben E. King",
+      "title": "Stand By Me",
+      "year": 1962,
+      "youtube_url": "https://www.youtube.com/watch?v=hwZNL7QVJjE",
+      "youtube_id": "hwZNL7QVJjE",
+      "youtube_title": "Ben E. King - Stand By Me (Audio)"
+    },
+    {
+      "number": 79,
+      "artist": "MEDUZA",
+      "title": "Lose Control",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=-3P2USPFDcE",
+      "youtube_id": "-3P2USPFDcE",
+      "youtube_title": "MEDUZA; Becky Hill; Goodboys - Lose Control (Official Video)"
+    },
+    {
+      "number": 80,
+      "artist": "Captain & Tennille",
+      "title": "Do That To Me One More Time",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=z_XfJyrNLRQ",
+      "youtube_id": "z_XfJyrNLRQ",
+      "youtube_title": "Captain & Tennille - Do That To Me One More Time  - 1979 - HD - HQ (Lossless) Au"
+    },
+    {
+      "number": 81,
+      "artist": "Stevie Wonder",
+      "title": "Master Blaster (Jammin')",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=r5XBbAwKd5Y",
+      "youtube_id": "r5XBbAwKd5Y",
+      "youtube_title": "Stevie Wonder - Master Blaster (Jammin') (1980) video clip upscaled 4K HD HQ"
+    },
+    {
+      "number": 82,
+      "artist": "Adele",
+      "title": "Someone Like You",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=hLQl3WQQoQ0",
+      "youtube_id": "hLQl3WQQoQ0",
+      "youtube_title": "Adele - Someone Like You (Official Music Video)"
+    },
+    {
+      "number": 83,
+      "artist": "Michael Jackson",
+      "title": "Ben",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=dsUXAEzaC3Q",
+      "youtube_id": "dsUXAEzaC3Q",
+      "youtube_title": "Michael Jackson - Bad (Shortened Version)"
+    },
+    {
+      "number": 84,
+      "artist": "Prince",
+      "title": "The Most Beautiful Girl In the World",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=FuXbKLiW1UI",
+      "youtube_id": "FuXbKLiW1UI",
+      "youtube_title": "Prince - The Most Beautiful Girl In the World (Official Video)"
+    },
+    {
+      "number": 85,
+      "artist": "Stromae",
+      "title": "Papaoutai",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=oiKj0Z_Xnjc",
+      "youtube_id": "oiKj0Z_Xnjc",
+      "youtube_title": "Stromae - papaoutai (Official Video)"
+    },
+    {
+      "number": 86,
+      "artist": "The Cure",
+      "title": "Lullaby",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=ijxk-fgcg7c",
+      "youtube_id": "ijxk-fgcg7c",
+      "youtube_title": "The Cure - Lullaby"
+    },
+    {
+      "number": 87,
+      "artist": "Emilia",
+      "title": "Big Big World",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=wpkS2DU_qMs",
+      "youtube_id": "wpkS2DU_qMs",
+      "youtube_title": "Emilia - Big Big World"
+    },
+    {
+      "number": 88,
+      "artist": "Rihanna",
+      "title": "Only Girl (In The World)",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=pa14VNsdSYM",
+      "youtube_id": "pa14VNsdSYM",
+      "youtube_title": "Rihanna - Only Girl (In The World)"
+    },
+    {
+      "number": 89,
+      "artist": "Lost Frequencies",
+      "title": "Are You With Me",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=VjHMDlAPMUw",
+      "youtube_id": "VjHMDlAPMUw",
+      "youtube_title": "Lost Frequencies - Are You With Me (Official Music Video)"
+    },
+    {
+      "number": 90,
+      "artist": "John Lennon",
+      "title": "Imagine",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=iOs9Osz3UFQ",
+      "youtube_id": "iOs9Osz3UFQ",
+      "youtube_title": "John Lennon - Imagine - 1971"
+    },
+    {
+      "number": 91,
+      "artist": "Chubby Checker",
+      "title": "The Twist",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=-CCgDvUM4TM",
+      "youtube_id": "-CCgDvUM4TM",
+      "youtube_title": "Chubby Checker - The Twist (Official Music Video)"
+    },
+    {
+      "number": 92,
+      "artist": "Sananda Maitreya",
+      "title": "Dance Little Sister",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=OlmKCj03fHw",
+      "youtube_id": "OlmKCj03fHw",
+      "youtube_title": "Sananda Maitreya - Dance Little Sister (Official Video)"
+    },
+    {
+      "number": 93,
+      "artist": "Paolo Nutini",
+      "title": "New Shoes",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=LaecIn0iLfU",
+      "youtube_id": "LaecIn0iLfU",
+      "youtube_title": "Paolo Nutini - New Shoes (Official Music Video)"
+    },
+    {
+      "number": 94,
+      "artist": "Gary Moore",
+      "title": "Still Got The Blues",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=N1wdoU69UII",
+      "youtube_id": "N1wdoU69UII",
+      "youtube_title": "GARY MOORE -  Still Got The Blues (Music Video)"
+    },
+    {
+      "number": 95,
+      "artist": "Marshmello",
+      "title": "Miles On It",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=RMmoyP_cpEg",
+      "youtube_id": "RMmoyP_cpEg",
+      "youtube_title": "Marshmello; Kane Brown - Miles On It (Official Music Video)"
+    },
+    {
+      "number": 96,
+      "artist": "Måneskin",
+      "title": "I Wanna be your slave",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=yOb9Xaug35M",
+      "youtube_id": "yOb9Xaug35M",
+      "youtube_title": "M[LATIN SMALL LETTER A WITH RING ABOVE]neskin - I WANNA BE YOUR SLAVE (Official "
+    },
+    {
+      "number": 97,
+      "artist": "Britney Spears",
+      "title": "Womanizer",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=rMqayQ-U74s",
+      "youtube_id": "rMqayQ-U74s",
+      "youtube_title": "Britney Spears - Womanizer (Director's Cut) (Official HD Video)"
+    },
+    {
+      "number": 98,
+      "artist": "Harry Belafonte",
+      "title": "Island In The Sun",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=PnAV62l_Fyk",
+      "youtube_id": "PnAV62l_Fyk",
+      "youtube_title": "Harry Belafonte - Island In the Sun (Official Audio)"
+    },
+    {
+      "number": 99,
+      "artist": "Billie Eilish",
+      "title": "No Time To Die",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=BboMpayJomw",
+      "youtube_id": "BboMpayJomw",
+      "youtube_title": "Billie Eilish - No Time To Die"
+    },
+    {
+      "number": 100,
+      "artist": "Sam Cooke",
+      "title": "(What A) Wonderful World - Mono",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=R4GLAKEjU4w",
+      "youtube_id": "R4GLAKEjU4w",
+      "youtube_title": "Sam Cooke - What A Wonderful World (Official Lyric Video)"
+    },
+    {
+      "number": 101,
+      "artist": "Robin Thicke",
+      "title": "When I Get You Alone",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=VQSbIzfcURs",
+      "youtube_id": "VQSbIzfcURs",
+      "youtube_title": "Thicke - When I Get You Alone"
+    },
+    {
+      "number": 102,
+      "artist": "Taylor Swift",
+      "title": "Blank Space",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=e-ORhEE9VVg",
+      "youtube_id": "e-ORhEE9VVg",
+      "youtube_title": "Taylor Swift - Blank Space"
+    },
+    {
+      "number": 103,
+      "artist": "John Paul Young",
+      "title": "Love Is In The Air",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=ZWzWL-S05fg",
+      "youtube_id": "ZWzWL-S05fg",
+      "youtube_title": "Love Is in the Air"
+    },
+    {
+      "number": 104,
+      "artist": "Faithless",
+      "title": "Insomnia",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=P8JEm4d6Wu4",
+      "youtube_id": "P8JEm4d6Wu4",
+      "youtube_title": "Faithless - Insomnia (Official 4K Video)"
+    },
+    {
+      "number": 105,
+      "artist": "Flo Rida",
+      "title": "Whistle",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=mRaffkti2us",
+      "youtube_id": "mRaffkti2us",
+      "youtube_title": "Flo Rida - Whistle [Oficial Audio HD]"
+    },
+    {
+      "number": 106,
+      "artist": "Al Stewart",
+      "title": "Year of the Cat",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=Ak_MTXQALa0",
+      "youtube_id": "Ak_MTXQALa0",
+      "youtube_title": "Al Stewart - Year of the Cat (Official Audio)"
+    },
+    {
+      "number": 107,
+      "artist": "The Beach Boys",
+      "title": "Surfin' U.S.A. (Mono)",
+      "year": 1963,
+      "youtube_url": "https://www.youtube.com/watch?v=enlOHxQ0tb4",
+      "youtube_id": "enlOHxQ0tb4",
+      "youtube_title": "The Beach Boys - Surfin' U.S.A. (Lyric Video)"
+    },
+    {
+      "number": 108,
+      "artist": "Axwell Ingrosso",
+      "title": "More Than You Know",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=GsF05B8TFWg",
+      "youtube_id": "GsF05B8TFWg",
+      "youtube_title": "Axwell /\\ Ingrosso; Axwell; Sebastian Ingrosso - More Than You Know"
+    },
+    {
+      "number": 109,
+      "artist": "Deep Purple",
+      "title": "Smoke on the Water",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=1L3XxUxEb6U",
+      "youtube_id": "1L3XxUxEb6U",
+      "youtube_title": "Smoke On The Water (Remastered 2012)"
+    },
+    {
+      "number": 110,
+      "artist": "Frank Duval",
+      "title": "Angel Of Mine",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=GUlkB2XDiRs",
+      "youtube_id": "GUlkB2XDiRs",
+      "youtube_title": "Frank Duval - Angel Of Mine"
+    },
+    {
+      "number": 111,
+      "artist": "The Police",
+      "title": "De Do Do Do, De Da Da Da",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=7v2GDbEmjGE",
+      "youtube_id": "7v2GDbEmjGE",
+      "youtube_title": "The Police - De Do Do Do; De Da Da Da (Official Music Video)"
+    },
+    {
+      "number": 112,
+      "artist": "Harry Nilsson",
+      "title": "Without You",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=8dnUv3DUP4E",
+      "youtube_id": "8dnUv3DUP4E",
+      "youtube_title": "Harry Nilsson - Without You (Audio)"
+    },
+    {
+      "number": 113,
+      "artist": "Stevie Wonder",
+      "title": "You Are The Sunshine Of My Life",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=sp6hzycBsTI",
+      "youtube_id": "sp6hzycBsTI",
+      "youtube_title": "You Are The Sunshine Of My Life"
+    },
+    {
+      "number": 114,
+      "artist": "Daniel Bedingfield",
+      "title": "If You're Not The One",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=j6nevGNYTkA",
+      "youtube_id": "j6nevGNYTkA",
+      "youtube_title": "Daniel Bedingfield - If You're Not The One"
+    },
+    {
+      "number": 115,
+      "artist": "MIKA",
+      "title": "Happy Ending",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=vzoYgasvKdo",
+      "youtube_id": "vzoYgasvKdo",
+      "youtube_title": "MIKA - Happy Ending"
+    },
+    {
+      "number": 116,
+      "artist": "Charles & Eddie",
+      "title": "Would I Lie To You?",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=G_UXvcr22rM",
+      "youtube_id": "G_UXvcr22rM",
+      "youtube_title": "Charles & Eddie - Would I Lie To You"
+    },
+    {
+      "number": 117,
+      "artist": "Derek & The Dominos",
+      "title": "Layla",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=Lw7TxUEM87A",
+      "youtube_id": "Lw7TxUEM87A",
+      "youtube_title": "Eric Clapton - Layla Live"
+    },
+    {
+      "number": 118,
+      "artist": "Alvaro Soler",
+      "title": "El Mismo Sol",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=srPJ-s5uMbI",
+      "youtube_id": "srPJ-s5uMbI",
+      "youtube_title": "Alvaro Soler - El Mismo Sol ft. Jennifer Lopez"
+    },
+    {
+      "number": 119,
+      "artist": "Louis Prima",
+      "title": "Buona sera",
+      "year": 1950,
+      "youtube_url": "https://www.youtube.com/watch?v=xCe_hU8P2iE",
+      "youtube_id": "xCe_hU8P2iE",
+      "youtube_title": "Buona sera"
+    },
+    {
+      "number": 120,
+      "artist": "Bon Jovi",
+      "title": "Livin' On A Prayer",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=YBdyc1WDlBQ",
+      "youtube_id": "YBdyc1WDlBQ",
+      "youtube_title": "Livin' On A Prayer"
+    },
+    {
+      "number": 121,
+      "artist": "Gorillaz",
+      "title": "Clint Eastwood",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=1V_xRb0x9aw",
+      "youtube_id": "1V_xRb0x9aw",
+      "youtube_title": "Gorillaz - Clint Eastwood (Official Video)"
+    },
+    {
+      "number": 122,
+      "artist": "Eddie Cochran",
+      "title": "C’Mon Everybody",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=Wl1-uj1UQuk",
+      "youtube_id": "Wl1-uj1UQuk",
+      "youtube_title": "C’Mon Everybody"
+    },
+    {
+      "number": 123,
+      "artist": "Ashanti",
+      "title": "Rock Wit U (Awww Baby)",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=o4_DFoOtvfA",
+      "youtube_id": "o4_DFoOtvfA",
+      "youtube_title": "Ashanti - Rock Wit U (Awww Baby)"
+    },
+    {
+      "number": 124,
+      "artist": "Robbie Williams",
+      "title": "Millennium",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=yk7DK4T8cz0",
+      "youtube_id": "yk7DK4T8cz0",
+      "youtube_title": "Robbie Williams - Millennium  (1998)"
+    },
+    {
+      "number": 125,
+      "artist": "Major Lazer",
+      "title": "Lean On",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=rn9AQoI7mYU",
+      "youtube_id": "rn9AQoI7mYU",
+      "youtube_title": "Major Lazer & DJ Snake - Lean On (feat. MØ) [Official Lyric Video]"
+    },
+    {
+      "number": 126,
+      "artist": "blink-182",
+      "title": "All The Small Things",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=9Ht5RZpzPqw",
+      "youtube_id": "9Ht5RZpzPqw",
+      "youtube_title": "blink-182 - All The Small Things (Official Music Video)"
+    },
+    {
+      "number": 127,
+      "artist": "Mike Posner",
+      "title": "Cooler Than Me",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=mqWq_48LxWQ",
+      "youtube_id": "mqWq_48LxWQ",
+      "youtube_title": "Mike Posner - Cooler Than Me"
+    },
+    {
+      "number": 128,
+      "artist": "Bruno Mars",
+      "title": "Grenade",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=SR6iYWJxHqs",
+      "youtube_id": "SR6iYWJxHqs",
+      "youtube_title": "Bruno Mars - Grenade (Official Music Video)"
+    },
+    {
+      "number": 129,
+      "artist": "Carpenters",
+      "title": "Top Of The World",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=2fDBB-JBD_A",
+      "youtube_id": "2fDBB-JBD_A",
+      "youtube_title": "The Carpenters - Top Of The World (1972)"
+    },
+    {
+      "number": 130,
+      "artist": "Busted",
+      "title": "Year 3000",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=Tu7HoGZaspo",
+      "youtube_id": "Tu7HoGZaspo",
+      "youtube_title": "Busted - Year 3000"
+    },
+    {
+      "number": 131,
+      "artist": "Supertramp",
+      "title": "It's Raining Again",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=YZUE4_PtOk0",
+      "youtube_id": "YZUE4_PtOk0",
+      "youtube_title": "Supertramp - It's Raining Again"
+    },
+    {
+      "number": 132,
+      "artist": "Lewis Capaldi",
+      "title": "Forget Me",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=nBZlrbrBO1I",
+      "youtube_id": "nBZlrbrBO1I",
+      "youtube_title": "Lewis Capaldi - Forget Me (Official Video)"
+    },
+    {
+      "number": 133,
+      "artist": "Shawn Mendes",
+      "title": "There's Nothing Holdin' Me Back",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=dT2owtxkU8k",
+      "youtube_id": "dT2owtxkU8k",
+      "youtube_title": "Shawn Mendes - There's Nothing Holdin' Me Back (Official Music Video)"
+    },
+    {
+      "number": 134,
+      "artist": "LL COOL J",
+      "title": "Doin' It",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=OqEksaLoZYQ",
+      "youtube_id": "OqEksaLoZYQ",
+      "youtube_title": "LL COOL J - Doin' It (Official Music Video)"
+    },
+    {
+      "number": 135,
+      "artist": "U2",
+      "title": "One",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=ftjEcrrf7r0",
+      "youtube_id": "ftjEcrrf7r0",
+      "youtube_title": "U2 - One (Official Music Video)"
+    },
+    {
+      "number": 136,
+      "artist": "James Brown & The Famous Flames",
+      "title": "I Got You (I Feel Good)",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=pTdihu-mp90",
+      "youtube_id": "pTdihu-mp90",
+      "youtube_title": "James Brown - I Got You (I Feel Good) (Visualizer)"
+    },
+    {
+      "number": 137,
+      "artist": "Noah Kahan",
+      "title": "Stick Season",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=JKrDdsgXuso",
+      "youtube_id": "JKrDdsgXuso",
+      "youtube_title": "Noah Kahan - Stick Season"
+    },
+    {
+      "number": 138,
+      "artist": "LeAnn Rimes",
+      "title": "How Do I Live",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=wZXouku_3rg",
+      "youtube_id": "wZXouku_3rg",
+      "youtube_title": "LeAnn Rimes - How Do I Live (live vocal) - Top Of The Pops - Christmas 1998"
+    },
+    {
+      "number": 139,
+      "artist": "Nathan Evans",
+      "title": "Wellerman (220 KID x Billen Ted Remix)",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=ErHFQ3r9K2Y",
+      "youtube_id": "ErHFQ3r9K2Y",
+      "youtube_title": "Sea Shanty - Wellerman (Official Music Video)"
+    },
+    {
+      "number": 140,
+      "artist": "Pussycat",
+      "title": "Mississippi",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=D4acAuwxXP4",
+      "youtube_id": "D4acAuwxXP4",
+      "youtube_title": "Pussycat - Mississippi (1976)"
+    },
+    {
+      "number": 141,
+      "artist": "Lionel Richie",
+      "title": "Dancing On The Ceiling",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=ovo6zwv6DX4",
+      "youtube_id": "ovo6zwv6DX4",
+      "youtube_title": "Lionel Richie - Dancing On The Ceiling"
+    },
+    {
+      "number": 142,
+      "artist": "Doja Cat",
+      "title": "Paint The Town Red",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=m4_9TFeMfJE",
+      "youtube_id": "m4_9TFeMfJE",
+      "youtube_title": "Doja Cat - Paint The Town Red (Official Video)"
+    },
+    {
+      "number": 143,
+      "artist": "Pérez Prado",
+      "title": "Patricia",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=FfhBMPFD4Wc",
+      "youtube_id": "FfhBMPFD4Wc",
+      "youtube_title": "Pérez Prado   Patricia"
+    },
+    {
+      "number": 144,
+      "artist": "Tammy Wynette",
+      "title": "Stand By Your Man",
+      "year": 1968,
+      "youtube_url": "https://www.youtube.com/watch?v=OsuY_QPYI2s",
+      "youtube_id": "OsuY_QPYI2s",
+      "youtube_title": "Stand By Your Man | George & Tammy (Original Series Soundtrack)"
+    },
+    {
+      "number": 145,
+      "artist": "Bob Marley & The Wailers",
+      "title": "Get Up, Stand Up",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=IhQEBAl3Gpk",
+      "youtube_id": "IhQEBAl3Gpk",
+      "youtube_title": "Get Up Stand Up (Official Fan Video 'Legend 30th') - Bob Marley"
+    },
+    {
+      "number": 146,
+      "artist": "El DeBarge",
+      "title": "Who's Johnny",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=BHFHyeUPu7I",
+      "youtube_id": "BHFHyeUPu7I",
+      "youtube_title": "Who's Johnny"
+    },
+    {
+      "number": 147,
+      "artist": "Backstreet Boys",
+      "title": "As Long as You Love Me",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=01TnJ27SkEk",
+      "youtube_id": "01TnJ27SkEk",
+      "youtube_title": "Backstreet Boys - As Long As You Love Me (Live on the Honda Stage at iHeartRadio"
+    },
+    {
+      "number": 148,
+      "artist": "Leonard Cohen",
+      "title": "Suzanne",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=RF3SJerPG7g",
+      "youtube_id": "RF3SJerPG7g",
+      "youtube_title": "Leonard Cohen - Suzanne (Official Live in London 2008)"
+    },
+    {
+      "number": 149,
+      "artist": "Cyndi Lauper",
+      "title": "Girls Just Want to Have Fun",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=jRr5EasAq84",
+      "youtube_id": "jRr5EasAq84",
+      "youtube_title": "Girls Just Want to Have Fun"
+    },
+    {
+      "number": 150,
+      "artist": "Billy Joel",
+      "title": "Goodnight Saigon",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=Qjzjhl-QztE",
+      "youtube_id": "Qjzjhl-QztE",
+      "youtube_title": "Billy Joel - Goodnight Saigon (Official Video)"
+    },
+    {
+      "number": 151,
+      "artist": "Nea",
+      "title": "Some Say",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=fAiSwh_wSuY",
+      "youtube_id": "fAiSwh_wSuY",
+      "youtube_title": "Nea - Some Say (Official Music Video)"
+    },
+    {
+      "number": 152,
+      "artist": "The Beatles",
+      "title": "Can't Buy Me Love",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=h3WJiqc_bEs",
+      "youtube_id": "h3WJiqc_bEs",
+      "youtube_title": "Can't Buy Me Love (Remastered 2015)"
+    },
+    {
+      "number": 153,
+      "artist": "Blondie",
+      "title": "Heart Of Glass",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=WGU_4-5RaxU",
+      "youtube_id": "WGU_4-5RaxU",
+      "youtube_title": "Blondie - Heart Of Glass"
+    },
+    {
+      "number": 154,
+      "artist": "One Direction",
+      "title": "Live While We're Young",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=AbPED9bisSc",
+      "youtube_id": "AbPED9bisSc",
+      "youtube_title": "One Direction - Live While We're Young"
+    },
+    {
+      "number": 155,
+      "artist": "Ed Sheeran",
+      "title": "The A Team",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=LCwcRCwgCnE",
+      "youtube_id": "LCwcRCwgCnE",
+      "youtube_title": "Ed Sheeran - The A Team (Official Music Video)"
+    },
+    {
+      "number": 156,
+      "artist": "Hanson",
+      "title": "MMMBop",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=NHozn0YXAeE",
+      "youtube_id": "NHozn0YXAeE",
+      "youtube_title": "Hanson - MMMBop (Official Music Video)"
+    },
+    {
+      "number": 157,
+      "artist": "Tate McRae",
+      "title": "You broke me first",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=AG-erEMhumc",
+      "youtube_id": "AG-erEMhumc",
+      "youtube_title": "Tate McRae - you broke me first (Official Video)"
+    },
+    {
+      "number": 158,
+      "artist": "David Bowie & Pat Metheny Group",
+      "title": "This Is Not America",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=6PRtZDQJXoE",
+      "youtube_id": "6PRtZDQJXoE",
+      "youtube_title": "This Is Not America (with The Pat Metheny Group) [2014 Remaster]"
+    },
+    {
+      "number": 159,
+      "artist": "Daddy Yankee",
+      "title": "Gasolina",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=CCF1_jI8Prk",
+      "youtube_id": "CCF1_jI8Prk",
+      "youtube_title": "Daddy Yankee - Gasolina (Video Oficial)"
+    },
+    {
+      "number": 160,
+      "artist": "Michelle Branch",
+      "title": "Everywhere",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=HLCasyAh7ic",
+      "youtube_id": "HLCasyAh7ic",
+      "youtube_title": "Michelle Branch - Everywhere [Official Music Video]"
+    },
+    {
+      "number": 161,
+      "artist": "Spandau Ballet",
+      "title": "True - 2003 Remaster",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=AR8D2yqgQ1U",
+      "youtube_id": "AR8D2yqgQ1U",
+      "youtube_title": "Spandau Ballet - True (HD Remastered)"
+    },
+    {
+      "number": 162,
+      "artist": "50 Cent",
+      "title": "Candy Shop",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=SRcnnId15BA",
+      "youtube_id": "SRcnnId15BA",
+      "youtube_title": "50 Cent - Candy Shop (Official Music Video) ft. Olivia"
+    },
+    {
+      "number": 163,
+      "artist": "KT Tunstall",
+      "title": "Suddenly I See",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=9AEoUa0Hlso",
+      "youtube_id": "9AEoUa0Hlso",
+      "youtube_title": "KT Tunstall - Suddenly I See (Larger Than Life Version)"
+    },
+    {
+      "number": 164,
+      "artist": "Bruce Hornsby and the Range",
+      "title": "The Way It Is",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=F6hbf5_UV-c",
+      "youtube_id": "F6hbf5_UV-c",
+      "youtube_title": "Bruce Hornsby And The Range - The Way It Is (Official HD Video)"
+    },
+    {
+      "number": 165,
+      "artist": "Jonas Blue",
+      "title": "Rise",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=btrzs54s1Rc",
+      "youtube_id": "btrzs54s1Rc",
+      "youtube_title": "Jonas Blue - Rise ft. Jack & Jack (Official Video)"
+    },
+    {
+      "number": 166,
+      "artist": "ZAYN",
+      "title": "Pillowtalk",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=C_3d6GntKbk",
+      "youtube_id": "C_3d6GntKbk",
+      "youtube_title": "ZAYN - PILLOWTALK (Official Video)"
+    },
+    {
+      "number": 167,
+      "artist": "En Vogue",
+      "title": "Don't Let Go (Love)",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=mwhwGmoYv1s",
+      "youtube_id": "mwhwGmoYv1s",
+      "youtube_title": "En Vogue - Don't Let Go (Love) (Official Music Video)"
+    },
+    {
+      "number": 168,
+      "artist": "DVBBS & Borgeous",
+      "title": "Tsunami",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=Y-VwSUfPJco",
+      "youtube_id": "Y-VwSUfPJco",
+      "youtube_title": "DVBBS & Borgeous feat. Tinie Tempah - Tsunami (Jump) (Official Music Video) | Mi"
+    },
+    {
+      "number": 169,
+      "artist": "Nelly (feat. Kelly Rowland)",
+      "title": "Dilemma",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=8WYHDfJDPDc",
+      "youtube_id": "8WYHDfJDPDc",
+      "youtube_title": "Nelly - Dilemma (Official Music Video) ft. Kelly Rowland"
+    },
+    {
+      "number": 170,
+      "artist": "The Sugarhill Gang",
+      "title": "Rapper's Delight",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=mcCK99wHrk0",
+      "youtube_id": "mcCK99wHrk0",
+      "youtube_title": "The Sugarhill Gang - Rapper's Delight (Official Video)"
+    },
+    {
+      "number": 171,
+      "artist": "Johnny Cash",
+      "title": "A Boy Named Sue",
+      "year": 1969,
+      "youtube_url": "https://www.youtube.com/watch?v=WOHPuY88Ry4",
+      "youtube_id": "WOHPuY88Ry4",
+      "youtube_title": "Johnny Cash - A Boy Named Sue (Live at San Quentin; 1969)"
+    },
+    {
+      "number": 172,
+      "artist": "Natalie Imbruglia",
+      "title": "Torn",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=UOJkzcJigGI",
+      "youtube_id": "UOJkzcJigGI",
+      "youtube_title": "Natalie Imbruglia - Torn (Official Audio)"
+    },
+    {
+      "number": 173,
+      "artist": "Gym Class Heroes",
+      "title": "Cupid's Chokehold",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=cRqTvWWX70Y",
+      "youtube_id": "cRqTvWWX70Y",
+      "youtube_title": "Cupid's Chokehold / Breakfast in America"
+    },
+    {
+      "number": 174,
+      "artist": "Akon",
+      "title": "Lonely",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=JISlh7et1w4",
+      "youtube_id": "JISlh7et1w4",
+      "youtube_title": "Akon - Lonely"
+    },
+    {
+      "number": 175,
+      "artist": "John Denver",
+      "title": "Take Me Home, Country Roads",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=1vrEljMfXYo",
+      "youtube_id": "1vrEljMfXYo",
+      "youtube_title": "John Denver - Take Me Home, Country Roads (Official Audio)"
+    },
+    {
+      "number": 176,
+      "artist": "Ellie Goulding",
+      "title": "Burn",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=CGyEd0aKWZE",
+      "youtube_id": "CGyEd0aKWZE",
+      "youtube_title": "Ellie Goulding - Burn (Official Video)"
+    },
+    {
+      "number": 177,
+      "artist": "Cher",
+      "title": "Believe",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=nZXRV4MezEw",
+      "youtube_id": "nZXRV4MezEw",
+      "youtube_title": "Cher - Believe (Official Music Video) [4K Remaster]"
+    },
+    {
+      "number": 178,
+      "artist": "D'Angelo",
+      "title": "Untitled (How Does It Feel)",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=SxVNOnPyvIU",
+      "youtube_id": "SxVNOnPyvIU",
+      "youtube_title": "D'Angelo - Untitled (How Does It Feel) (Official Music Video)"
+    },
+    {
+      "number": 179,
+      "artist": "New Kids On The Block",
+      "title": "Tonight",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=JTo3N73hpPg",
+      "youtube_id": "JTo3N73hpPg",
+      "youtube_title": "New Kids On The Block - Tonight (Official Video)"
+    },
+    {
+      "number": 180,
+      "artist": "OneRepublic",
+      "title": "Run",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=0OWj0CiM8WU",
+      "youtube_id": "0OWj0CiM8WU",
+      "youtube_title": "OneRepublic - Love Runs Out"
+    },
+    {
+      "number": 181,
+      "artist": "Simply Red",
+      "title": "Holding Back the Years",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=yG07WSu7Q9w",
+      "youtube_id": "yG07WSu7Q9w",
+      "youtube_title": "Simply Red - Holding Back The Years (Official 4K Remaster)"
+    },
+    {
+      "number": 182,
+      "artist": "Nelly Furtado",
+      "title": "All Good Things (Come To An End)",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=4pBo-GL9SRg",
+      "youtube_id": "4pBo-GL9SRg",
+      "youtube_title": "Nelly Furtado - All Good Things (Come To An End) (US Version) (Official Music Vi"
+    },
+    {
+      "number": 183,
+      "artist": "Sylvester",
+      "title": "You Make Me Feel (Mighty Real)",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=gD6cPE2BHic",
+      "youtube_id": "gD6cPE2BHic",
+      "youtube_title": "Sylvester - You Make Me Feel (Mighty Real)"
+    },
+    {
+      "number": 184,
+      "artist": "B.o.B (feat. Hayley Williams)",
+      "title": "Airplanes",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=kn6-c223DUU",
+      "youtube_id": "kn6-c223DUU",
+      "youtube_title": "B.o.B - Airplanes (feat. Hayley Williams of Paramore) [Official Video]"
+    },
+    {
+      "number": 185,
+      "artist": "N.E.R.D",
+      "title": "She Wants To Move",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=mXC3h95PtDY",
+      "youtube_id": "mXC3h95PtDY",
+      "youtube_title": "N.E.R.D. - She Wants To Move"
+    },
+    {
+      "number": 186,
+      "artist": "Prince",
+      "title": "When Doves Cry",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=UG3VcCAlUgE",
+      "youtube_id": "UG3VcCAlUgE",
+      "youtube_title": "Prince and the Revolution - When Doves Cry (Official Music Video)"
+    },
+    {
+      "number": 187,
+      "artist": "Plain White T's",
+      "title": "Hey There Delilah",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=h_m-BjrxmgI",
+      "youtube_id": "h_m-BjrxmgI",
+      "youtube_title": "Plain White T's - Hey There Delilah"
+    },
+    {
+      "number": 188,
+      "artist": "Ariana Grande",
+      "title": "Thank U, Next",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=EEhZAHZQyf4",
+      "youtube_id": "EEhZAHZQyf4",
+      "youtube_title": "Ariana Grande - thank u; next (Official Lyric Video)"
+    },
+    {
+      "number": 189,
+      "artist": "Jason Mraz",
+      "title": "I Won't Give Up",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=O1-4u9W-bns",
+      "youtube_id": "O1-4u9W-bns",
+      "youtube_title": "Jason Mraz - I Won't Give Up (Official Video) [4K]"
+    },
+    {
+      "number": 190,
+      "artist": "Tasmin Archer",
+      "title": "Sleeping Satellite",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=az7ym63snE0",
+      "youtube_id": "az7ym63snE0",
+      "youtube_title": "Sleeping Satellite by Tasmin Archer (1992) (Visualizer)"
+    },
+    {
+      "number": 191,
+      "artist": "Tate McRae",
+      "title": "greedy",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=To4SWGZkEPk",
+      "youtube_id": "To4SWGZkEPk",
+      "youtube_title": "Tate McRae - greedy (Official Video)"
+    },
+    {
+      "number": 192,
+      "artist": "Roy Orbison",
+      "title": "Blue Bayou",
+      "year": 1963,
+      "youtube_url": "https://www.youtube.com/watch?v=HiMl4yX1JiA",
+      "youtube_id": "HiMl4yX1JiA",
+      "youtube_title": "Roy Orbison - Blue Bayou (Live 1973)"
+    },
+    {
+      "number": 193,
+      "artist": "Dean Martin",
+      "title": "That's Amore",
+      "year": 1953,
+      "youtube_url": "https://www.youtube.com/watch?v=OnFlx2Lnr9Q",
+      "youtube_id": "OnFlx2Lnr9Q",
+      "youtube_title": "Dean Martin - That's Amore"
+    },
+    {
+      "number": 194,
+      "artist": "Myles Smith",
+      "title": "Stargazing",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=tKml80alH3Y",
+      "youtube_id": "tKml80alH3Y",
+      "youtube_title": "Myles Smith - Stargazing (Lyric Video)"
+    },
+    {
+      "number": 195,
+      "artist": "Coldplay",
+      "title": "Viva La Vida",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=y4zdDXPYo0I",
+      "youtube_id": "y4zdDXPYo0I",
+      "youtube_title": "Coldplay - Viva la Vida (Lyrics)"
+    },
+    {
+      "number": 196,
+      "artist": "Eurythmics",
+      "title": "Sweet Dreams (Are Made of This)",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=eRhg7qPLeN8",
+      "youtube_id": "eRhg7qPLeN8",
+      "youtube_title": "Sweet Dreams (Are Made of This) (2005 Remaster)"
+    },
+    {
+      "number": 197,
+      "artist": "Yarbrough & Peoples",
+      "title": "Don't Stop The Music",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=-EDbXs9QoPo",
+      "youtube_id": "-EDbXs9QoPo",
+      "youtube_title": "Yarbrough & Peoples  Don't Stop The Music (HD)"
+    },
+    {
+      "number": 198,
+      "artist": "Shaggy",
+      "title": "Angel",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=XWJrPzAUzAs",
+      "youtube_id": "XWJrPzAUzAs",
+      "youtube_title": "Shaggy - Angel ft. Rayvon"
+    },
+    {
+      "number": 199,
+      "artist": "Bryan Adams",
+      "title": "All For Love",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=ofA3URC1wyk",
+      "youtube_id": "ofA3URC1wyk",
+      "youtube_title": "Bryan Adams; Rod Stewart; Sting - All For Love (Non-Film Version)"
+    },
+    {
+      "number": 200,
+      "artist": "Randy Crawford",
+      "title": "One Day I'll Fly Away",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=KimwFnbZHlk",
+      "youtube_id": "KimwFnbZHlk",
+      "youtube_title": "Randy Crawford - One Day I'll Fly Away"
+    },
+    {
+      "number": 201,
+      "artist": "Heart",
+      "title": "All I Wanna Do Is Make Love To You",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=OAfxs0IDeMs",
+      "youtube_id": "OAfxs0IDeMs",
+      "youtube_title": "Heart - All I Wanna Do Is Make Love To You"
+    },
+    {
+      "number": 202,
+      "artist": "George Ezra",
+      "title": "Green Green Grass",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=VQeW62X8rEA",
+      "youtube_id": "VQeW62X8rEA",
+      "youtube_title": "George Ezra - Green Green Grass (Official Video)"
+    },
+    {
+      "number": 203,
+      "artist": "David Guetta",
+      "title": "I'm Good (Blue)",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=rXdcDQdTLCE",
+      "youtube_id": "rXdcDQdTLCE",
+      "youtube_title": "David Guetta & Bebe Rexha - I'm Good (Blue) Official Music Video"
+    },
+    {
+      "number": 204,
+      "artist": "Elton John",
+      "title": "Don't Go Breaking My Heart",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=DH7kBuZ5GZk",
+      "youtube_id": "DH7kBuZ5GZk",
+      "youtube_title": "Don't Go Breaking My Heart (Remastered)"
+    },
+    {
+      "number": 205,
+      "artist": "Chris Norman",
+      "title": "Stumblin' In",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=0AbvnTgGH8s",
+      "youtube_id": "0AbvnTgGH8s",
+      "youtube_title": "Chris Norman; Suzi Quatro - Stumblin' in (Official Video)"
+    },
+    {
+      "number": 206,
+      "artist": "Creedence Clearwater Revival",
+      "title": "Have You Ever Seen The Rain",
+      "year": 1970,
+      "youtube_url": "https://youtu.be/u1V8YRJnr4Q?t=16",
+      "youtube_id": "u1V8YRJnr4Q",
+      "youtube_title": "Creedence Clearwater Revival - Have You Ever Seen The Rain (Official)"
+    },
+    {
+      "number": 207,
+      "artist": "Alanis Morissette",
+      "title": "Ironic",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=Adu-EfJbuBs",
+      "youtube_id": "Adu-EfJbuBs",
+      "youtube_title": "Ironic (2015 Remaster)"
+    },
+    {
+      "number": 208,
+      "artist": "Craig David",
+      "title": "7 Days",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=P5lmb5-tnM0",
+      "youtube_id": "P5lmb5-tnM0",
+      "youtube_title": "Craig David - 7 Days (Official Video)"
+    },
+    {
+      "number": 209,
+      "artist": "Earth, Wind & Fire",
+      "title": "September",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=Gs069dndIYk",
+      "youtube_id": "Gs069dndIYk",
+      "youtube_title": "Earth; Wind & Fire - September (Official HD Video)"
+    },
+    {
+      "number": 210,
+      "artist": "Right Said Fred",
+      "title": "I'm Too Sexy",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=1l8KLXDhTMQ",
+      "youtube_id": "1l8KLXDhTMQ",
+      "youtube_title": "I'm Too Sexy"
+    },
+    {
+      "number": 211,
+      "artist": "Whitney Houston",
+      "title": "I Have Nothing",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=FxYw0XPEoKE",
+      "youtube_id": "FxYw0XPEoKE",
+      "youtube_title": "Whitney Houston - I Have Nothing (Official HD Video)"
+    },
+    {
+      "number": 212,
+      "artist": "Kristine W",
+      "title": "Feel What You Want",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=spPEpVml1a0",
+      "youtube_id": "spPEpVml1a0",
+      "youtube_title": "Kristine W - Feel What You Want - Promo Video"
+    },
+    {
+      "number": 213,
+      "artist": "Benson Boone",
+      "title": "Beautiful Things",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=Oa_RSwwpPaA",
+      "youtube_id": "Oa_RSwwpPaA",
+      "youtube_title": "Benson Boone - Beautiful Things (Official Music Video)"
+    },
+    {
+      "number": 214,
+      "artist": "Jennifer Lopez (feat. Jadakiss & Styles P.)",
+      "title": "Jenny from the Block",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=dly6p4Fu5TE",
+      "youtube_id": "dly6p4Fu5TE",
+      "youtube_title": "Jennifer Lopez - Jenny from the Block (Official HD Video)"
+    },
+    {
+      "number": 215,
+      "artist": "Billy Joel",
+      "title": "Piano Man",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=QwVjTlTdIDQ",
+      "youtube_id": "QwVjTlTdIDQ",
+      "youtube_title": "Billy Joel - Piano Man (Audio)"
+    },
+    {
+      "number": 216,
+      "artist": "Philip Bailey & Phil Collins",
+      "title": "Easy Lover",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=Hr9GJUcP1-g",
+      "youtube_id": "Hr9GJUcP1-g",
+      "youtube_title": "Philip Bailey; Phil Collins - Easy Lover (Audio)"
+    },
+    {
+      "number": 217,
+      "artist": "Gordon Lightfoot",
+      "title": "If You Could Read My Mind",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=wjFx9fq9KxE",
+      "youtube_id": "wjFx9fq9KxE",
+      "youtube_title": "If You Could Read My Mind [Gordon Lightfoot; 1970]"
+    },
+    {
+      "number": 218,
+      "artist": "Madness",
+      "title": "Our House",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=aIorA1m7G_s",
+      "youtube_id": "aIorA1m7G_s",
+      "youtube_title": "Our House"
+    },
+    {
+      "number": 219,
+      "artist": "The Everly Brothers",
+      "title": "('Til) I Kissed You",
+      "year": 1959,
+      "youtube_url": "https://www.youtube.com/watch?v=-wW-AgPKvA0",
+      "youtube_id": "-wW-AgPKvA0",
+      "youtube_title": "The Everly Brothers - ('Til) I Kissed You (Official Audio)"
+    },
+    {
+      "number": 220,
+      "artist": "Champaign",
+      "title": "How 'Bout Us",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=YBUqDr14DEw",
+      "youtube_id": "YBUqDr14DEw",
+      "youtube_title": "Champaign - How 'Bout Us (Official Video)"
+    },
+    {
+      "number": 221,
+      "artist": "The Archies",
+      "title": "Sugar, Sugar",
+      "year": 1969,
+      "youtube_url": "https://www.youtube.com/watch?v=Om5O6GL7cLY",
+      "youtube_id": "Om5O6GL7cLY",
+      "youtube_title": "Sugar Sugar"
+    },
+    {
+      "number": 222,
+      "artist": "The Cure",
+      "title": "Friday I'm In Love",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=mGgMZpGYiy8",
+      "youtube_id": "mGgMZpGYiy8",
+      "youtube_title": "The Cure - Friday I'm In Love"
+    },
+    {
+      "number": 223,
+      "artist": "Red Hot Chili Peppers",
+      "title": "Under the Bridge",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=GLvohMXgcBo",
+      "youtube_id": "GLvohMXgcBo",
+      "youtube_title": "Red Hot Chili Peppers - Under The Bridge [Official Music Video]"
+    },
+    {
+      "number": 224,
+      "artist": "Katy Perry",
+      "title": "Firework",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=KSbwHzlcgs8",
+      "youtube_id": "KSbwHzlcgs8",
+      "youtube_title": "Katy Perry - Firework (Lyrics)"
+    },
+    {
+      "number": 225,
+      "artist": "The Rubettes",
+      "title": "Sugar Baby Love",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=x6PRG-E4nYo",
+      "youtube_id": "x6PRG-E4nYo",
+      "youtube_title": "Sugar Baby Love"
+    },
+    {
+      "number": 226,
+      "artist": "Timbaland",
+      "title": "Apologize",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=ZSM3w1v-A_Y",
+      "youtube_id": "ZSM3w1v-A_Y",
+      "youtube_title": "Timbaland - Apologize ft. OneRepublic"
+    },
+    {
+      "number": 227,
+      "artist": "All Saints",
+      "title": "Never Ever",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=nPXqkjpXZ_k",
+      "youtube_id": "nPXqkjpXZ_k",
+      "youtube_title": "All Saints - Never Ever (US Version) (Official Music Video)"
+    },
+    {
+      "number": 228,
+      "artist": "K-Ci & JoJo",
+      "title": "All My Life",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=DXvMT_mVbqw",
+      "youtube_id": "DXvMT_mVbqw",
+      "youtube_title": "K-Ci & JoJo - All My Life (Official Music Video)"
+    },
+    {
+      "number": 229,
+      "artist": "Queen",
+      "title": "I Want To Break Free",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=f4Mc-NYPHaQ",
+      "youtube_id": "f4Mc-NYPHaQ",
+      "youtube_title": "Queen - I Want To Break Free (Official Video)"
+    },
+    {
+      "number": 230,
+      "artist": "Ricky Martin",
+      "title": "Livin' la Vida Loca",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=CN5hQOI__10",
+      "youtube_id": "CN5hQOI__10",
+      "youtube_title": "Ricky Martin - Livin' La Vida Loca (audio)"
+    },
+    {
+      "number": 231,
+      "artist": "Captain Jack",
+      "title": "Drill Instructor",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=5RQxHyCTi18",
+      "youtube_id": "5RQxHyCTi18",
+      "youtube_title": "Captain Jack - Drill Instructor (Official Video 1996)"
+    },
+    {
+      "number": 232,
+      "artist": "Lady A",
+      "title": "Need You Now",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=eM213aMKTHg",
+      "youtube_id": "eM213aMKTHg",
+      "youtube_title": "Lady Antebellum - Need You Now"
+    },
+    {
+      "number": 233,
+      "artist": "Jordin Sparks (feat. Chris Brown)",
+      "title": "No Air",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=WBKnpyoFEBo",
+      "youtube_id": "WBKnpyoFEBo",
+      "youtube_title": "Jordin Sparks; Chris Brown - No Air (Official Video) ft. Chris Brown"
+    },
+    {
+      "number": 234,
+      "artist": "Gene Vincent & His Blue Caps",
+      "title": "Be-Bop-A-Lula",
+      "year": 1956,
+      "youtube_url": "https://www.youtube.com/watch?v=sQL_Bv8nbDo",
+      "youtube_id": "sQL_Bv8nbDo",
+      "youtube_title": "Gene Vincent - Be-Bop-A-Lula"
+    },
+    {
+      "number": 235,
+      "artist": "Brotherhood of Man",
+      "title": "Save Your Kisses for Me",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=MUg103T4zJw",
+      "youtube_id": "MUg103T4zJw",
+      "youtube_title": "Brotherhood of Man - Save Your Kisses for Me (Eurovision Song Contest 1976; UNIT"
+    },
+    {
+      "number": 236,
+      "artist": "Dasha",
+      "title": "Austin (Boots Stop Workin')",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=FyjnbSsZ2tc",
+      "youtube_id": "FyjnbSsZ2tc",
+      "youtube_title": "Dasha - Austin (Official Music Video)"
+    },
+    {
+      "number": 237,
+      "artist": "Nat King Cole",
+      "title": "Unforgettable",
+      "year": 1951,
+      "youtube_url": "https://www.youtube.com/watch?v=FyOeRDKPVHQ",
+      "youtube_id": "FyOeRDKPVHQ",
+      "youtube_title": "Unforgettable...Nat King Cole...1951"
+    },
+    {
+      "number": 238,
+      "artist": "Cliff Richard",
+      "title": "Power to All Our Friends",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=TDlhkQl6VX0",
+      "youtube_id": "TDlhkQl6VX0",
+      "youtube_title": "Cliff Richard - Power To All Our Friends - United Kingdom [REGIONAL INDICATOR SY"
+    },
+    {
+      "number": 239,
+      "artist": "Patti LaBelle",
+      "title": "On My Own",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=KsH63qJlIMM",
+      "youtube_id": "KsH63qJlIMM",
+      "youtube_title": "Patti LaBelle - On My Own ft. MICHAEL MCDONALD"
+    },
+    {
+      "number": 240,
+      "artist": "Madonna",
+      "title": "Material Girl",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=6p-lDYPR2P8",
+      "youtube_id": "6p-lDYPR2P8",
+      "youtube_title": "Madonna - Material Girl (Official Video) [HD]"
+    },
+    {
+      "number": 241,
+      "artist": "Gwen Stefani",
+      "title": "The Sweet Escape",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=O0lf_fE3HwA",
+      "youtube_id": "O0lf_fE3HwA",
+      "youtube_title": "Gwen Stefani - The Sweet Escape ft. Akon"
+    },
+    {
+      "number": 242,
+      "artist": "Post Malone",
+      "title": "Chemical",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=IzPQ_jA00bk",
+      "youtube_id": "IzPQ_jA00bk",
+      "youtube_title": "Post Malone - Chemical (Official Music Video)"
+    },
+    {
+      "number": 243,
+      "artist": "Green Day",
+      "title": "When I Come Around",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=mQsFvj_cX0w",
+      "youtube_id": "mQsFvj_cX0w",
+      "youtube_title": "Green Day - When I Come Around (Woodstock 1994 Music Video Version)"
+    },
+    {
+      "number": 244,
+      "artist": "Robin Beck",
+      "title": "First Time",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=Bh6-L98l6eE",
+      "youtube_id": "Bh6-L98l6eE",
+      "youtube_title": "ROBIN BECK - First time (original clip)"
+    },
+    {
+      "number": 245,
+      "artist": "Sister Sledge",
+      "title": "We Are Family",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=uyGY2NfYpeE",
+      "youtube_id": "uyGY2NfYpeE",
+      "youtube_title": "Sister Sledge - We Are Family (Official Music Video)"
+    },
+    {
+      "number": 246,
+      "artist": "Demis Roussos",
+      "title": "My Friend The Wind",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=6YDTVscKFQ8",
+      "youtube_id": "6YDTVscKFQ8",
+      "youtube_title": "Demis Roussos (Aphrodite's Child) - My Friend The Wind 1973 Video Sound HQ"
+    },
+    {
+      "number": 247,
+      "artist": "Technotronic",
+      "title": "Pump Up The Jam",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=9EcjWd-O4jI",
+      "youtube_id": "9EcjWd-O4jI",
+      "youtube_title": "Technotronic - Pump Up The Jam (Official Music Video)"
+    },
+    {
+      "number": 248,
+      "artist": "Teddy Swims",
+      "title": "Lose Control",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=OPwE_XRqUqw",
+      "youtube_id": "OPwE_XRqUqw",
+      "youtube_title": "Teddy Swims - Lose Control"
+    },
+    {
+      "number": 249,
+      "artist": "The Four Seasons",
+      "title": "December, 1963 (Oh What a Night!)",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=mTUhnIY3oRM",
+      "youtube_id": "mTUhnIY3oRM",
+      "youtube_title": "Frankie Valli & The Four Seasons - December, 1963 (Oh, What a Night) (Official Music Video)"
+    },
+    {
+      "number": 250,
+      "artist": "Bastille",
+      "title": "Pompeii",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=F90Cw4l-8NY",
+      "youtube_id": "F90Cw4l-8NY",
+      "youtube_title": "Bastille - Pompeii (Official Music Video)"
+    },
+    {
+      "number": 251,
+      "artist": "Ginuwine",
+      "title": "Pony",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=lbnoG2dsUk0",
+      "youtube_id": "lbnoG2dsUk0",
+      "youtube_title": "Ginuwine - Pony"
+    },
+    {
+      "number": 252,
+      "artist": "The Jackson 5",
+      "title": "ABC",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=ho7796-au8U",
+      "youtube_id": "ho7796-au8U",
+      "youtube_title": "The Jackson 5 - ABC"
+    },
+    {
+      "number": 253,
+      "artist": "Lil Nas X",
+      "title": "Thats What I Want",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=QDYDRA5JPLE",
+      "youtube_id": "QDYDRA5JPLE",
+      "youtube_title": "Lil Nas X - THATS WHAT I WANT (Official Video)"
+    },
+    {
+      "number": 254,
+      "artist": "Usher (feat. Pitbull)",
+      "title": "DJ Got Us Fallin' In Love",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=C-dvTjK_07c",
+      "youtube_id": "C-dvTjK_07c",
+      "youtube_title": "Usher - DJ Got Us Fallin' In Love (Official Video) ft. Pitbull"
+    },
+    {
+      "number": 255,
+      "artist": "Fugees",
+      "title": "Killing Me Softly With His Song",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=oKOtzIo-uYw",
+      "youtube_id": "oKOtzIo-uYw",
+      "youtube_title": "Fugees - Killing Me Softly With His Song (Official Video)"
+    },
+    {
+      "number": 256,
+      "artist": "Agnes",
+      "title": "Release Me",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=keYXzDh5JEQ",
+      "youtube_id": "keYXzDh5JEQ",
+      "youtube_title": "Agnes - Release Me (Official Music Video)"
+    },
+    {
+      "number": 257,
+      "artist": "Roger Miller",
+      "title": "King Of The Road",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=p6u0xXe47D4",
+      "youtube_id": "p6u0xXe47D4",
+      "youtube_title": "Roger Miller -  King Of The Road (1965)"
+    },
+    {
+      "number": 258,
+      "artist": "Diana Ross",
+      "title": "A Brand New Day",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=IJFgwc1KzQ8",
+      "youtube_id": "IJFgwc1KzQ8",
+      "youtube_title": "A Brand New Day (Everybody Rejoice)"
+    },
+    {
+      "number": 259,
+      "artist": "Sia",
+      "title": "Chandelier",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=8DS-h67qEiY",
+      "youtube_id": "8DS-h67qEiY",
+      "youtube_title": "Sia - Chandelier (Official Lyric Video)"
+    },
+    {
+      "number": 260,
+      "artist": "Dua Lipa",
+      "title": "Houdini",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=suAR1PYFNYA",
+      "youtube_id": "suAR1PYFNYA",
+      "youtube_title": "Dua Lipa - Houdini (Official Music Video)"
+    },
+    {
+      "number": 261,
+      "artist": "Imagine Dragons",
+      "title": "Enemy (with JID)",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=D9G1VOjN_84",
+      "youtube_id": "D9G1VOjN_84",
+      "youtube_title": "Imagine Dragons x J.I.D - Enemy (from the series Arcane League of Legends)"
+    },
+    {
+      "number": 262,
+      "artist": "Toni Braxton",
+      "title": "He Wasn't Man Enough",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=9_hKXk2qSuw",
+      "youtube_id": "9_hKXk2qSuw",
+      "youtube_title": "Toni Braxton - He Wasn't Man Enough (Official Video)"
+    },
+    {
+      "number": 263,
+      "artist": "R.E.M.",
+      "title": "Losing My Religion",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=Efa6BAWPm9o",
+      "youtube_id": "Efa6BAWPm9o",
+      "youtube_title": "Losing My Religion"
+    },
+    {
+      "number": 264,
+      "artist": "The Rolling Stones",
+      "title": "Brown Sugar",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=Bar7SzNLnY0",
+      "youtube_id": "Bar7SzNLnY0",
+      "youtube_title": "Brown Sugar (Remastered 2009)"
+    },
+    {
+      "number": 265,
+      "artist": "Rod Stewart",
+      "title": "Crazy About Her",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=-g5rnH6EHu4",
+      "youtube_id": "-g5rnH6EHu4",
+      "youtube_title": "Rod Stewart - Crazy About Her (Official Video)"
+    },
+    {
+      "number": 266,
+      "artist": "Level 42",
+      "title": "Running In The Family",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=HpVVDaQU9eE",
+      "youtube_id": "HpVVDaQU9eE",
+      "youtube_title": "Level 42 - Running In The Family (Stereo)"
+    },
+    {
+      "number": 267,
+      "artist": "Madonna",
+      "title": "Vogue",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=GuJQSAiODqI",
+      "youtube_id": "GuJQSAiODqI",
+      "youtube_title": "Madonna - Vogue (Official Video)"
+    },
+    {
+      "number": 268,
+      "artist": "Ava Max",
+      "title": "Kings & Queens",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=jH1RNk8954Q",
+      "youtube_id": "jH1RNk8954Q",
+      "youtube_title": "Ava Max - Kings & Queens [Official Music Video]"
+    },
+    {
+      "number": 269,
+      "artist": "Britney Spears",
+      "title": "Oops!...I Did It Again",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=OO0aTOIU_3w",
+      "youtube_id": "OO0aTOIU_3w",
+      "youtube_title": "Oops!... I Did It Again (Remastered)"
+    },
+    {
+      "number": 270,
+      "artist": "Elvis Presley",
+      "title": "In the Ghetto",
+      "year": 1969,
+      "youtube_url": "https://www.youtube.com/watch?v=qfypRsWPuVM",
+      "youtube_id": "qfypRsWPuVM",
+      "youtube_title": "Elvis Presley - In the Ghetto (Official Lyric Video)"
+    },
+    {
+      "number": 271,
+      "artist": "The Temptations",
+      "title": "My Girl",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=y3KJ7d2qBoA",
+      "youtube_id": "y3KJ7d2qBoA",
+      "youtube_title": "The Temptations - My Girl (Lyric Video)"
+    },
+    {
+      "number": 272,
+      "artist": "P!nk",
+      "title": "So What",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=FJfFZqTlWrQ",
+      "youtube_id": "FJfFZqTlWrQ",
+      "youtube_title": "P!nk - So What (Official Video)"
+    },
+    {
+      "number": 273,
+      "artist": "Olivia Rodrigo",
+      "title": "Vampire",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=RlPNh_PBZb4",
+      "youtube_id": "RlPNh_PBZb4",
+      "youtube_title": "Olivia Rodrigo - vampire (Official Video)"
+    },
+    {
+      "number": 274,
+      "artist": "Shirley & Company",
+      "title": "Shame, Shame, Shame",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=npsOyXQtyyk",
+      "youtube_id": "npsOyXQtyyk",
+      "youtube_title": "Shame; Shame; Shame (7 inch Version)"
+    },
+    {
+      "number": 275,
+      "artist": "Georgie Fame & The Blue Flames",
+      "title": "Yeh, Yeh",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=jf-cCL3TOCo",
+      "youtube_id": "jf-cCL3TOCo",
+      "youtube_title": "Georgie Fame and the Blue Flames Yeh Yeh"
+    },
+    {
+      "number": 276,
+      "artist": "The Rolling Stones",
+      "title": "(I Can't Get No) Satisfaction",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=nrIPxlFzDi0",
+      "youtube_id": "nrIPxlFzDi0",
+      "youtube_title": "The Rolling Stones - (I Can't Get No) Satisfaction (Official Lyric Video)"
+    },
+    {
+      "number": 277,
+      "artist": "Lady Gaga",
+      "title": "Paparazzi",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=d2smz_1L2_0",
+      "youtube_id": "d2smz_1L2_0",
+      "youtube_title": "Lady Gaga - Paparazzi (Official Music Video)"
+    },
+    {
+      "number": 278,
+      "artist": "Rita Ora",
+      "title": "Your Song",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=yZRlF2t5Wck",
+      "youtube_id": "yZRlF2t5Wck",
+      "youtube_title": "Rita Ora performs 'Your Song' - Pitch Battle: Live Final - BBC"
+    },
+    {
+      "number": 279,
+      "artist": "Frankie Goes To Hollywood",
+      "title": "Two Tribes",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=pO1HC8pHZw0",
+      "youtube_id": "pO1HC8pHZw0",
+      "youtube_title": "Frankie Goes To Hollywood - Two Tribes"
+    },
+    {
+      "number": 280,
+      "artist": "Luis Fonsi",
+      "title": "Despacito",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=kJQP7kiw5Fk",
+      "youtube_id": "kJQP7kiw5Fk",
+      "youtube_title": "Luis Fonsi - Despacito ft. Daddy Yankee"
+    },
+    {
+      "number": 281,
+      "artist": "Paul McCartney & Wings",
+      "title": "Band On The Run",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=5P_VfLun96o",
+      "youtube_id": "5P_VfLun96o",
+      "youtube_title": "Paul McCartney & Wings - Band On The Run (Official Music Video)"
+    },
+    {
+      "number": 282,
+      "artist": "AC/DC",
+      "title": "Highway to Hell",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=l482T0yNkeo",
+      "youtube_id": "l482T0yNkeo",
+      "youtube_title": "AC/DC - Highway to Hell (Official Video)"
+    },
+    {
+      "number": 283,
+      "artist": "Emeli Sandé",
+      "title": "Next To Me",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=-nwdjQmc_N8",
+      "youtube_id": "-nwdjQmc_N8",
+      "youtube_title": "Emeli Sandé - Next To Me (Official Music Video)"
+    },
+    {
+      "number": 284,
+      "artist": "Will Smith",
+      "title": "Men In Black",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=fiBLgEx6svA",
+      "youtube_id": "fiBLgEx6svA",
+      "youtube_title": "Will Smith - Men In Black (Video Version)"
+    },
+    {
+      "number": 285,
+      "artist": "Queen",
+      "title": "The Show Must Go On",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=t99KH0TR-J4",
+      "youtube_id": "t99KH0TR-J4",
+      "youtube_title": "Queen - The Show Must Go On (Official Video)"
+    },
+    {
+      "number": 286,
+      "artist": "Bill Withers",
+      "title": "Lean on Me",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=dtC1W-6hwIU",
+      "youtube_id": "dtC1W-6hwIU",
+      "youtube_title": "Bill Withers - Lean On Me (BBC In Concert; May 11; 1974)"
+    },
+    {
+      "number": 287,
+      "artist": "Corinne Bailey Rae",
+      "title": "Put Your Records On",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=E-_JcJiUOII",
+      "youtube_id": "E-_JcJiUOII",
+      "youtube_title": "Corinne Bailey Rae - Put Your Records On (Lyrics)"
+    },
+    {
+      "number": 288,
+      "artist": "Sam Brown",
+      "title": "Stop",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=eIdHbK6onkY",
+      "youtube_id": "eIdHbK6onkY",
+      "youtube_title": "Sam Brown 'Stop'"
+    },
+    {
+      "number": 289,
+      "artist": "Bryan Adams",
+      "title": "Heaven",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=vf3zFvcKQkw",
+      "youtube_id": "vf3zFvcKQkw",
+      "youtube_title": "Bryan Adams - Heaven (Classic Version)"
+    },
+    {
+      "number": 290,
+      "artist": "The Police",
+      "title": "Message In A Bottle",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=MbXWrmQW-OE",
+      "youtube_id": "MbXWrmQW-OE",
+      "youtube_title": "The Police - Message In A Bottle (Official Music Video)"
+    },
+    {
+      "number": 291,
+      "artist": "Mel & Kim",
+      "title": "Showing Out (Get Fresh At the Weekend)",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=gxt6hNgJ-fs",
+      "youtube_id": "gxt6hNgJ-fs",
+      "youtube_title": "Showing Out (Get Fresh at the Weekend) by Mel And Kim"
+    },
+    {
+      "number": 292,
+      "artist": "5 Seconds of Summer",
+      "title": "Youngblood",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=-RJSbO8UZVY",
+      "youtube_id": "-RJSbO8UZVY",
+      "youtube_title": "5 Seconds of Summer - Youngblood (Official Video)"
+    },
+    {
+      "number": 293,
+      "artist": "Lenny Kravitz",
+      "title": "It Ain't Over 'Til It's Over",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=TmENMZFUU_0",
+      "youtube_id": "TmENMZFUU_0",
+      "youtube_title": "Lenny Kravitz - It Ain't Over 'Til It's Over (Official Music Video)"
+    },
+    {
+      "number": 294,
+      "artist": "Michael Bublé",
+      "title": "Haven't Met You Yet",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=rqthwCypho4",
+      "youtube_id": "rqthwCypho4",
+      "youtube_title": "Michael Bublé - Haven't Met You Yet"
+    },
+    {
+      "number": 295,
+      "artist": "Rednex",
+      "title": "Cotton Eye Joe",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=mOYZaiDZ7BM",
+      "youtube_id": "mOYZaiDZ7BM",
+      "youtube_title": "Rednex - Cotton Eye Joe (Official Music Video) [HD] - RednexMusic com"
+    },
+    {
+      "number": 296,
+      "artist": "Hot Chelle Rae",
+      "title": "Tonight Tonight",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=QzlNFcT2aOE",
+      "youtube_id": "QzlNFcT2aOE",
+      "youtube_title": "Hot Chelle Rae - Tonight Tonight (Official Video)"
+    },
+    {
+      "number": 297,
+      "artist": "Harry Styles",
+      "title": "Watermelon Sugar",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=7-x3uD5z1bQ",
+      "youtube_id": "7-x3uD5z1bQ",
+      "youtube_title": "Harry Styles - Watermelon Sugar (Official Audio)"
+    },
+    {
+      "number": 298,
+      "artist": "Clean Bandit (feat. 24kGoldn)",
+      "title": "Tick Tock",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=UP4zgcLi7Gg",
+      "youtube_id": "UP4zgcLi7Gg",
+      "youtube_title": "Clean Bandit and Mabel - Tick Tock (feat. 24kGoldn) | Lyric Video"
+    },
+    {
+      "number": 299,
+      "artist": "Bay City Rollers",
+      "title": "I Only Wanna Be with You",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=wTADOT31rnQ",
+      "youtube_id": "wTADOT31rnQ",
+      "youtube_title": "I Only Wanna Be with You"
+    },
+    {
+      "number": 300,
+      "artist": "Justin Timberlake",
+      "title": "Mirrors",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=uuZE_IRwLNI",
+      "youtube_id": "uuZE_IRwLNI",
+      "youtube_title": "Justin Timberlake - Mirrors (Official Video)"
+    },
+    {
+      "number": 301,
+      "artist": "Bobby McFerrin",
+      "title": "Don't Worry Be Happy",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=AFDOSq6Wxa0",
+      "youtube_id": "AFDOSq6Wxa0",
+      "youtube_title": "Don't Worry Be Happy"
+    },
+    {
+      "number": 302,
+      "artist": "The Rembrandts",
+      "title": "I'll Be There for You",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=RIjTq_OdFvo",
+      "youtube_id": "RIjTq_OdFvo",
+      "youtube_title": "I'll Be There for You (Theme From \"Friends\")"
+    },
+    {
+      "number": 303,
+      "artist": "Pras (feat. Ol' Dirty Bastard & Mýa)",
+      "title": "Ghetto Supastar (That is What You Are)",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=MnWogQTfSIY",
+      "youtube_id": "MnWogQTfSIY",
+      "youtube_title": "Ghetto Supastar (That is What You Are)"
+    },
+    {
+      "number": 304,
+      "artist": "Nicki Minaj",
+      "title": "Starships",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=SeIJmciN8mo",
+      "youtube_id": "SeIJmciN8mo",
+      "youtube_title": "Nicki Minaj - Starships (Explicit) (Official Video)"
+    },
+    {
+      "number": 305,
+      "artist": "Alicia Keys",
+      "title": "Fallin'",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=Urdlvw0SSEc",
+      "youtube_id": "Urdlvw0SSEc",
+      "youtube_title": "Alicia Keys - Fallin' (Official HD Video)"
+    },
+    {
+      "number": 306,
+      "artist": "Aerosmith",
+      "title": "Cryin'",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=qfNmyxV2Ncw",
+      "youtube_id": "qfNmyxV2Ncw",
+      "youtube_title": "Aerosmith - Cryin' (Official Music Video)"
+    },
+    {
+      "number": 307,
+      "artist": "Robin Schulz (feat. Francesco Yates)",
+      "title": "Sugar",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=jPW5A_JyXCY",
+      "youtube_id": "jPW5A_JyXCY",
+      "youtube_title": "Robin Schulz - Sugar (feat. Francesco Yates) (Official Lyric Video)"
+    },
+    {
+      "number": 308,
+      "artist": "The Mamas & The Papas",
+      "title": "Monday, Monday",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=sWGh92O9kxU",
+      "youtube_id": "sWGh92O9kxU",
+      "youtube_title": "Monday, Monday"
+    },
+    {
+      "number": 309,
+      "artist": "Duran Duran",
+      "title": "Come Undone",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=Epj84QVw2rc",
+      "youtube_id": "Epj84QVw2rc",
+      "youtube_title": "Duran Duran - Come Undone (Official Music Video)"
+    },
+    {
+      "number": 310,
+      "artist": "Calvin Harris (with Ellie Goulding)",
+      "title": "Miracle",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=961v0E3b01g",
+      "youtube_id": "961v0E3b01g",
+      "youtube_title": "Calvin Harris; Ellie Goulding - Miracle (Official Video)"
+    },
+    {
+      "number": 311,
+      "artist": "Shakira (feat. Wyclef Jean)",
+      "title": "Hips Don't Lie",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=nOj6d-HOw2w",
+      "youtube_id": "nOj6d-HOw2w",
+      "youtube_title": "Hips Don't Lie"
+    },
+    {
+      "number": 312,
+      "artist": "Percy Sledge",
+      "title": "When a Man Loves a Woman",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=KwPxhWU1koE",
+      "youtube_id": "KwPxhWU1koE",
+      "youtube_title": "When a Man Loves a Woman (2000 Remaster)"
+    },
+    {
+      "number": 313,
+      "artist": "Baha Men",
+      "title": "Who Let The Dogs Out",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=ojULkWEUsPs",
+      "youtube_id": "ojULkWEUsPs",
+      "youtube_title": "Baha Men - Who Let The Dogs Out (Official Video)"
+    },
+    {
+      "number": 314,
+      "artist": "Wham!",
+      "title": "The Edge of Heaven",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=cCqEyJc-wdk",
+      "youtube_id": "cCqEyJc-wdk",
+      "youtube_title": "Wham! - The Edge of Heaven (Official Video)"
+    },
+    {
+      "number": 315,
+      "artist": "Dr. Hook",
+      "title": "Sylvia's Mother",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=SDBMJRqhR3w",
+      "youtube_id": "SDBMJRqhR3w",
+      "youtube_title": "Sylvia's Mother - Dr. Hook and The Medicine Show - 1972"
+    },
+    {
+      "number": 316,
+      "artist": "Blue Öyster Cult",
+      "title": "(Don't Fear) The Reaper",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=Dy4HA3vUv2c",
+      "youtube_id": "Dy4HA3vUv2c",
+      "youtube_title": "Blue Oyster Cult - (Don't Fear) The Reaper (Audio)"
+    },
+    {
+      "number": 317,
+      "artist": "Ian Dury",
+      "title": "Hit Me with Your Rhythm Stick",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=0WGVgfjnLqc",
+      "youtube_id": "0WGVgfjnLqc",
+      "youtube_title": "Ian Dury and The Blockheads - Hit Me With Your Rhythm Stick (Official 4K Music V"
+    },
+    {
+      "number": 318,
+      "artist": "Santana",
+      "title": "She's Not There",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=K4jdiJA2TtQ",
+      "youtube_id": "K4jdiJA2TtQ",
+      "youtube_title": "Santana - She's Not There (Audio)"
+    },
+    {
+      "number": 319,
+      "artist": "Macklemore & Ryan Lewis",
+      "title": "Thrift Shop (feat. Wanz)",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=FYNqDkwBmCE",
+      "youtube_id": "FYNqDkwBmCE",
+      "youtube_title": "Thrift Shop (feat. Wanz) - Macklemore & Ryan Lewis  · Wanz [Official Music Video"
+    },
+    {
+      "number": 320,
+      "artist": "Middle Of The Road",
+      "title": "Samson And Delilah",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=_8XDHO7M02E",
+      "youtube_id": "_8XDHO7M02E",
+      "youtube_title": "Middle Of The Road - Samson And Delilah - 1972"
+    },
+    {
+      "number": 321,
+      "artist": "Eminem",
+      "title": "The Real Slim Shady",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=eJO5HU_7_1w",
+      "youtube_id": "eJO5HU_7_1w",
+      "youtube_title": "Eminem - The Real Slim Shady (Official Video - Clean Version)"
+    },
+    {
+      "number": 322,
+      "artist": "ABBA",
+      "title": "Thank You For The Music",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=0dcbw4IEY5w",
+      "youtube_id": "0dcbw4IEY5w",
+      "youtube_title": "ABBA - Thank You For The Music"
+    },
+    {
+      "number": 323,
+      "artist": "Elton John",
+      "title": "Circle of Life",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=IwH9YvhPN7c",
+      "youtube_id": "IwH9YvhPN7c",
+      "youtube_title": "Elton John - Circle of Life (From 'The Lion King'/Official Video)"
+    },
+    {
+      "number": 324,
+      "artist": "Nirvana",
+      "title": "Heart-Shaped Box",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=n6P0SitRwy8",
+      "youtube_id": "n6P0SitRwy8",
+      "youtube_title": "Nirvana - Heart-Shaped Box"
+    },
+    {
+      "number": 325,
+      "artist": "Lynsey De Paul",
+      "title": "Sugar Me",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=NwdeSh7nbgw",
+      "youtube_id": "NwdeSh7nbgw",
+      "youtube_title": "Lynsey de Paul - Sugar Me [Original Recording 1972]"
+    },
+    {
+      "number": 326,
+      "artist": "The Offspring",
+      "title": "Pretty Fly (For A White Guy)",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=QtTR-_Klcq8",
+      "youtube_id": "QtTR-_Klcq8",
+      "youtube_title": "The Offspring - Pretty Fly (For A White Guy) (Official Music Video)"
+    },
+    {
+      "number": 327,
+      "artist": "Elle King",
+      "title": "Ex's & Oh's",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=0uLI6BnVh6w",
+      "youtube_id": "0uLI6BnVh6w",
+      "youtube_title": "Elle King - Ex's & Oh's (Official Video)"
+    },
+    {
+      "number": 328,
+      "artist": "Justin Timberlake",
+      "title": "What Goes Around...Comes Around",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=TOrnUquxtwA",
+      "youtube_id": "TOrnUquxtwA",
+      "youtube_title": "What Goes Around...Comes Around (Official Video)"
+    },
+    {
+      "number": 329,
+      "artist": "Green Day",
+      "title": "Boulevard of Broken Dreams",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=QW8bWHtnOOg",
+      "youtube_id": "QW8bWHtnOOg",
+      "youtube_title": "Green Day - Boulevard Of Broken Dreams (Official Music Video)"
+    },
+    {
+      "number": 330,
+      "artist": "Céline Dion",
+      "title": "I'm Alive",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=NJsa6-y4sDs",
+      "youtube_id": "NJsa6-y4sDs",
+      "youtube_title": "Céline Dion - I'm Alive (Official HD Video)"
+    },
+    {
+      "number": 331,
+      "artist": "Eric Carmen",
+      "title": "All By Myself",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=iN9CjAfo5n0",
+      "youtube_id": "iN9CjAfo5n0",
+      "youtube_title": "Eric Carmen - All by Myself (Audio)"
+    },
+    {
+      "number": 332,
+      "artist": "Wet Wet Wet",
+      "title": "Goodnight Girl",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=VI_MBT0GQrQ",
+      "youtube_id": "VI_MBT0GQrQ",
+      "youtube_title": "Wet Wet Wet - Goodnight Girl"
+    },
+    {
+      "number": 333,
+      "artist": "Édith Piaf",
+      "title": "Non, je ne regrette rien",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=VsE8JRJ5mYI",
+      "youtube_id": "VsE8JRJ5mYI",
+      "youtube_title": "Édith Piaf -  Non; je ne regrette rien  (1960)"
+    },
+    {
+      "number": 334,
+      "artist": "Fifth Harmony (feat. Ty Dolla $ign)",
+      "title": "Work from Home",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=5GL9JoH4Sws",
+      "youtube_id": "5GL9JoH4Sws",
+      "youtube_title": "Fifth Harmony - Work from Home (Official Video) ft. Ty Dolla $ign"
+    },
+    {
+      "number": 335,
+      "artist": "Tina Turner",
+      "title": "Private Dancer",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=d4QnalIHlVc",
+      "youtube_id": "d4QnalIHlVc",
+      "youtube_title": "Tina Turner - Private Dancer (Official Video) [4K]"
+    },
+    {
+      "number": 336,
+      "artist": "Nickelback",
+      "title": "Photograph",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=gjL1CT4mw5k",
+      "youtube_id": "gjL1CT4mw5k",
+      "youtube_title": "Nickelback - Photograph Official Music Video"
+    },
+    {
+      "number": 337,
+      "artist": "Grace Jones",
+      "title": "I've Seen That Face Before (Libertango)",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=nIN3IE3DHqc",
+      "youtube_id": "nIN3IE3DHqc",
+      "youtube_title": "Grace Jones - I've Seen That Face Before (Libertango)"
+    },
+    {
+      "number": 338,
+      "artist": "Ph.D.",
+      "title": "I Won't Let You Down",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=pX0WAE9u_O0",
+      "youtube_id": "pX0WAE9u_O0",
+      "youtube_title": "Ph.D - I Won't Let You Down (1981)"
+    },
+    {
+      "number": 339,
+      "artist": "John Travolta",
+      "title": "You're The One That I Want",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=e__Pp4FxsjU",
+      "youtube_id": "e__Pp4FxsjU",
+      "youtube_title": "You're The One That I Want (From “Grease”)"
+    },
+    {
+      "number": 340,
+      "artist": "Pitbull",
+      "title": "I Know You Want Me (Calle Ocho)",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=i-6idBTkRb4",
+      "youtube_id": "i-6idBTkRb4",
+      "youtube_title": "I Know You Want Me (Calle Ocho)"
+    },
+    {
+      "number": 341,
+      "artist": "Bobby Brown",
+      "title": "Two Can Play That Game",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=c_W3uq8W-U8",
+      "youtube_id": "c_W3uq8W-U8",
+      "youtube_title": "Bobby Brown - Two Can Play That Game (1992) (4K Tunez UK)"
+    },
+    {
+      "number": 342,
+      "artist": "Lizzo",
+      "title": "About Damn Time",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=tRQe3HjZEzw",
+      "youtube_id": "tRQe3HjZEzw",
+      "youtube_title": "About Damn Time"
+    },
+    {
+      "number": 343,
+      "artist": "The Moody Blues",
+      "title": "Nights In White Satin",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=lnaInR9KATs",
+      "youtube_id": "lnaInR9KATs",
+      "youtube_title": "The Moody Blues - Nights In White Satin (1967)"
+    },
+    {
+      "number": 344,
+      "artist": "Roxy Music",
+      "title": "Avalon",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=bpA_5a0miWk",
+      "youtube_id": "bpA_5a0miWk",
+      "youtube_title": "Roxy Music - Avalon"
+    },
+    {
+      "number": 345,
+      "artist": "Billy Ocean",
+      "title": "When the Going Gets Tough, The Tough Get Going",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=-n3sUWR4FV4",
+      "youtube_id": "-n3sUWR4FV4",
+      "youtube_title": "Billy Ocean - When the Going Gets Tough; the Tough Get Going (Official Video)"
+    },
+    {
+      "number": 346,
+      "artist": "Rihanna",
+      "title": "Pon de Replay",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=oEauWw9ZGrA",
+      "youtube_id": "oEauWw9ZGrA",
+      "youtube_title": "Rihanna - Pon de Replay (Internet Version)"
+    },
+    {
+      "number": 347,
+      "artist": "Alesha Dixon",
+      "title": "The Boy Does Nothing",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=nAeLZs1JSR8",
+      "youtube_id": "nAeLZs1JSR8",
+      "youtube_title": "Alesha Dixon - The Boy Does Nothing (Official Music Video)"
+    },
+    {
+      "number": 348,
+      "artist": "Eternal",
+      "title": "I Wanna Be the Only One (feat. Bebe Winans)",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=IHNPlhUcpi4",
+      "youtube_id": "IHNPlhUcpi4",
+      "youtube_title": "I Wanna Be the Only One (feat. Bebe Winans)"
+    },
+    {
+      "number": 349,
+      "artist": "Tom Grennan",
+      "title": "Little Bit of Love",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=SsdkvYdSzlg",
+      "youtube_id": "SsdkvYdSzlg",
+      "youtube_title": "Tom Grennan - Little Bit of Love (Official Video)"
+    },
+    {
+      "number": 350,
+      "artist": "Purple Disco Machine",
+      "title": "Hypnotized",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=UbYQErtM9Zk",
+      "youtube_id": "UbYQErtM9Zk",
+      "youtube_title": "Purple Disco Machine; Sophie and the Giants - Hypnotized (Official Video)"
+    },
+    {
+      "number": 351,
+      "artist": "Fergie",
+      "title": "Big Girls Don't Cry (Personal)",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=agrXgrAgQ0U",
+      "youtube_id": "agrXgrAgQ0U",
+      "youtube_title": "Fergie - Big Girls Don't Cry (Personal) (Official Music Video)"
+    },
+    {
+      "number": 352,
+      "artist": "Martin Garrix",
+      "title": "Animals",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=IPYTxAHeR_o",
+      "youtube_id": "IPYTxAHeR_o",
+      "youtube_title": "Martin Garrix - Animals (Official Video)"
+    },
+    {
+      "number": 353,
+      "artist": "Taylor Swift",
+      "title": "Look What You Made Me Do",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=8Uo7yjvTt_0",
+      "youtube_id": "8Uo7yjvTt_0",
+      "youtube_title": "Taylor Swift - Look What You Made Me Do // Lyrics + Español // Video Oficial"
+    },
+    {
+      "number": 354,
+      "artist": "Ottawan",
+      "title": "Hands Up",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=L2pihJJpP80",
+      "youtube_id": "L2pihJJpP80",
+      "youtube_title": "Ottawan - Hands Up (Official Audio)"
+    },
+    {
+      "number": 355,
+      "artist": "Take That",
+      "title": "Babe",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=MviFdVHltEM",
+      "youtube_id": "MviFdVHltEM",
+      "youtube_title": "Take That - Babe (Official Video)"
+    },
+    {
+      "number": 356,
+      "artist": "U.S.A. For Africa",
+      "title": "We Are The World",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=182f6dTagkU",
+      "youtube_id": "182f6dTagkU",
+      "youtube_title": "We Are The World (Official Music Video) [Enhanced Video Version]"
+    },
+    {
+      "number": 357,
+      "artist": "Bobby Vee",
+      "title": "Take Good Care Of My Baby",
+      "year": 1961,
+      "youtube_url": "https://www.youtube.com/watch?v=lV7RTZKE6Dw",
+      "youtube_id": "lV7RTZKE6Dw",
+      "youtube_title": "Bobby Vee - Take Good Care Of My Baby  (1961)"
+    },
+    {
+      "number": 358,
+      "artist": "Fleetwood Mac",
+      "title": "Dreams",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=Y3ywicffOj4",
+      "youtube_id": "Y3ywicffOj4",
+      "youtube_title": "Fleetwood Mac - Dreams (Official Music Video) [4K]"
+    },
+    {
+      "number": 359,
+      "artist": "Alan Walker",
+      "title": "Alone, Pt. II",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=Eu3RwqAI9z8",
+      "youtube_id": "Eu3RwqAI9z8",
+      "youtube_title": "Lionel Messi 2021 [BLACK RIGHT-POINTING POINTER] Alan Walker & Ava Max - Alone; "
+    },
+    {
+      "number": 360,
+      "artist": "Les Paul & Mary Ford",
+      "title": "Vaya Con Dios",
+      "year": 1953,
+      "youtube_url": "https://www.youtube.com/watch?v=unLABgH6uGc",
+      "youtube_id": "unLABgH6uGc",
+      "youtube_title": "Vaya Con Dios by Les Paul & Mary Ford 1960"
+    },
+    {
+      "number": 361,
+      "artist": "Enrique Iglesias",
+      "title": "Bailamos",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=5sye_VxmNZA",
+      "youtube_id": "5sye_VxmNZA",
+      "youtube_title": "Enrique Iglesias - Bailamos"
+    },
+    {
+      "number": 362,
+      "artist": "Smokie",
+      "title": "Lay Back in the Arms of Someone",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=opJyRioBHp8",
+      "youtube_id": "opJyRioBHp8",
+      "youtube_title": "Smokie - Lay Back in the Arms of Someone (Official Video) (VOD)"
+    },
+    {
+      "number": 363,
+      "artist": "Duran Duran",
+      "title": "The Reflex",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=J5ebkj9x5Ko",
+      "youtube_id": "J5ebkj9x5Ko",
+      "youtube_title": "Duran Duran - The Reflex (Official Music Video)"
+    },
+    {
+      "number": 364,
+      "artist": "Lana Del Rey",
+      "title": "Summertime Sadness",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=TdrL3QxjyVw",
+      "youtube_id": "TdrL3QxjyVw",
+      "youtube_title": "Lana Del Rey - Summertime Sadness (Official Music Video)"
+    },
+    {
+      "number": 365,
+      "artist": "Vicky Leandros",
+      "title": "Après toi",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=nWl9P9HXoB0",
+      "youtube_id": "nWl9P9HXoB0",
+      "youtube_title": "Vicky Leandros  - Après toi - rare TV-video STEREO"
+    },
+    {
+      "number": 366,
+      "artist": "Doris Day",
+      "title": "A Guy Is a Guy",
+      "year": 1952,
+      "youtube_url": "https://www.youtube.com/watch?v=ei_I_poCNFI",
+      "youtube_id": "ei_I_poCNFI",
+      "youtube_title": "Doris Day : A Guy Is A Guy"
+    },
+    {
+      "number": 367,
+      "artist": "Bruce Springsteen",
+      "title": "I'm On Fire",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=lrpXArn3hII",
+      "youtube_id": "lrpXArn3hII",
+      "youtube_title": "Bruce Springsteen - I'm On Fire (Official Video)"
+    },
+    {
+      "number": 368,
+      "artist": "Falco",
+      "title": "Jeanny",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=Urw-iutHw5E",
+      "youtube_id": "Urw-iutHw5E",
+      "youtube_title": "Falco - Jeanny (Video)"
+    },
+    {
+      "number": 369,
+      "artist": "Sweet",
+      "title": "Funny Funny",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=Ywk604JPfj4",
+      "youtube_id": "Ywk604JPfj4",
+      "youtube_title": "THE SWEET Funny Funny"
+    },
+    {
+      "number": 370,
+      "artist": "Charlie Puth",
+      "title": "One Call Away",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=IP4-Idp6BMs",
+      "youtube_id": "IP4-Idp6BMs",
+      "youtube_title": "One Call Away - Charlie Puth (2015)"
+    },
+    {
+      "number": 371,
+      "artist": "La Bouche",
+      "title": "Be My Lover",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=ViP87WipSm0",
+      "youtube_id": "ViP87WipSm0",
+      "youtube_title": "La Bouche - Be My Lover (Official Video)"
+    },
+    {
+      "number": 372,
+      "artist": "Charli xcx",
+      "title": "Boom Clap",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=AOPMlIIg_38",
+      "youtube_id": "AOPMlIIg_38",
+      "youtube_title": "Charli XCX - Boom Clap (The Fault In Our Stars Soundtrack) [Official Video]"
+    },
+    {
+      "number": 373,
+      "artist": "Taylor Dayne",
+      "title": "Tell It to My Heart",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=Ud6sU3AclT4",
+      "youtube_id": "Ud6sU3AclT4",
+      "youtube_title": "Taylor Dayne - Tell It to My Heart"
+    },
+    {
+      "number": 374,
+      "artist": "Camila Cabello",
+      "title": "Don't Go Yet",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=0Kx3sobEBFE",
+      "youtube_id": "0Kx3sobEBFE",
+      "youtube_title": "Camila Cabello - Don't Go Yet (Official Video)"
+    },
+    {
+      "number": 375,
+      "artist": "Avicii",
+      "title": "SOS",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=RnVbU3NYrZw",
+      "youtube_id": "RnVbU3NYrZw",
+      "youtube_title": "Avicii - SOS ft. Aloe Blacc (Unofficial Video)"
+    },
+    {
+      "number": 376,
+      "artist": "Joshua Kadison",
+      "title": "Jessie",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=eHiFBw13BwY",
+      "youtube_id": "eHiFBw13BwY",
+      "youtube_title": "Joshua Kadison - Jessie (Official Video)"
+    },
+    {
+      "number": 377,
+      "artist": "Genesis",
+      "title": "Jesus He Knows Me",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=35K6vQRt67g",
+      "youtube_id": "35K6vQRt67g",
+      "youtube_title": "Genesis - Jesus He Knows Me (Official Music Video)"
+    },
+    {
+      "number": 378,
+      "artist": "Eric Clapton",
+      "title": "Tears in Heaven",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=VVqXLXMch9g",
+      "youtube_id": "VVqXLXMch9g",
+      "youtube_title": "Tears in Heaven"
+    },
+    {
+      "number": 379,
+      "artist": "Justin Bieber",
+      "title": "What Do You Mean?",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=NywWB67Z7zQ",
+      "youtube_id": "NywWB67Z7zQ",
+      "youtube_title": "Justin Bieber - What Do You Mean? (Lyric Video)"
+    },
+    {
+      "number": 380,
+      "artist": "Babyface (feat. Stevie Wonder)",
+      "title": "How Come, How Long",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=lBPEkEOUUp0",
+      "youtube_id": "lBPEkEOUUp0",
+      "youtube_title": "Babyface - How Come; How Long"
+    },
+    {
+      "number": 381,
+      "artist": "Beyoncé",
+      "title": "Irreplaceable",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=2EwViQxSJJQ",
+      "youtube_id": "2EwViQxSJJQ",
+      "youtube_title": "Beyoncé - Irreplaceable"
+    },
+    {
+      "number": 382,
+      "artist": "Drake",
+      "title": "Toosie Slide",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=x7IBEq9iOkc",
+      "youtube_id": "x7IBEq9iOkc",
+      "youtube_title": "Drake - Toosie Slide (Lyrics)"
+    },
+    {
+      "number": 383,
+      "artist": "Simply Red",
+      "title": "Sunrise",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=PE3g2zeBVQQ",
+      "youtube_id": "PE3g2zeBVQQ",
+      "youtube_title": "Simply Red - Sunrise (Official Remastered Video)"
+    },
+    {
+      "number": 384,
+      "artist": "Lenny Kravitz",
+      "title": "Are You Gonna Go My Way",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=8LhCd1W2V0Q",
+      "youtube_id": "8LhCd1W2V0Q",
+      "youtube_title": "Lenny Kravitz - Are You Gonna Go My Way (Official Music Video)"
+    },
+    {
+      "number": 385,
+      "artist": "Extreme",
+      "title": "More Than Words",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=UrIiLvg58SY",
+      "youtube_id": "UrIiLvg58SY",
+      "youtube_title": "Extreme - More Than Words (Official Music Video)"
+    },
+    {
+      "number": 386,
+      "artist": "James Bay",
+      "title": "Hold Back The River",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=mqiH0ZSkM9I",
+      "youtube_id": "mqiH0ZSkM9I",
+      "youtube_title": "James Bay - Hold Back The River"
+    },
+    {
+      "number": 387,
+      "artist": "Phil Collins",
+      "title": "I Wish It Would Rain Down",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=JGb_E3UzDXk",
+      "youtube_id": "JGb_E3UzDXk",
+      "youtube_title": "I Wish It Would Rain Down (2016 Remaster)"
+    },
+    {
+      "number": 388,
+      "artist": "Boyz II Men",
+      "title": "End Of The Road",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=zDKO6XYXioc",
+      "youtube_id": "zDKO6XYXioc",
+      "youtube_title": "Boyz II Men - End Of The Road"
+    },
+    {
+      "number": 389,
+      "artist": "Silk",
+      "title": "Freak Me",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=Ry6XUsow4Vg",
+      "youtube_id": "Ry6XUsow4Vg",
+      "youtube_title": "Freak Me - Silk"
+    },
+    {
+      "number": 390,
+      "artist": "Paper Lace",
+      "title": "The Night Chicago Died",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=9xVFSJE7qfI",
+      "youtube_id": "9xVFSJE7qfI",
+      "youtube_title": "The Night Chicago Died (Re-Recorded)"
+    },
+    {
+      "number": 391,
+      "artist": "Sam Smith (feat. Kim Petras)",
+      "title": "Unholy",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=Uq9gPaIzbe8",
+      "youtube_id": "Uq9gPaIzbe8",
+      "youtube_title": "Sam Smith; Kim Petras - Unholy (Official Music Video)"
+    },
+    {
+      "number": 392,
+      "artist": "Dire Straits",
+      "title": "Money For Nothing",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=wTP2RUD_cL0",
+      "youtube_id": "wTP2RUD_cL0",
+      "youtube_title": "Dire Straits - Money For Nothing (Official Music Video)"
+    },
+    {
+      "number": 393,
+      "artist": "Benson Boone",
+      "title": "In The Stars",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=HPR-VwzbDRg",
+      "youtube_id": "HPR-VwzbDRg",
+      "youtube_title": "Benson Boone - In The Stars (Official Music Video)"
+    },
+    {
+      "number": 394,
+      "artist": "Westlife",
+      "title": "If I Let You Go",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=7NrQei36fJk",
+      "youtube_id": "7NrQei36fJk",
+      "youtube_title": "Westlife - If I Let You Go (Official Video)"
+    },
+    {
+      "number": 395,
+      "artist": "No Doubt",
+      "title": "Hey Baby",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=wt1YkGO2Ieo",
+      "youtube_id": "wt1YkGO2Ieo",
+      "youtube_title": "No Doubt - Hey Baby"
+    },
+    {
+      "number": 396,
+      "artist": "Roxette",
+      "title": "Fading Like A Flower (Every Time You Leave)",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=nug4fi_L4JY",
+      "youtube_id": "nug4fi_L4JY",
+      "youtube_title": "Roxette - Fading Like A Flower (Every Time You Leave) - (Official video remaster"
+    },
+    {
+      "number": 397,
+      "artist": "Dua Lipa",
+      "title": "Don't Start Now",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=oygrmJFKYZY",
+      "youtube_id": "oygrmJFKYZY",
+      "youtube_title": "Dua Lipa - Don't Start Now (Official Music Video)"
+    },
+    {
+      "number": 398,
+      "artist": "The Beatles",
+      "title": "Yesterday",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=NrgmdOz227I",
+      "youtube_id": "NrgmdOz227I",
+      "youtube_title": "Yesterday (Remastered 2009)"
+    },
+    {
+      "number": 399,
+      "artist": "The Weeknd",
+      "title": "Blinding Lights",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=fHI8X4OXluQ",
+      "youtube_id": "fHI8X4OXluQ",
+      "youtube_title": "The Weeknd - Blinding Lights (Official Audio)"
+    },
+    {
+      "number": 400,
+      "artist": "Camila Cabello",
+      "title": "Havana (feat. Young Thug)",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=BQ0mxQXmLsk",
+      "youtube_id": "BQ0mxQXmLsk",
+      "youtube_title": "Camila Cabello - Havana (Official Video) ft. Young Thug"
+    },
+    {
+      "number": 401,
+      "artist": "Sabrina Carpenter",
+      "title": "Please Please Please",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=jDw6Dm5DQ-M",
+      "youtube_id": "jDw6Dm5DQ-M",
+      "youtube_title": "Sabrina Carpenter - Please Please Please in the Live Lounge"
+    },
+    {
+      "number": 402,
+      "artist": "Shania Twain",
+      "title": "That Don't Impress Me Much",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=mqFLXayD6e8",
+      "youtube_id": "mqFLXayD6e8",
+      "youtube_title": "Shania Twain - That Don't Impress Me Much (Official Music Video)"
+    },
+    {
+      "number": 403,
+      "artist": "Alphaville",
+      "title": "Forever Young",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=YHRvDo8rUoQ",
+      "youtube_id": "YHRvDo8rUoQ",
+      "youtube_title": "Alphaville - Forever Young (Official Video HD)"
+    },
+    {
+      "number": 404,
+      "artist": "Jamiroquai",
+      "title": "Cosmic Girl",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=D-NvQ6VJYtE",
+      "youtube_id": "D-NvQ6VJYtE",
+      "youtube_title": "Jamiroquai - Cosmic Girl (Video)"
+    },
+    {
+      "number": 405,
+      "artist": "Patsy Cline",
+      "title": "Crazy",
+      "year": 1961,
+      "youtube_url": "https://www.youtube.com/watch?v=YWKeuYcDAoo",
+      "youtube_id": "YWKeuYcDAoo",
+      "youtube_title": "Patsy Cline - Crazy (Official Video) ft. The Jordanaires"
+    },
+    {
+      "number": 406,
+      "artist": "Jon Secada",
+      "title": "Just Another Day",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=B6LhWbQthAI",
+      "youtube_id": "B6LhWbQthAI",
+      "youtube_title": "Jon Secada - Just Another Day"
+    },
+    {
+      "number": 407,
+      "artist": "Black Eyed Peas",
+      "title": "Shut Up",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=KRzMtlZjXpU",
+      "youtube_id": "KRzMtlZjXpU",
+      "youtube_title": "The Black Eyed Peas - Shut Up"
+    },
+    {
+      "number": 408,
+      "artist": "James Morrison",
+      "title": "You Give Me Something",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=UZp6dhheriM",
+      "youtube_id": "UZp6dhheriM",
+      "youtube_title": "James Morrison - You Give Me Something"
+    },
+    {
+      "number": 409,
+      "artist": "Mark Ambor",
+      "title": "Belong Together",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=r0c9Q21AfLA",
+      "youtube_id": "r0c9Q21AfLA",
+      "youtube_title": "Mark Ambor - Belong Together (Official Visualizer)"
+    },
+    {
+      "number": 410,
+      "artist": "Pat Boone",
+      "title": "Love Letters In The Sand",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=BqWXK957jnM",
+      "youtube_id": "BqWXK957jnM",
+      "youtube_title": "Love Letters In The Sand - Pat Boone (With Lyrics)"
+    },
+    {
+      "number": 411,
+      "artist": "TLC",
+      "title": "Unpretty",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=g2gy1Evb1Kg",
+      "youtube_id": "g2gy1Evb1Kg",
+      "youtube_title": "TLC - Unpretty (Official HD Video)"
+    },
+    {
+      "number": 412,
+      "artist": "Live",
+      "title": "Overcome",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=jpCa7Ay596M",
+      "youtube_id": "jpCa7Ay596M",
+      "youtube_title": "Live - Overcome (with Ground Zero Footage)"
+    },
+    {
+      "number": 413,
+      "artist": "Brenda Lee",
+      "title": "I'm Sorry",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=uFIF0Jfw25U",
+      "youtube_id": "uFIF0Jfw25U",
+      "youtube_title": "Brenda Lee | [PENSIVE FACE]I'm Sorry (1960) VHS Music Video #60smusic"
+    },
+    {
+      "number": 414,
+      "artist": "Culture Club",
+      "title": "Do You Really Want To Hurt Me",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=2nXGPZaTKik",
+      "youtube_id": "2nXGPZaTKik",
+      "youtube_title": "Culture Club - Do You Really Want To Hurt Me"
+    },
+    {
+      "number": 415,
+      "artist": "Tom Odell",
+      "title": "Another Love",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=MwpMEbgC7DA",
+      "youtube_id": "MwpMEbgC7DA",
+      "youtube_title": "Tom Odell - Another Love (Official Video)"
+    },
+    {
+      "number": 416,
+      "artist": "Marshmello (with Jonas Brothers)",
+      "title": "Leave Before You Love Me",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=hmUyEDG7Jy0",
+      "youtube_id": "hmUyEDG7Jy0",
+      "youtube_title": "Marshmello x Jonas Brothers - Leave Before You Love Me (Official Music Video)"
+    },
+    {
+      "number": 417,
+      "artist": "The New Seekers",
+      "title": "You Won't Find Another Fool Like Me",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=2AVddl3Y7o0",
+      "youtube_id": "2AVddl3Y7o0",
+      "youtube_title": "UK 'Official' no. 1; (77) The New Seekers feat. Lyn Paul - You Won't Find Anothe"
+    },
+    {
+      "number": 418,
+      "artist": "Scott McKenzie",
+      "title": "San Francisco (Be Sure to Wear Flowers in Your Hair)",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=LAX5GgvS-8s",
+      "youtube_id": "LAX5GgvS-8s",
+      "youtube_title": "San Francisco (Be Sure to Wear Flowers In Your Hair)"
+    },
+    {
+      "number": 419,
+      "artist": "Musical Youth",
+      "title": "Pass The Dutchie",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=EsyUa63NM1E",
+      "youtube_id": "EsyUa63NM1E",
+      "youtube_title": "Musical Youth - Pass The Dutchie"
+    },
+    {
+      "number": 420,
+      "artist": "10cc",
+      "title": "I'm Not In Love",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=STugQ0X1NoI",
+      "youtube_id": "STugQ0X1NoI",
+      "youtube_title": "10cc - I'm Not In Love"
+    },
+    {
+      "number": 421,
+      "artist": "Jim Reeves",
+      "title": "He'll Have to Go",
+      "year": 1959,
+      "youtube_url": "https://www.youtube.com/watch?v=tvm1pVLc3ao",
+      "youtube_id": "tvm1pVLc3ao",
+      "youtube_title": "Jim Reeves | He'll Have To Go (1959) | Music Video | Best Music Of The 50s"
+    },
+    {
+      "number": 422,
+      "artist": "Sia",
+      "title": "The Greatest",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=GKSRyLdjsPA",
+      "youtube_id": "GKSRyLdjsPA",
+      "youtube_title": "Sia - The Greatest (Official Video)"
+    },
+    {
+      "number": 423,
+      "artist": "Glen Campbell",
+      "title": "Rhinestone Cowboy",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=8kAU3B9Pi_U",
+      "youtube_id": "8kAU3B9Pi_U",
+      "youtube_title": "Glen Campbell - Rhinestone Cowboy"
+    },
+    {
+      "number": 424,
+      "artist": "Justin Bieber",
+      "title": "Yummy",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=8EJ3zbKTWQ8",
+      "youtube_id": "8EJ3zbKTWQ8",
+      "youtube_title": "Justin Bieber - Yummy (Official Video)"
+    },
+    {
+      "number": 425,
+      "artist": "Kings of Leon",
+      "title": "Sex on Fire",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=RF0HhrwIwp0",
+      "youtube_id": "RF0HhrwIwp0",
+      "youtube_title": "Kings Of Leon - Sex on Fire (Official Video)"
+    },
+    {
+      "number": 426,
+      "artist": "Cock Robin",
+      "title": "The Promise You Made",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=3pk3A_QSINI",
+      "youtube_id": "3pk3A_QSINI",
+      "youtube_title": "Cock Robin - The Promise You Made"
+    },
+    {
+      "number": 427,
+      "artist": "Phil Collins",
+      "title": "In The Air Tonight",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=YkADj0TPrJA",
+      "youtube_id": "YkADj0TPrJA",
+      "youtube_title": "Phil Collins - In The Air Tonight (Official Music Video)"
+    },
+    {
+      "number": 428,
+      "artist": "Steve Harley",
+      "title": "Make Me Smile (Come up and See Me)",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=dAoaVU3-ve0",
+      "youtube_id": "dAoaVU3-ve0",
+      "youtube_title": "Steve Harley & Cockney Rebel - Make Me Smile (Come Up And See Me) (Official Musi"
+    },
+    {
+      "number": 429,
+      "artist": "Missy Elliott (feat. Ciara & Fat Man Scoop)",
+      "title": "Lose Control",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=_EteTXbBSw4",
+      "youtube_id": "_EteTXbBSw4",
+      "youtube_title": "Missy Elliott - Lose Control (feat. Ciara & Fat Man Scoop) [Legendado]"
+    },
+    {
+      "number": 430,
+      "artist": "Alex Warren",
+      "title": "Carry You Home",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=d4iGZ_jP-1U",
+      "youtube_id": "d4iGZ_jP-1U",
+      "youtube_title": "Alex Warren - Carry You Home (Official Video)"
+    },
+    {
+      "number": 431,
+      "artist": "Gavin DeGraw",
+      "title": "I Don't Want to Be",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=8gFCW3PHBws",
+      "youtube_id": "8gFCW3PHBws",
+      "youtube_title": "Gavin DeGraw - I Don't Want To Be (Official Video)"
+    },
+    {
+      "number": 432,
+      "artist": "Brian Hyland",
+      "title": "Itsy Bitsy Teeny Weeny Yellow Polka Dot Bikini",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=E9r2Td2myJk",
+      "youtube_id": "E9r2Td2myJk",
+      "youtube_title": "Itsy Bitsy Teeny Weeny Yellow Polka Dot Bikini"
+    },
+    {
+      "number": 433,
+      "artist": "Bon Jovi",
+      "title": "Always",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=9BMwcO6_hyA",
+      "youtube_id": "9BMwcO6_hyA",
+      "youtube_title": "Bon Jovi - Always (Official Music Video)"
+    },
+    {
+      "number": 434,
+      "artist": "Coldplay",
+      "title": "Paradise",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=1G4isv_Fylg",
+      "youtube_id": "1G4isv_Fylg",
+      "youtube_title": "Coldplay - Paradise (Official Video)"
+    },
+    {
+      "number": 435,
+      "artist": "Ike & Tina Turner",
+      "title": "River Deep - Mountain High",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=zmS-jjVwvmQ",
+      "youtube_id": "zmS-jjVwvmQ",
+      "youtube_title": "River Deep - Mountain High"
+    },
+    {
+      "number": 436,
+      "artist": "Paula Abdul",
+      "title": "Straight Up",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=El1kgCqD7Xk",
+      "youtube_id": "El1kgCqD7Xk",
+      "youtube_title": "Paula Abdul - Straight Up"
+    },
+    {
+      "number": 437,
+      "artist": "Adele",
+      "title": "Rolling in the Deep",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=bDtjO-R0QSo",
+      "youtube_id": "bDtjO-R0QSo",
+      "youtube_title": "Adele - Rolling In The Deep"
+    },
+    {
+      "number": 438,
+      "artist": "Sugababes",
+      "title": "About You Now",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=XvoAvPjADsE",
+      "youtube_id": "XvoAvPjADsE",
+      "youtube_title": "Sugababes - About You Now (Official Video)"
+    },
+    {
+      "number": 439,
+      "artist": "Nelly",
+      "title": "Ride Wit Me",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=RtSDWq6HsJE",
+      "youtube_id": "RtSDWq6HsJE",
+      "youtube_title": "Nelly - Ride Wit Me (Official Music Video) ft. St. Lunatics"
+    },
+    {
+      "number": 440,
+      "artist": "Neneh Cherry",
+      "title": "Manchild",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=OJ9VBMBS3qE",
+      "youtube_id": "OJ9VBMBS3qE",
+      "youtube_title": "Neneh Cherry - Manchild"
+    },
+    {
+      "number": 441,
+      "artist": "Chuck Berry",
+      "title": "Johnny B. Goode",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=Y-9Y4CCIWnM",
+      "youtube_id": "Y-9Y4CCIWnM",
+      "youtube_title": "Johnny Be Goode"
+    },
+    {
+      "number": 442,
+      "artist": "Bee Gees",
+      "title": "Stayin Alive",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=fNFzfwLM72c",
+      "youtube_id": "fNFzfwLM72c",
+      "youtube_title": "Bee Gees - Stayin' Alive (Official Music Video)"
+    },
+    {
+      "number": 443,
+      "artist": "The Doobie Brothers",
+      "title": "What a Fool Believes",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=qKYQNtF11eg",
+      "youtube_id": "qKYQNtF11eg",
+      "youtube_title": "The Doobie Brothers - What A Fool Believes (Official Music Video) [HD]"
+    },
+    {
+      "number": 444,
+      "artist": "Glenn Medeiros",
+      "title": "Nothing's Gonna Change My Love For You",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=mUg5aEy-8CQ",
+      "youtube_id": "mUg5aEy-8CQ",
+      "youtube_title": "Glenn Medeiros - Nothing's Gonna Change My Love For You (Official 4K Music Video"
+    },
+    {
+      "number": 445,
+      "artist": "Oasis",
+      "title": "Wonderwall",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=bx1Bh8ZvH84",
+      "youtube_id": "bx1Bh8ZvH84",
+      "youtube_title": "Oasis - Wonderwall (Official Video)"
+    },
+    {
+      "number": 446,
+      "artist": "Toni Braxton",
+      "title": "Un-Break My Heart",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=O596XpES1rI",
+      "youtube_id": "O596XpES1rI",
+      "youtube_title": "Un-Break My Heart"
+    },
+    {
+      "number": 447,
+      "artist": "Bill Medley",
+      "title": "(I've Had) The Time of My Life",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=4BQLE_RrTSU",
+      "youtube_id": "4BQLE_RrTSU",
+      "youtube_title": "Bill Medley, Jennifer Warnes - (I've Had) The Time Of My Life (Official HD Video)"
+    },
+    {
+      "number": 448,
+      "artist": "Barry Manilow",
+      "title": "Mandy",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=AvGpvQbkccE",
+      "youtube_id": "AvGpvQbkccE",
+      "youtube_title": "Barry Manilow - Mandy (Audio)"
+    },
+    {
+      "number": 449,
+      "artist": "Anastacia",
+      "title": "Left Outside Alone",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=uzR5jM9UeJA",
+      "youtube_id": "uzR5jM9UeJA",
+      "youtube_title": "Anastacia - Left Outside Alone (Official Music Video)"
+    },
+    {
+      "number": 450,
+      "artist": "Bryan Adams",
+      "title": "Summer Of '69",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=eFjjO_lhf9c",
+      "youtube_id": "eFjjO_lhf9c",
+      "youtube_title": "Bryan Adams - Summer Of '69 (Official Music Video)"
+    },
+    {
+      "number": 451,
+      "artist": "Gibson Brothers",
+      "title": "Que Sera Mi Vida",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=EsyUa63NM1E",
+      "youtube_id": "EsyUa63NM1E",
+      "youtube_title": "Musical Youth - Pass The Dutchie"
+    },
+    {
+      "number": 452,
+      "artist": "Smokey Robinson & The Miracles",
+      "title": "The Tears Of A Clown",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=51B55OQysj8",
+      "youtube_id": "51B55OQysj8",
+      "youtube_title": "Smokey Robinson & The Miracles - The Tears Of A Clown (Lyric Video)"
+    },
+    {
+      "number": 453,
+      "artist": "M/A/R/R/S",
+      "title": "Pump up the Volume",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=QWMcUxU6mnA",
+      "youtube_id": "QWMcUxU6mnA",
+      "youtube_title": "MARRS - Pump Up The Volume"
+    },
+    {
+      "number": 454,
+      "artist": "Robert Plant",
+      "title": "Big Log",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=FxSsol3Zd7k",
+      "youtube_id": "FxSsol3Zd7k",
+      "youtube_title": "Robert Plant - Big Log (Official Video) [HD REMASTERED]"
+    },
+    {
+      "number": 455,
+      "artist": "Selena Gomez",
+      "title": "Back To You",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=VY1eFxgRR-k",
+      "youtube_id": "VY1eFxgRR-k",
+      "youtube_title": "Selena Gomez - Back To You"
+    },
+    {
+      "number": 456,
+      "artist": "The Weeknd",
+      "title": "Can't Feel My Face",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=KEI4qSrkPAs",
+      "youtube_id": "KEI4qSrkPAs",
+      "youtube_title": "The Weeknd - Can't Feel My Face (Official Video)"
+    },
+    {
+      "number": 457,
+      "artist": "Electric Light Orchestra",
+      "title": "Mr. Blue Sky",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=aQUlA8Hcv4s",
+      "youtube_id": "aQUlA8Hcv4s",
+      "youtube_title": "Electric Light Orchestra - Mr. Blue Sky (Official Video)"
+    },
+    {
+      "number": 458,
+      "artist": "U2",
+      "title": "I Still Haven't Found What I'm Looking For",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=e3-5YC_oHjE",
+      "youtube_id": "e3-5YC_oHjE",
+      "youtube_title": "U2 - I Still Haven't Found What I'm Looking For (Official Music Video)"
+    },
+    {
+      "number": 459,
+      "artist": "Katy Perry",
+      "title": "Hot N Cold",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=kTHNpusq654",
+      "youtube_id": "kTHNpusq654",
+      "youtube_title": "Katy Perry - Hot N Cold (Official Music Video)"
+    },
+    {
+      "number": 460,
+      "artist": "Spice Girls",
+      "title": "Goodbye",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=eegDtyrSUZw",
+      "youtube_id": "eegDtyrSUZw",
+      "youtube_title": "Spice Girls - Goodbye (Official Music Video)"
+    },
+    {
+      "number": 461,
+      "artist": "Diana King",
+      "title": "Shy Guy",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=xn9LQZ5tdys",
+      "youtube_id": "xn9LQZ5tdys",
+      "youtube_title": "Diana King - Shy Guy (Official Video)"
+    },
+    {
+      "number": 462,
+      "artist": "Lauren Daigle",
+      "title": "You Say",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=sIaT8Jl2zpI",
+      "youtube_id": "sIaT8Jl2zpI",
+      "youtube_title": "Lauren Daigle - You Say (Official Music Video)"
+    },
+    {
+      "number": 463,
+      "artist": "Cartoons",
+      "title": "Witch Doctor",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=UNAr5tzZxdk",
+      "youtube_id": "UNAr5tzZxdk",
+      "youtube_title": "Cartoons - Witch Doctor"
+    },
+    {
+      "number": 464,
+      "artist": "Paul Young",
+      "title": "Come Back and Stay",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=aeeJhEpeUfc",
+      "youtube_id": "aeeJhEpeUfc",
+      "youtube_title": "Paul Young - Come Back and Stay (Official Video)"
+    },
+    {
+      "number": 465,
+      "artist": "Beyoncé",
+      "title": "Crazy In Love (feat. JAYZ)",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=ViwtNLUqkMY",
+      "youtube_id": "ViwtNLUqkMY",
+      "youtube_title": "Beyoncé - Crazy In Love ft. JAY Z"
+    },
+    {
+      "number": 466,
+      "artist": "Heatwave",
+      "title": "Boogie Nights",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=GTR27qWXGqU",
+      "youtube_id": "GTR27qWXGqU",
+      "youtube_title": "Heatwave - Boogie Nights (Official HD Video)"
+    },
+    {
+      "number": 467,
+      "artist": "ABBA",
+      "title": "Voulez-Vous",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=za05HBtGsgU",
+      "youtube_id": "za05HBtGsgU",
+      "youtube_title": "ABBA - Voulez-Vous"
+    },
+    {
+      "number": 468,
+      "artist": "Miley Cyrus",
+      "title": "The Climb",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=NG2zyeVRcbs",
+      "youtube_id": "NG2zyeVRcbs",
+      "youtube_title": "Miley Cyrus - The Climb"
+    },
+    {
+      "number": 469,
+      "artist": "Guns N' Roses",
+      "title": "Welcome To The Jungle",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=o1tj2zJ2Wvg",
+      "youtube_id": "o1tj2zJ2Wvg",
+      "youtube_title": "Guns N' Roses - Welcome To The Jungle"
+    },
+    {
+      "number": 470,
+      "artist": "Gipsy Kings",
+      "title": "Volare (Nel Blu di Pinto di Blu)",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=X8TOhb_4jU0",
+      "youtube_id": "X8TOhb_4jU0",
+      "youtube_title": "Gipsy Kings - Volare (Nel Blu di Pinto di Blu) (Official HD Video)"
+    },
+    {
+      "number": 471,
+      "artist": "The Roots",
+      "title": "The Seed (2.0)",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=ojC0mg2hJCc",
+      "youtube_id": "ojC0mg2hJCc",
+      "youtube_title": "The Roots - The Seed (2.0) (Official Music Video) ft. Cody ChesnuTT"
+    },
+    {
+      "number": 472,
+      "artist": "Ray Charles",
+      "title": "Georgia on My Mind",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=08PSxzFsawA",
+      "youtube_id": "08PSxzFsawA",
+      "youtube_title": "Ray Charles - Georgia on My Mind"
+    },
+    {
+      "number": 473,
+      "artist": "George Michael",
+      "title": "Freedom! '90",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=diYAc7gB-0A",
+      "youtube_id": "diYAc7gB-0A",
+      "youtube_title": "George Michael - Freedom! '90 (Official Video)"
+    },
+    {
+      "number": 474,
+      "artist": "Bob Dylan",
+      "title": "Blowin' in the Wind",
+      "year": 1962,
+      "youtube_url": "https://www.youtube.com/watch?v=MMFj8uDubsE",
+      "youtube_id": "MMFj8uDubsE",
+      "youtube_title": "Bob Dylan - Blowin' in the Wind (Official Audio)"
+    },
+    {
+      "number": 475,
+      "artist": "The Veronicas",
+      "title": "Untouched",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=uKqriTRYInY",
+      "youtube_id": "uKqriTRYInY",
+      "youtube_title": "The Veronicas - Untouched (Official Music Video)"
+    },
+    {
+      "number": 476,
+      "artist": "Dolly Parton",
+      "title": "9 to 5",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=E4OzdyxbOuU",
+      "youtube_id": "E4OzdyxbOuU",
+      "youtube_title": "9 to 5"
+    },
+    {
+      "number": 477,
+      "artist": "Steely Dan",
+      "title": "Rikki Don't Lose That Number",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=mFWqPg3rO8I",
+      "youtube_id": "mFWqPg3rO8I",
+      "youtube_title": "Steely Dan - Rikki Don't Lose That Number (Say Anything...) (1989)"
+    },
+    {
+      "number": 478,
+      "artist": "Perry Como",
+      "title": "Papa Loves Mambo",
+      "year": 1954,
+      "youtube_url": "https://www.youtube.com/watch?v=RMIXdeaMtDU",
+      "youtube_id": "RMIXdeaMtDU",
+      "youtube_title": "Papa Loves Mambo - Perry Como (Official Video -HD)"
+    },
+    {
+      "number": 479,
+      "artist": "Commodores",
+      "title": "Nightshift",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=FrkEDe6Ljqs",
+      "youtube_id": "FrkEDe6Ljqs",
+      "youtube_title": "Commodores - Nightshift (Official Music Video)"
+    },
+    {
+      "number": 480,
+      "artist": "Amy Winehouse",
+      "title": "Rehab",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=KUmZp8pR1uc",
+      "youtube_id": "KUmZp8pR1uc",
+      "youtube_title": "Amy Winehouse - Rehab"
+    },
+    {
+      "number": 481,
+      "artist": "Françoise Hardy",
+      "title": "Tous les garçons et les filles",
+      "year": 1962,
+      "youtube_url": "https://www.youtube.com/watch?v=92HZnCfwfp0",
+      "youtube_id": "92HZnCfwfp0",
+      "youtube_title": "Tous les garçons et les filles"
+    },
+    {
+      "number": 482,
+      "artist": "Faith Hill",
+      "title": "There You'll Be",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=tR4l6f8wJuU",
+      "youtube_id": "tR4l6f8wJuU",
+      "youtube_title": "Faith Hill - There You'll Be Official Video"
+    },
+    {
+      "number": 483,
+      "artist": "Sara Bareilles",
+      "title": "Love Song",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=qi7Yh16dA0w",
+      "youtube_id": "qi7Yh16dA0w",
+      "youtube_title": "Sara Bareilles - Love Song (Official HD Video)"
+    },
+    {
+      "number": 484,
+      "artist": "Nina Simone",
+      "title": "Ain't Got No / I Got Life",
+      "year": 1968,
+      "youtube_url": "https://www.youtube.com/watch?v=IIGzfOkfe3c",
+      "youtube_id": "IIGzfOkfe3c",
+      "youtube_title": "Ain't Got No / I Got Life - Nina Simone 1968"
+    },
+    {
+      "number": 485,
+      "artist": "Destiny's Child",
+      "title": "Independent Women, Pt. 1",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=0lPQZni7I18",
+      "youtube_id": "0lPQZni7I18",
+      "youtube_title": "Destiny's Child - Independent Women Part I (Official HD Video)"
+    },
+    {
+      "number": 486,
+      "artist": "Bobby Brown",
+      "title": "My Prerogative",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=5cDLZqe735k",
+      "youtube_id": "5cDLZqe735k",
+      "youtube_title": "Bobby Brown - My Prerogative"
+    },
+    {
+      "number": 487,
+      "artist": "Status Quo",
+      "title": "Down Down",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=y6P59wTVL_o",
+      "youtube_id": "y6P59wTVL_o",
+      "youtube_title": "Status Quo - Down Down (1975)"
+    },
+    {
+      "number": 488,
+      "artist": "Sinéad O'Connor",
+      "title": "Nothing Compares 2 U",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=0-EF60neguk",
+      "youtube_id": "0-EF60neguk",
+      "youtube_title": "Sinéad O'Connor - Nothing Compares 2 U (Official Music Video) [HD]"
+    },
+    {
+      "number": 489,
+      "artist": "The Communards (with Sarah Jane Morris)",
+      "title": "Don't Leave Me This Way",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=YME2qoFjHac",
+      "youtube_id": "YME2qoFjHac",
+      "youtube_title": "The Communards - Don't Leave Me This Way (Official Video)"
+    },
+    {
+      "number": 490,
+      "artist": "Ariana Grande",
+      "title": "Problem",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=SoJ8s90NLc4",
+      "youtube_id": "SoJ8s90NLc4",
+      "youtube_title": "Ariana Grande - Problem (Official Lyric Video) ft. Iggy Azalea"
+    },
+    {
+      "number": 491,
+      "artist": "3T",
+      "title": "Anything",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=EBoX-wYhs-U",
+      "youtube_id": "EBoX-wYhs-U",
+      "youtube_title": "3T - Anything"
+    },
+    {
+      "number": 492,
+      "artist": "East 17",
+      "title": "It's Alright",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=tP_WRk-xV7I",
+      "youtube_id": "tP_WRk-xV7I",
+      "youtube_title": "East 17 - It's Alright (Official Video)"
+    },
+    {
+      "number": 493,
+      "artist": "Maroon 5",
+      "title": "Payphone",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=KRaWnd3LJfs",
+      "youtube_id": "KRaWnd3LJfs",
+      "youtube_title": "Maroon 5 - Payphone ft. Wiz Khalifa (Explicit) (Official Music Video)"
+    },
+    {
+      "number": 494,
+      "artist": "The Kelly Family",
+      "title": "I Can't Help Myself",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=e1xkb9y34YA",
+      "youtube_id": "e1xkb9y34YA",
+      "youtube_title": "The Kelly Family -I Can't Help Myself (Official Video)"
+    },
+    {
+      "number": 495,
+      "artist": "Evanescence",
+      "title": "My Immortal",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=5anLPw0Efmo",
+      "youtube_id": "5anLPw0Efmo",
+      "youtube_title": "Evanescence - My Immortal (Official HD Music Video)"
+    },
+    {
+      "number": 496,
+      "artist": "KC & The Sunshine Band",
+      "title": "Please Don't Go",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=iu4Ff8tbWfM",
+      "youtube_id": "iu4Ff8tbWfM",
+      "youtube_title": "KC and The Sunshine Band - Please Don't Go (1979)"
+    },
+    {
+      "number": 497,
+      "artist": "The Cardigans",
+      "title": "Lovefool",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=NI6aOFI7hms",
+      "youtube_id": "NI6aOFI7hms",
+      "youtube_title": "The Cardigans - Lovefool (Official Music Video)"
+    },
+    {
+      "number": 498,
+      "artist": "Liberty X",
+      "title": "Just A Little",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=WvI9PIlTqrU",
+      "youtube_id": "WvI9PIlTqrU",
+      "youtube_title": "Liberty X - Just A Little (Re-upload)"
+    },
+    {
+      "number": 499,
+      "artist": "Led Zeppelin",
+      "title": "Stairway to Heaven",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=QkF3oxziUI4",
+      "youtube_id": "QkF3oxziUI4",
+      "youtube_title": "Led Zeppelin - Stairway To Heaven (Official Audio)"
+    },
+    {
+      "number": 500,
+      "artist": "The Clash",
+      "title": "Should I Stay or Should I Go",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=xMaE6toi4mk",
+      "youtube_id": "xMaE6toi4mk",
+      "youtube_title": "The Clash - Should I Stay or Should I Go (Official Video)"
+    }
+  ]
+}

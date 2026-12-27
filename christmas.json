@@ -1,0 +1,1391 @@
+{
+  "name": "Christmas",
+  "songs": [
+    {
+      "number": 1,
+      "artist": "Amy Grant",
+      "title": "Grown-Up Christmas List",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=RmF2rsDHOZc",
+      "youtube_id": "RmF2rsDHOZc",
+      "youtube_title": "Amy Grant - Grown Up Christmas List (Official Music Video)"
+    },
+    {
+      "number": 2,
+      "artist": "Faith Hill",
+      "title": "Where Are You Christmas",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=P1qXL1cEgi4",
+      "youtube_id": "P1qXL1cEgi4",
+      "youtube_title": "Where Are You Christmas (From  Dr. Seuss' How The Grinch Stole Christmas  Soundt"
+    },
+    {
+      "number": 3,
+      "artist": "Bing Crosby",
+      "title": "White Christmas",
+      "year": 1941,
+      "youtube_url": "https://www.youtube.com/watch?v=LwT3LS1e9aY",
+      "youtube_id": "LwT3LS1e9aY",
+      "youtube_title": "Bing Crosby - White Christmas (Official 1942 Music Video)"
+    },
+    {
+      "number": 4,
+      "artist": "Margaret Whiting",
+      "title": "Baby, It's Cold Outside",
+      "year": 1949,
+      "youtube_url": "https://www.youtube.com/watch?v=EL77dGKen9M",
+      "youtube_id": "EL77dGKen9M",
+      "youtube_title": "Johnny Mercer and Margaret Whiting - Baby_ It's Cold Outside [1949]"
+    },
+    {
+      "number": 5,
+      "artist": "Helene Fischer",
+      "title": "Fröhliche Weihnacht überall",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=FogVyl1Imnc",
+      "youtube_id": "FogVyl1Imnc",
+      "youtube_title": "Fröhliche Weihnacht überall"
+    },
+    {
+      "number": 6,
+      "artist": "Stevie Wonder",
+      "title": "Someday At Christmas",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=zvPb0DVveHU",
+      "youtube_id": "zvPb0DVveHU",
+      "youtube_title": "Someday At Christmas"
+    },
+    {
+      "number": 7,
+      "artist": "Yvonne Catterfeld",
+      "title": "Winter Wunderland",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=heswtVIG7jQ",
+      "youtube_id": "heswtVIG7jQ",
+      "youtube_title": "Winter Wunderland"
+    },
+    {
+      "number": 8,
+      "artist": "Peter Alexander",
+      "title": "Schneemann",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=yKPQJciE6Tk",
+      "youtube_id": "yKPQJciE6Tk",
+      "youtube_title": "Schneemann"
+    },
+    {
+      "number": 9,
+      "artist": "Reinhard Mey",
+      "title": "Es ist Weihnachtstag",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=vkIlILXmDI0",
+      "youtube_id": "vkIlILXmDI0",
+      "youtube_title": "Reinhard Mey - Es ist Weihnachtstag"
+    },
+    {
+      "number": 10,
+      "artist": "Cyndi Lauper",
+      "title": "Early Christmas Morning",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=6oUjW0AZXBg",
+      "youtube_id": "6oUjW0AZXBg",
+      "youtube_title": "Early Christmas Morning"
+    },
+    {
+      "number": 11,
+      "artist": "Peter Maffay",
+      "title": "Brief an den Weihnachtsmann",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=6OCFU6hocmw",
+      "youtube_id": "6OCFU6hocmw",
+      "youtube_title": "Brief an den Weihnachtsmann"
+    },
+    {
+      "number": 12,
+      "artist": "*NSYNC",
+      "title": "Merry Christmas, Happy Holidays",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=wKj92352UAE",
+      "youtube_id": "wKj92352UAE",
+      "youtube_title": "*NSYNC - Merry Christmas_ Happy Holidays (Official HD Video)"
+    },
+    {
+      "number": 13,
+      "artist": "Vicky Leandros",
+      "title": "O du fröhliche",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=P5wgMedHTGk",
+      "youtube_id": "P5wgMedHTGk",
+      "youtube_title": "Vicky Leandros - Oh; du Fröhliche"
+    },
+    {
+      "number": 14,
+      "artist": "Ed Sheeran",
+      "title": "Merry Christmas",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=Q_yuO8UNGmY",
+      "youtube_id": "Q_yuO8UNGmY",
+      "youtube_title": "Ed Sheeran & Elton John - Merry Christmas [Official Video]"
+    },
+    {
+      "number": 15,
+      "artist": "Marquess",
+      "title": "Und Frieden für die Welt",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=3PuIsQ_fptk",
+      "youtube_id": "3PuIsQ_fptk",
+      "youtube_title": "Und Frieden für die Welt"
+    },
+    {
+      "number": 16,
+      "artist": "Gwen Stefani",
+      "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=3ZT9_H4-hbM",
+      "youtube_id": "3ZT9_H4-hbM",
+      "youtube_title": "Gwen Stefani - You Make It Feel Like Christmas ft. Blake Shelton"
+    },
+    {
+      "number": 17,
+      "artist": "Marianne Rosenberg",
+      "title": "Aba Heidschi Bumbeidschi",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=iEJhFn0ehi0",
+      "youtube_id": "iEJhFn0ehi0",
+      "youtube_title": "Aba Heidschi Bumbeidschi"
+    },
+    {
+      "number": 18,
+      "artist": "Arthur Baker And The Backbeat Disciples",
+      "title": "The Message Is Love",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=PNHBO1EHA3A",
+      "youtube_id": "PNHBO1EHA3A",
+      "youtube_title": "Arthur Baker & The Backbeat Disciples - The Message Is Love (LYRICS)"
+    },
+    {
+      "number": 19,
+      "artist": "Melanie Thornton",
+      "title": "Wonderful Dream (Holidays Are Coming)",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=YiBoWNo6xDs",
+      "youtube_id": "YiBoWNo6xDs",
+      "youtube_title": "Melanie Thornton - Wonderful Dream (Holidays Are Coming)"
+    },
+    {
+      "number": 20,
+      "artist": "Rolf Zuckowski",
+      "title": "In der Weihnachtsbäckerei",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=FUMSbUlQ98s",
+      "youtube_id": "FUMSbUlQ98s",
+      "youtube_title": "Rolf Zuckowski - In der Weihnachtsbäckerei 1"
+    },
+    {
+      "number": 21,
+      "artist": "Pentatonix",
+      "title": "That's Christmas to Me",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=pFjdfjrtf1Q",
+      "youtube_id": "pFjdfjrtf1Q",
+      "youtube_title": "Pentatonix - That's Christmas to Me (Official Video)"
+    },
+    {
+      "number": 22,
+      "artist": "John Lennon",
+      "title": "Happy Xmas (War Is Over) - Remastered 2010",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=2Hydkbk9Y6Y",
+      "youtube_id": "2Hydkbk9Y6Y",
+      "youtube_title": "Happy Xmas (War is Over) - John Lennon (1971) 45 Single Vinyl Rip (Merry Christm"
+    },
+    {
+      "number": 23,
+      "artist": "Queen",
+      "title": "A Winter's Tale - 2011 Remaster",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=CjWQZBmJf6M",
+      "youtube_id": "CjWQZBmJf6M",
+      "youtube_title": "Queen - A Winter's Tale (Official Video)"
+    },
+    {
+      "number": 24,
+      "artist": "Katy Perry",
+      "title": "Cozy Little Christmas",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=sg8Gk1iXEIs",
+      "youtube_id": "sg8Gk1iXEIs",
+      "youtube_title": "Katy Perry - Cozy Little Christmas"
+    },
+    {
+      "number": 25,
+      "artist": "José Feliciano",
+      "title": "Feliz Navidad",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=N8NcQzMQN_U",
+      "youtube_id": "N8NcQzMQN_U",
+      "youtube_title": "José Feliciano - Feliz Navidad (Official Audio)"
+    },
+    {
+      "number": 26,
+      "artist": "Vaughn Monroe",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "year": 1945,
+      "youtube_url": "https://www.youtube.com/watch?v=1GPE1Q3zqWU",
+      "youtube_id": "1GPE1Q3zqWU",
+      "youtube_title": "1946 Vaughn Monroe - Let It Snow! Let It Snow! Let It Snow!"
+    },
+    {
+      "number": 27,
+      "artist": "Kelly Clarkson & Ariana Grande",
+      "title": "Santa, Can’t You Hear Me",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=G7461Gf60ug",
+      "youtube_id": "G7461Gf60ug",
+      "youtube_title": "Kelly Clarkson & Ariana Grande - Santa_ Can't You Hear Me (Official Audio)"
+    },
+    {
+      "number": 28,
+      "artist": "Johannes Oerding",
+      "title": "Ich komm nach Haus (Wenn das Jahr zu Ende geht)",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=hpcah4o5AMo",
+      "youtube_id": "hpcah4o5AMo",
+      "youtube_title": "Ich komm nach Haus (Wenn das Jahr zu Ende geht) (aus  Sing meinen Song - die Wei"
+    },
+    {
+      "number": 29,
+      "artist": "Shawn Phillips",
+      "title": "A Christmas Song",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=sjoyxUwgAOY",
+      "youtube_id": "sjoyxUwgAOY",
+      "youtube_title": "A Christmas Song - Shawn Phillips"
+    },
+    {
+      "number": 30,
+      "artist": "The Pogues",
+      "title": "Fairytale of New York (feat. Kirsty MacColl)",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=j9jbdgZidu8",
+      "youtube_id": "j9jbdgZidu8",
+      "youtube_title": "The Pogues -  Fairytale Of New York (Official Video)"
+    },
+    {
+      "number": 31,
+      "artist": "Billie Eilish",
+      "title": "come out and play",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=xXFdnHiGwos",
+      "youtube_id": "xXFdnHiGwos",
+      "youtube_title": "Billie Eilish - come out and play (Official Audio)"
+    },
+    {
+      "number": 32,
+      "artist": "Mariah Carey",
+      "title": "All I Want for Christmas Is You",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=yXQViqx6GMY",
+      "youtube_id": "yXQViqx6GMY",
+      "youtube_title": "Mariah Carey - All I Want For Christmas Is You (Official Video)"
+    },
+    {
+      "number": 33,
+      "artist": "Jonas Brothers",
+      "title": "Like It's Christmas",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=tIyE3IrC7r0",
+      "youtube_id": "tIyE3IrC7r0",
+      "youtube_title": "Jonas Brothers - Like It's Christmas (Official Lyric Video)"
+    },
+    {
+      "number": 34,
+      "artist": "Harry Simeone Chorale",
+      "title": "The Little Drummer Boy",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=Kb4iIXzC554",
+      "youtube_id": "Kb4iIXzC554",
+      "youtube_title": "The Little Drummer Boy (1965 Version) - Harry Simeone Chorale | Advent Lyric Vid"
+    },
+    {
+      "number": 35,
+      "artist": "Michael Bublé",
+      "title": "The More You Give (The More You'll Have)",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=NeUAw91QNac",
+      "youtube_id": "NeUAw91QNac",
+      "youtube_title": "Michael Bublè The More You Give (The More You'll Have) Lyrics"
+    },
+    {
+      "number": 36,
+      "artist": "Wham!",
+      "title": "Last Christmas",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=E8gmARGvPlI",
+      "youtube_id": "E8gmARGvPlI",
+      "youtube_title": "Wham! - Last Christmas (Official Video)"
+    },
+    {
+      "number": 37,
+      "artist": "Kelly Clarkson",
+      "title": "Underneath the Tree",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=EM2Fnp_qnE8",
+      "youtube_id": "EM2Fnp_qnE8",
+      "youtube_title": "Kelly Clarkson - Underneath the Tree (Official Video)"
+    },
+    {
+      "number": 38,
+      "artist": "Costa Cordalis",
+      "title": "Wenn's Weihnachten ist",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=mZfmR0NoHOo",
+      "youtube_id": "mZfmR0NoHOo",
+      "youtube_title": "Wenn's Weihnachten ist"
+    },
+    {
+      "number": 39,
+      "artist": "Chris Rea",
+      "title": "Driving Home for Christmas",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=uSjq7x67kzM",
+      "youtube_id": "uSjq7x67kzM",
+      "youtube_title": "Chris Rea - Driving Home For Christmas (Official Lyric Video)"
+    },
+    {
+      "number": 40,
+      "artist": "OneRepublic",
+      "title": "Dear Santa",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=lQs9L6QyyMk",
+      "youtube_id": "lQs9L6QyyMk",
+      "youtube_title": "OneRepublic - Dear Santa (Official Music Video)"
+    },
+    {
+      "number": 41,
+      "artist": "Los Del Rio",
+      "title": "Macarena Christmas",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=CMffYsGkzU4",
+      "youtube_id": "CMffYsGkzU4",
+      "youtube_title": "Los Del Rio - Macarena Christmas (Joy Mix) (Video)"
+    },
+    {
+      "number": 42,
+      "artist": "Bryan Adams",
+      "title": "Christmas Time",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=amk7AiEI43I",
+      "youtube_id": "amk7AiEI43I",
+      "youtube_title": "Bryan Adams - Christmas Time (Classic Version)"
+    },
+    {
+      "number": 43,
+      "artist": "Rex Gildo",
+      "title": "Silberglocken läuten",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=T3fekSeWXeQ",
+      "youtube_id": "T3fekSeWXeQ",
+      "youtube_title": "Silberglocken läuten"
+    },
+    {
+      "number": 44,
+      "artist": "Pretenders",
+      "title": "2000 Miles",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=AEyGZlBdkaA",
+      "youtube_id": "AEyGZlBdkaA",
+      "youtube_title": "Pretenders - 2000 Miles (Official Music Video) [HD Remaster]"
+    },
+    {
+      "number": 45,
+      "artist": "Darlene Love",
+      "title": "All Alone on Christmas",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=QbNFVSRET2c",
+      "youtube_id": "QbNFVSRET2c",
+      "youtube_title": "Darlene Love - All Alone on Christmas (Official Audio)"
+    },
+    {
+      "number": 46,
+      "artist": "Jona Lewie",
+      "title": "Stop the Cavalry",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=lyQ0sD92V8s",
+      "youtube_id": "lyQ0sD92V8s",
+      "youtube_title": "Jona Lewie - Stop the Cavalry - Audio."
+    },
+    {
+      "number": 47,
+      "artist": "Jimmy Boyd",
+      "title": "I Saw Mommy Kissing Santa Claus",
+      "year": 1952,
+      "youtube_url": "https://www.youtube.com/watch?v=5ecVhkQzHXo",
+      "youtube_id": "5ecVhkQzHXo",
+      "youtube_title": "I Saw Mommy Kissing Santa Claus - Jimmy Boyd - 1952"
+    },
+    {
+      "number": 48,
+      "artist": "Céline Dion",
+      "title": "The Prayer",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=qt_OkgSOrkU",
+      "youtube_id": "qt_OkgSOrkU",
+      "youtube_title": "Andrea Bocelli_ Céline Dion - The Prayer (Live a"
+    },
+    {
+      "number": 49,
+      "artist": "Brenda Lee",
+      "title": "Rockin' Around the Christmas Tree",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=NsLFXmMxNxY",
+      "youtube_id": "NsLFXmMxNxY",
+      "youtube_title": "Rockin' Around the Christmas Tree (Remastered)"
+    },
+    {
+      "number": 50,
+      "artist": "Judy Garland",
+      "title": "Have Yourself A Merry Little Christmas",
+      "year": 1944,
+      "youtube_url": "https://www.youtube.com/watch?v=_H-q5xLcX7k",
+      "youtube_id": "_H-q5xLcX7k",
+      "youtube_title": "[CHRISTMAS TREE]'Have Yourself A Merry Little Christmas' by Judy Garland 1944"
+    },
+    {
+      "number": 51,
+      "artist": "Charles Brown",
+      "title": "Please Come Home For Christmas",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=AmWu1ZHH2zI",
+      "youtube_id": "AmWu1ZHH2zI",
+      "youtube_title": "Charles Brown - Please Come Home For Christmas View 1080 HD"
+    },
+    {
+      "number": 52,
+      "artist": "Frank Sinatra",
+      "title": "Jingle Bells",
+      "year": 1948,
+      "youtube_url": "https://www.youtube.com/watch?v=swMikcy3e-k",
+      "youtube_id": "swMikcy3e-k",
+      "youtube_title": "Jingle Bells (From 'A Jolly Christmas from Frank Sinatra'; 1957)"
+    },
+    {
+      "number": 53,
+      "artist": "Run–D.M.C.",
+      "title": "Christmas In Hollis",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=OR07r0ZMFb8",
+      "youtube_id": "OR07r0ZMFb8",
+      "youtube_title": "RUN DMC - Christmas In Hollis (Official HD Video)"
+    },
+    {
+      "number": 54,
+      "artist": "Die Roten Rosen",
+      "title": "Weihnachtsmann vom Dach",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=FmtPWqZQPxw",
+      "youtube_id": "FmtPWqZQPxw",
+      "youtube_title": "Die Roten Rosen - Weihnachtsmann vom Dach"
+    },
+    {
+      "number": 55,
+      "artist": "Burl Ives",
+      "title": "A Holly Jolly Christmas",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=e_AMTbO50vU",
+      "youtube_id": "e_AMTbO50vU",
+      "youtube_title": "Burl Ives - A Holly Jolly Christmas (Official Video)"
+    },
+    {
+      "number": 56,
+      "artist": "Wizzard",
+      "title": "I Wish It Could Be Christmas Everyday",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=IJPc7esgvsA",
+      "youtube_id": "IJPc7esgvsA",
+      "youtube_title": "Wizzard - I Wish It Could Be Christmas Everyday (Official Music Video) [HD]"
+    },
+    {
+      "number": 57,
+      "artist": "Glasperlenspiel",
+      "title": "Das muss wohl der Winter sein (Giraffenaffensong)",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=HHMaSh-CrZg",
+      "youtube_id": "HHMaSh-CrZg",
+      "youtube_title": "Glasperlenspiel_ Giraffenaffen - Das muss wohl der Winter sein (Official Video)"
+    },
+    {
+      "number": 58,
+      "artist": "Linda Hesse",
+      "title": "Weihnachten zu zweit",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=-shksO5SgKA",
+      "youtube_id": "-shksO5SgKA",
+      "youtube_title": "Linda Hesse - Weihnachten zu zweit 2021"
+    },
+    {
+      "number": 59,
+      "artist": "Alan Jackson",
+      "title": "Honky Tonk Christmas",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=hAB39VnoeG0",
+      "youtube_id": "hAB39VnoeG0",
+      "youtube_title": "Alan Jackson - Honky Tonk Christmas (Official Lyric Video)"
+    },
+    {
+      "number": 60,
+      "artist": "Nana Mouskouri",
+      "title": "Ich Steh An Deiner Krippe Hier",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=Jf2_VeK9AXA",
+      "youtube_id": "Jf2_VeK9AXA",
+      "youtube_title": "Ich Steh An Deiner Krippe Hier"
+    },
+    {
+      "number": 61,
+      "artist": "Whitney Houston",
+      "title": "One Wish (For Christmas)",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=nlHI7wVw4Kc",
+      "youtube_id": "nlHI7wVw4Kc",
+      "youtube_title": "Whitney Houston - One Wish (For Christmas) (Official Video)"
+    },
+    {
+      "number": 62,
+      "artist": "Donny Hathaway",
+      "title": "This Christmas",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=PhKVSZsRxQM",
+      "youtube_id": "PhKVSZsRxQM",
+      "youtube_title": "Donny Hathaway - This Christmas (Official Music Video)"
+    },
+    {
+      "number": 63,
+      "artist": "Trio",
+      "title": "Turaluraluralu - Ich mach Bubu was machst du",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=RKhf6cEAuZU",
+      "youtube_id": "RKhf6cEAuZU",
+      "youtube_title": "Turaluraluralu - Ich mach Bubu was machst du"
+    },
+    {
+      "number": 64,
+      "artist": "Noah-Levi",
+      "title": "Ach, bittrer Winter",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=cLNosdpD9UQ",
+      "youtube_id": "cLNosdpD9UQ",
+      "youtube_title": "Ach; bittrer Winter"
+    },
+    {
+      "number": 65,
+      "artist": "The Beach Boys",
+      "title": "God Only Knows",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=NADx3-qRxek",
+      "youtube_id": "NADx3-qRxek",
+      "youtube_title": "The Beach Boys - God Only Knows (Official Music Video)"
+    },
+    {
+      "number": 66,
+      "artist": "Felice Taylor",
+      "title": "It May Be Winter Outside (But in My Heart It's Spring)",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=XJGmJib9Lm0",
+      "youtube_id": "XJGmJib9Lm0",
+      "youtube_title": "It May Be Winter Outside (But in My Heart It's Spring)"
+    },
+    {
+      "number": 67,
+      "artist": "New Kids On The Block",
+      "title": "This One's for the Children",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=xtSbedMeF6s",
+      "youtube_id": "xtSbedMeF6s",
+      "youtube_title": "New Kids On The Block - This One's for the Children (Official Video)"
+    },
+    {
+      "number": 68,
+      "artist": "Roy Black",
+      "title": "Wünsche und Gedanken",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=caKMOuPhouc",
+      "youtube_id": "caKMOuPhouc",
+      "youtube_title": "Wünsche und Gedanken"
+    },
+    {
+      "number": 69,
+      "artist": "Tommy Steiner",
+      "title": "Gedanken zur Weihnacht",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=9sEPB2a22aY",
+      "youtube_id": "9sEPB2a22aY",
+      "youtube_title": "Gedanken zur Weihnacht"
+    },
+    {
+      "number": 70,
+      "artist": "Heidi Klum",
+      "title": "Wonderland",
+      "year": 2006,
+      "youtube_url": "hhttps://www.youtube.com/watch?v=ouMILavuhSw",
+      "youtube_id": "ouMILavuhSw",
+      "youtube_title": "Wonderland"
+    },
+    {
+      "number": 71,
+      "artist": "Unheilig",
+      "title": "Still still still",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=FGtFkyGW2B0",
+      "youtube_id": "FGtFkyGW2B0",
+      "youtube_title": "Still still still"
+    },
+    {
+      "number": 72,
+      "artist": "Andy Williams",
+      "title": "It's the Most Wonderful Time of the Year",
+      "year": 1963,
+      "youtube_url": "https://www.youtube.com/watch?v=cbZTfrhcamA",
+      "youtube_id": "cbZTfrhcamA",
+      "youtube_title": "Andy Williams - It's the Most Wonderful Time of the Year (Official Music Video)"
+    },
+    {
+      "number": 73,
+      "artist": "In Extremo",
+      "title": "Herr Winter stammt vom Kaukasus",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=aU_kUQOL23I",
+      "youtube_id": "aU_kUQOL23I",
+      "youtube_title": "In Extremo - Herr Winter Stammt Vom Kaukasus"
+    },
+    {
+      "number": 74,
+      "artist": "East 17",
+      "title": "Stay Another Day",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=-wNhdjoF-6M",
+      "youtube_id": "-wNhdjoF-6M",
+      "youtube_title": "East 17 - Stay Another Day (Official Video)"
+    },
+    {
+      "number": 75,
+      "artist": "Howard Carpendale",
+      "title": "Wo bitte gibt's denn hier noch 'nen Weihnachtsbaum",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=8V8snnbVq3c",
+      "youtube_id": "8V8snnbVq3c",
+      "youtube_title": "Wo bitte gibt's denn hier noch 'nen Weihnachtsbaum"
+    },
+    {
+      "number": 76,
+      "artist": "CeeLo Green",
+      "title": "All I Need Is Love (feat. Disney's the Muppets)",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=yM-ZA_w6zVM",
+      "youtube_id": "yM-ZA_w6zVM",
+      "youtube_title": "CeeLo Green - All I Need Is Love (feat. Disney's the Muppets)"
+    },
+    {
+      "number": 77,
+      "artist": "Dana",
+      "title": "It's Gonna Be a Cold, Cold Christmas",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=9vMR3bt3ibg",
+      "youtube_id": "9vMR3bt3ibg",
+      "youtube_title": "Dana - It's gonna be a cold cold christmas"
+    },
+    {
+      "number": 78,
+      "artist": "Bianca Ryan",
+      "title": "Why Couldn't It Be Christmas Everyday?",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=xuxUiR9a5Tc",
+      "youtube_id": "xuxUiR9a5Tc",
+      "youtube_title": "Bianca Ryan - Why Couldn't It Be Christmas Everyday? (Video)"
+    },
+    {
+      "number": 79,
+      "artist": "Meghan Trainor",
+      "title": "I'll Be Home",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=2P8RU_dHyi4",
+      "youtube_id": "2P8RU_dHyi4",
+      "youtube_title": "Meghan Trainor - I'll Be Home (Audio)"
+    },
+    {
+      "number": 80,
+      "artist": "The Kelly Family",
+      "title": "One More Happy Christmas",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=EzC9jqkV71o",
+      "youtube_id": "EzC9jqkV71o",
+      "youtube_title": "01 One More Happy Christmas"
+    },
+    {
+      "number": 81,
+      "artist": "Wincent Weiss",
+      "title": "Der kleine Trommler",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=ks_z1YcWt8I",
+      "youtube_id": "ks_z1YcWt8I",
+      "youtube_title": "Wincent Weiss   Der kleine Trommler"
+    },
+    {
+      "number": 82,
+      "artist": "The Jackson 5",
+      "title": "Santa Claus Is Coming To Town",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=HhiUOCo8LYQ",
+      "youtube_id": "HhiUOCo8LYQ",
+      "youtube_title": "Jackson 5 - Santa Claus Is Coming To Town (Official Video)"
+    },
+    {
+      "number": 83,
+      "artist": "The Darkness",
+      "title": "Christmas Time (Don't Let the Bells End)",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=lrVg1toMzuo",
+      "youtube_id": "lrVg1toMzuo",
+      "youtube_title": "The Darkness - Christmas Time (Don't Let the Bells End) (Official Music Video) ["
+    },
+    {
+      "number": 84,
+      "artist": "Wencke Myhre",
+      "title": "Ich Glou'an Den Weihnachtsmann",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=RhuH3yQMCLE",
+      "youtube_id": "RhuH3yQMCLE",
+      "youtube_title": "Ich glaub' an den Weihnachtsmann - Wencke Myhre & Gunter Gabriel"
+    },
+    {
+      "number": 85,
+      "artist": "Tony Bennett",
+      "title": "Winter Wonderland",
+      "year": 1968,
+      "youtube_url": "https://www.youtube.com/watch?v=lD1fa8KJHdY",
+      "youtube_id": "lD1fa8KJHdY",
+      "youtube_title": "Tony Bennett - Winter Wonderland (Official Audio)"
+    },
+    {
+      "number": 86,
+      "artist": "Band Aid",
+      "title": "Do They Know It's Christmas?",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=RH-xd5bPKTA",
+      "youtube_id": "RH-xd5bPKTA",
+      "youtube_title": "Band Aid - Do They Know It's Christmas? (Official Video) [4K]"
+    },
+    {
+      "number": 87,
+      "artist": "Queen",
+      "title": "Thank God It's Christmas",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=qw2TD91Nytg",
+      "youtube_id": "qw2TD91Nytg",
+      "youtube_title": "Queen - Thank God It's Christmas (Official Lyric Video)"
+    },
+    {
+      "number": 88,
+      "artist": "Gene Autry & The Cass County Boys",
+      "title": "Frosty the Snowman",
+      "year": 1950,
+      "youtube_url": "https://www.youtube.com/watch?v=5Pl2k-K4ehs",
+      "youtube_id": "5Pl2k-K4ehs",
+      "youtube_title": "Frosty the Snowman (78rpm Version)"
+    },
+    {
+      "number": 89,
+      "artist": "Patrick Lindner",
+      "title": "Weihnachten bin ich daheim",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=Z2n8IOhn2W4",
+      "youtube_id": "Z2n8IOhn2W4",
+      "youtube_title": "Weihnachten bin ich daheim"
+    },
+    {
+      "number": 90,
+      "artist": "Buck Owens",
+      "title": "Santa Looked A Lot Like Daddy (Daddy Looked A Lot Like Him)",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=30TMOR5hv1w",
+      "youtube_id": "30TMOR5hv1w",
+      "youtube_title": "Santa Looked A Lot Like Daddy (Daddy Looked A Lot Like Him)"
+    },
+    {
+      "number": 91,
+      "artist": "Toni Braxton",
+      "title": "Christmas In Jamaica (feat. Shaggy)",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=6CzEfB3zxFM",
+      "youtube_id": "6CzEfB3zxFM",
+      "youtube_title": "Christmas In Jamaica"
+    },
+    {
+      "number": 92,
+      "artist": "Ava Max",
+      "title": "Christmas Without You",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=5W6Is98o510",
+      "youtube_id": "5W6Is98o510",
+      "youtube_title": "Ava Max - Christmas Without You (Official Video)"
+    },
+    {
+      "number": 93,
+      "artist": "Nat King Cole Trio",
+      "title": "The Christmas Song (Merry Christmas To You)",
+      "year": 1946,
+      "youtube_url": "https://www.youtube.com/watch?v=OOCbTXQzkKY",
+      "youtube_id": "OOCbTXQzkKY",
+      "youtube_title": "THE CHRISTMAS SONG (Merry Christmas To You) ~ THE KING COLE TRIO"
+    },
+    {
+      "number": 94,
+      "artist": "Ariana Grande",
+      "title": "Santa Tell Me",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=nlR0MkrRklg",
+      "youtube_id": "nlR0MkrRklg",
+      "youtube_title": "Ariana Grande - Santa Tell Me (Official Video)"
+    },
+    {
+      "number": 95,
+      "artist": "Truck Stop",
+      "title": "Erwin der dicke Schneemann (Rudolph The Rednosed Reindeer)",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=DFSaifvuLZ8",
+      "youtube_id": "DFSaifvuLZ8",
+      "youtube_title": "Truckstop - Erwin; der dicke Schneemann 2017"
+    },
+    {
+      "number": 96,
+      "artist": "Taylor Swift",
+      "title": "Christmas Tree Farm",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=mN3rDTAdM2o",
+      "youtube_id": "mN3rDTAdM2o",
+      "youtube_title": "Taylor Swift - Christmas Tree Farm"
+    },
+    {
+      "number": 97,
+      "artist": "Justin Bieber",
+      "title": "Mistletoe",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=LUjn3RpkcKY",
+      "youtube_id": "LUjn3RpkcKY",
+      "youtube_title": "Justin Bieber - Mistletoe (Official Music Video)"
+    },
+    {
+      "number": 98,
+      "artist": "Destiny's Child",
+      "title": "8 Days of Christmas",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=Ha59LAoJ51c",
+      "youtube_id": "Ha59LAoJ51c",
+      "youtube_title": "Destiny's Child - 8 Days of Christmas"
+    },
+    {
+      "number": 99,
+      "artist": "The Partridge Family",
+      "title": "My Christmas Card to You",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=lJMDac5jL8w",
+      "youtube_id": "lJMDac5jL8w",
+      "youtube_title": "The Partridge Family - My Christmas Card to You"
+    },
+    {
+      "number": 100,
+      "artist": "Little Mix",
+      "title": "One I've Been Missing",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=HN6GHQroP1I",
+      "youtube_id": "HN6GHQroP1I",
+      "youtube_title": "Little Mix - One I've Been Missing (Official Video)"
+    },
+    {
+      "number": 101,
+      "artist": "Slade",
+      "title": "Merry Xmas Everybody",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=WM7M7zSMJcw",
+      "youtube_id": "WM7M7zSMJcw",
+      "youtube_title": "Slade - Merry Xmas Everybody (Official Top Of The Pops Video)"
+    },
+    {
+      "number": 102,
+      "artist": "Kenny Chesney",
+      "title": "All I Want for Christmas Is a Real Good Tan",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=JPiFEBtH440",
+      "youtube_id": "JPiFEBtH440",
+      "youtube_title": "All I Want for Christmas Is a Real Good Tan by  Kenny Chesney - New Country; Hol"
+    },
+    {
+      "number": 103,
+      "artist": "Bürger Lars Dietrich",
+      "title": "Weihnachtszeit",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=U9TEcO5O91o",
+      "youtube_id": "U9TEcO5O91o",
+      "youtube_title": "Breyn - Weihnachtszeit (Official Musicvideo)"
+    },
+    {
+      "number": 104,
+      "artist": "Train",
+      "title": "Shake Up Christmas",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=J-8VCL4uSUc",
+      "youtube_id": "J-8VCL4uSUc",
+      "youtube_title": "Train - Shake Up Christmas (Official Video)"
+    },
+    {
+      "number": 105,
+      "artist": "Gloria Estefan",
+      "title": "Christmas Through Your Eyes",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=jD2ox8PkfG8",
+      "youtube_id": "jD2ox8PkfG8",
+      "youtube_title": "Gloria Estefan - This Christmas"
+    },
+    {
+      "number": 106,
+      "artist": "Dolly Parton",
+      "title": "Hard Candy Christmas",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=GOzi-gD7-ts",
+      "youtube_id": "GOzi-gD7-ts",
+      "youtube_title": "Dolly Parton - Hard Candy Christmas (Official Audio)"
+    },
+    {
+      "number": 107,
+      "artist": "Céline Dion",
+      "title": "I Met an Angel (on Christmas Day)",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=S72guOSX2uA",
+      "youtube_id": "S72guOSX2uA",
+      "youtube_title": "Céline Dion - I Met an Angel (on Christmas Day) "
+    },
+    {
+      "number": 108,
+      "artist": "Coldplay",
+      "title": "Christmas Lights",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=z1rYmzQ8C9Q",
+      "youtube_id": "z1rYmzQ8C9Q",
+      "youtube_title": "Coldplay - Christmas Lights (Official Video)"
+    },
+    {
+      "number": 109,
+      "artist": "J.Bon Jovi",
+      "title": "I Wish Everyday Could Be Like Christmas",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=gqkImH2h4EU",
+      "youtube_id": "gqkImH2h4EU",
+      "youtube_title": "Bon Jovi - I Wish Everyday Could Be Like Christmas (Official Video)"
+    },
+    {
+      "number": 110,
+      "artist": "Gene Autry",
+      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "year": 1947,
+      "youtube_url": "https://www.youtube.com/watch?v=AqiiEN8qdCg",
+      "youtube_id": "AqiiEN8qdCg",
+      "youtube_title": "Here Comes Santa Claus (Right Down Santa Claus Lane) [SPARKLING HEART] GENE AUTR"
+    },
+    {
+      "number": 111,
+      "artist": "James Last",
+      "title": "Petersburger Schlittenfahrt",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=Ioxuu9JLkaI",
+      "youtube_id": "Ioxuu9JLkaI",
+      "youtube_title": "James Last - Petersburger Schlittenfahrt"
+    },
+    {
+      "number": 112,
+      "artist": "The Ronettes",
+      "title": "Sleigh Ride",
+      "year": 1963,
+      "youtube_url": "https://www.youtube.com/watch?v=DkXIJe8CaIc",
+      "youtube_id": "DkXIJe8CaIc",
+      "youtube_title": "The Ronettes - Sleigh Ride (Official Music Video)"
+    },
+    {
+      "number": 113,
+      "artist": "Vanessa Mai",
+      "title": "Letzte Weihnacht",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=nMXH0Rl-0pE",
+      "youtube_id": "nMXH0Rl-0pE",
+      "youtube_title": "Vanessa Mai - Letzte Weihnacht (Audio)"
+    },
+    {
+      "number": 114,
+      "artist": "Elton John",
+      "title": "Step Into Christmas",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=IbRtGMm96F8",
+      "youtube_id": "IbRtGMm96F8",
+      "youtube_title": "Elton John - Step Into Christmas"
+    },
+    {
+      "number": 115,
+      "artist": "Alexa Feser",
+      "title": "Süßer die Glocken nie klingen",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=HLicBKsDg3M",
+      "youtube_id": "HLicBKsDg3M",
+      "youtube_title": "Süßer die Glocken"
+    },
+    {
+      "number": 116,
+      "artist": "Darlene Love",
+      "title": "Christmas (Baby Please Come Home)",
+      "year": 1963,
+      "youtube_url": "https://www.youtube.com/watch?v=vf4ZXBzbAio",
+      "youtube_id": "vf4ZXBzbAio",
+      "youtube_title": "Darlene Love - Christmas (Baby Please Come Home) (Official Music Video)"
+    },
+    {
+      "number": 117,
+      "artist": "Stefanie Hertel",
+      "title": "Ich hab den Weihnachtsmann gesehen",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=kqvO88_ClXo",
+      "youtube_id": "kqvO88_ClXo",
+      "youtube_title": "Ich hab den Weihnachtsmann gesehen"
+    },
+    {
+      "number": 118,
+      "artist": "Cliff Richard",
+      "title": "Mistletoe and Wine",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=rZCEBibnRM8",
+      "youtube_id": "rZCEBibnRM8",
+      "youtube_title": "Cliff Richard - Mistletoe and Wine (Official Music Video) [HD]"
+    },
+    {
+      "number": 119,
+      "artist": "Johnny Mathis",
+      "title": "We Need a Little Christmas",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=ofCR5Pny2S4",
+      "youtube_id": "ofCR5Pny2S4",
+      "youtube_title": "Johnny Mathis - We Need a Little Christmas (Official Audio)"
+    },
+    {
+      "number": 120,
+      "artist": "Heino",
+      "title": "Einsam unter weißen Zweigen",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=b8r1qQxnp8M",
+      "youtube_id": "b8r1qQxnp8M",
+      "youtube_title": "Einsam unter weißen Zweigen"
+    },
+    {
+      "number": 121,
+      "artist": "RuPaul",
+      "title": "Christmas Nite",
+      "year": 1997,
+      "youtube_url": "hhttps://www.youtube.com/watch?v=TsW-TOf75Uw",
+      "youtube_id": "TsW-TOf75Uw",
+      "youtube_title": "RuPaul - Christmas Nite"
+    },
+    {
+      "number": 122,
+      "artist": "David Essex",
+      "title": "A Winter's Tale",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=J3c18V3ChIs",
+      "youtube_id": "J3c18V3ChIs",
+      "youtube_title": "David Essex - A Winter's Tale (Video)"
+    },
+    {
+      "number": 123,
+      "artist": "Mud",
+      "title": "Lonely This Christmas",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=NJ6kJ7GWtv0",
+      "youtube_id": "NJ6kJ7GWtv0",
+      "youtube_title": "Mud - Lonely This Christmas (Official Video)"
+    },
+    {
+      "number": 124,
+      "artist": "Barry Manilow",
+      "title": "Christmas Is Just Around The Corner",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=SeboLv8CwfE",
+      "youtube_id": "SeboLv8CwfE",
+      "youtube_title": "Christmas Is Just Around The Corner (From  Cranberry Christmas )"
+    },
+    {
+      "number": 125,
+      "artist": "Hilary Duff",
+      "title": "Santa Claus Lane",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=p1M6CjKzpi4",
+      "youtube_id": "p1M6CjKzpi4",
+      "youtube_title": "Santa Claus Lane"
+    },
+    {
+      "number": 126,
+      "artist": "Michael English",
+      "title": "Mary, Did You Know?",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=djEIZOiIzUY",
+      "youtube_id": "djEIZOiIzUY",
+      "youtube_title": "Mary; Did You Know?"
+    },
+    {
+      "number": 127,
+      "artist": "Perry Como & The Fontane Sisters",
+      "title": "It's Beginning to Look a Lot Like Christmas",
+      "year": 1951,
+      "youtube_url": "https://www.youtube.com/watch?v=SnunPV-XTbA",
+      "youtube_id": "SnunPV-XTbA",
+      "youtube_title": "Perry Como; The Fontane Sisters - It's Beginning to Look a Lot Like Christmas (O"
+    },
+    {
+      "number": 128,
+      "artist": "Elvis Presley",
+      "title": "Blue Christmas",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=3KK6sMo8NBY",
+      "youtube_id": "3KK6sMo8NBY",
+      "youtube_title": "Elvis Presley_ Martina McBride - Blue Christmas (Official HD Video)"
+    },
+    {
+      "number": 129,
+      "artist": "Kylie Minogue",
+      "title": "Every Day's Like Christmas",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=f37t3m7W-NA",
+      "youtube_id": "f37t3m7W-NA",
+      "youtube_title": "Kylie Minogue - Every Day's Like Christmas (Official Video)"
+    },
+    {
+      "number": 130,
+      "artist": "Chris de Burgh",
+      "title": "A Spaceman Came Travelling",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=rcIbrKU-LEU",
+      "youtube_id": "rcIbrKU-LEU",
+      "youtube_title": "Chris De Burgh - A Spaceman Came Travelling (1976)"
+    },
+    {
+      "number": 131,
+      "artist": "Britney Spears",
+      "title": "My Only Wish (This Year)",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=_MzumcY3lpk",
+      "youtube_id": "_MzumcY3lpk",
+      "youtube_title": "Britney Spears - My Only Wish (This Year) (Official Audio)"
+    },
+    {
+      "number": 132,
+      "artist": "Eartha Kitt & Henri René and His Orchestra",
+      "title": "Santa Baby",
+      "year": 1953,
+      "youtube_url": "https://www.youtube.com/watch?v=Mk_GmhD053E",
+      "youtube_id": "Mk_GmhD053E",
+      "youtube_title": "Eartha Kitt - Santa Baby (Official Audio)"
+    },
+    {
+      "number": 133,
+      "artist": "Sia",
+      "title": "Snowman",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=J_QGZspO4gg",
+      "youtube_id": "J_QGZspO4gg",
+      "youtube_title": "Sia - Snowman"
+    },
+    {
+      "number": 134,
+      "artist": "Margot Eskens",
+      "title": "... Denn es ist Weihnachtszeit",
+      "year": 1956,
+      "youtube_url": "https://www.youtube.com/watch?v=yRzyRlE62Zs",
+      "youtube_id": "yRzyRlE62Zs",
+      "youtube_title": "... Denn es ist Weihnachtszeit"
+    },
+    {
+      "number": 135,
+      "artist": "Chuck Berry",
+      "title": "Run Rudolph Run",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=AaOHIA0AUKE",
+      "youtube_id": "AaOHIA0AUKE",
+      "youtube_title": "Chuck Berry - Run Rudolph Run"
+    },
+    {
+      "number": 136,
+      "artist": "Mark Forster",
+      "title": "Jingle Bells, Schlittenfahrt im Schnee",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=kqfE9Qb-rrk",
+      "youtube_id": "kqfE9Qb-rrk",
+      "youtube_title": "Jingle Bells; Schlittenfahrt im Schnee"
+    },
+    {
+      "number": 137,
+      "artist": "Nicole",
+      "title": "Weihnacht zuhause",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=Y4c3KbiE-Co",
+      "youtube_id": "Y4c3KbiE-Co",
+      "youtube_title": "Weihnacht zuhause"
+    },
+    {
+      "number": 138,
+      "artist": "Boney M.",
+      "title": "Mary's Boy Child / Oh My Lord",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=tt41XWNua2Q",
+      "youtube_id": "tt41XWNua2Q",
+      "youtube_title": "Boney M. - Christmas-Mega-Mix (Hitparade 17.12.92)"
+    },
+    {
+      "number": 139,
+      "artist": "Udo Jürgens",
+      "title": "Ach Papi, geh' doch heuer nicht auf die Weihnachtsfeier",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=VzYUsl1apiA",
+      "youtube_id": "VzYUsl1apiA",
+      "youtube_title": "Ach Papi_ geh doch heuer nicht auf die Weihnachtsfeier (Es werde Licht: Meine Wi"
+    },
+    {
+      "number": 140,
+      "artist": "Ross Antony",
+      "title": "Weihnachtswunderhaus",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=SOj7c0vQzGw",
+      "youtube_id": "SOj7c0vQzGw",
+      "youtube_title": "Ross Antony - Weihnachtswunderhaus (Trailer)"
+    },
+    {
+      "number": 141,
+      "artist": "Sabrina Carpenter",
+      "title": "A Nonsense Christmas",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=YcSP1ZUf1eQ",
+      "youtube_id": "YcSP1ZUf1eQ",
+      "youtube_title": "Sabrina Carpenter - Nonsense (Official Video)"
+    },
+    {
+      "number": 142,
+      "artist": "Stevie Wonder",
+      "title": "What Christmas Means To Me",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=t1SqrqVMIEE",
+      "youtube_id": "t1SqrqVMIEE",
+      "youtube_title": "Stevie Wonder  - What Christmas Means To Me (Tamla T54214F) 1967"
+    },
+    {
+      "number": 143,
+      "artist": "Namika",
+      "title": "Rudolf, das kleine Rentier",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=WpHGBN7WCjI",
+      "youtube_id": "WpHGBN7WCjI",
+      "youtube_title": "Die Dorfrocker[DEER] Rudolf_ das kleine Rentier (2017) [BLACK RIGHTWARDS ARROW] "
+    },
+    {
+      "number": 144,
+      "artist": "Heintje",
+      "title": "O Tannenbaum",
+      "year": 1968,
+      "youtube_url": "https://www.youtube.com/watch?v=z3AxB7C14oY",
+      "youtube_id": "z3AxB7C14oY",
+      "youtube_title": "O Tannenbaum"
+    },
+    {
+      "number": 145,
+      "artist": "Freddy Quinn",
+      "title": "Sankt Niklas war ein Seemann",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=kXFForipn94",
+      "youtube_id": "kXFForipn94",
+      "youtube_title": "Sankt Niklas war ein Seemann"
+    },
+    {
+      "number": 146,
+      "artist": "Sido",
+      "title": "Weihnachtssong",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=kFAR3Obvs_8",
+      "youtube_id": "kFAR3Obvs_8",
+      "youtube_title": "SIDO - WeihnachtsSong"
+    },
+    {
+      "number": 147,
+      "artist": "Paul McCartney",
+      "title": "Wonderful Christmastime",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=94Ye-3C1FC8",
+      "youtube_id": "94Ye-3C1FC8",
+      "youtube_title": "Paul McCartney - Wonderful Christmastime"
+    },
+    {
+      "number": 148,
+      "artist": "Bing Crosby",
+      "title": "I'll Be Home For Christmas",
+      "year": 1943,
+      "youtube_url": "https://www.youtube.com/watch?v=UlCy_ZDK_k0",
+      "youtube_id": "UlCy_ZDK_k0",
+      "youtube_title": "Bing Crosby - I'll Be Home For Christmas (Official Music Video)"
+    },
+    {
+      "number": 149,
+      "artist": "The Beatles",
+      "title": "All You Need Is Love",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=476Fd-5zFR8",
+      "youtube_id": "476Fd-5zFR8",
+      "youtube_title": "The Beatles - All You Need Is Love"
+    },
+    {
+      "number": 150,
+      "artist": "Bobby Helms",
+      "title": "Jingle Bell Rock",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=ZnDmmiiFSUU",
+      "youtube_id": "ZnDmmiiFSUU",
+      "youtube_title": "Bobby Helms - Jingle Bell Rock (Official Video)"
+    },
+    {
+      "number": 151,
+      "artist": "Shakin' Stevens",
+      "title": "Merry Christmas Everyone",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=N-PyWfVkjZc",
+      "youtube_id": "N-PyWfVkjZc",
+      "youtube_title": "Shakin' Stevens - Merry Christmas Everyone (Official 4K Video)"
+    },
+    {
+      "number": 152,
+      "artist": "The Waitresses",
+      "title": "Christmas Wrapping",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=1uu0fy0Hrm8",
+      "youtube_id": "1uu0fy0Hrm8",
+      "youtube_title": "The Waitresses - Christmas Wrapping (1981)"
+    },
+    {
+      "number": 153,
+      "artist": "Colbie Caillat",
+      "title": "Mistletoe",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=N5jEha6nGbI",
+      "youtube_id": "N5jEha6nGbI",
+      "youtube_title": "Mistletoe"
+    },
+    {
+      "number": 154,
+      "artist": "Leona Lewis",
+      "title": "One More Sleep",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=j-_1-uJ6Ml4",
+      "youtube_id": "j-_1-uJ6Ml4",
+      "youtube_title": "Leona Lewis - One More Sleep (Official Video)"
+    }
+  ]
+}
