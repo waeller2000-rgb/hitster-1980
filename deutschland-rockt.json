@@ -1,0 +1,2778 @@
+{
+  "name": "Deutschland rockt",
+  "source": "hitster-de-aaaa0039.csv",
+  "songs": [
+    {
+      "number": 1,
+      "artist": "AC/DC",
+      "title": "Hells Bells",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=etAIpkdhU9Q",
+      "youtube_id": "etAIpkdhU9Q",
+      "youtube_title": "AC/DC - Hells Bells (Official 4K Video)"
+    },
+    {
+      "number": 2,
+      "artist": "The Black Crowes",
+      "title": "Hard To Handle",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=BRcs_OzQb14",
+      "youtube_id": "BRcs_OzQb14",
+      "youtube_title": "The Black Crowes - Hard To Handle"
+    },
+    {
+      "number": 3,
+      "artist": "Prince",
+      "title": "Purple Rain",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=GaJcBJQi7bY",
+      "youtube_id": "GaJcBJQi7bY",
+      "youtube_title": "Prince & The Revolution - Purple Rain (Official Video), HD (Digitally Remastered and Upscaled)"
+    },
+    {
+      "number": 4,
+      "artist": "The Troggs",
+      "title": "Wild Thing",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=-hB-zLPe3Bo",
+      "youtube_id": "-hB-zLPe3Bo",
+      "youtube_title": "The Troggs- Wild Thing (Official Video) HD"
+    },
+    {
+      "number": 5,
+      "artist": "Parkway Drive",
+      "title": "Prey",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=WZPZ_-BxORo",
+      "youtube_id": "WZPZ_-BxORo",
+      "youtube_title": "Parkway Drive: Prey (Radio Edit)"
+    },
+    {
+      "number": 6,
+      "artist": "Skillet",
+      "title": "Feel Invincible",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=nZYa7vjjPv0",
+      "youtube_id": "nZYa7vjjPv0",
+      "youtube_title": "Skillet - Feel Invincible - 2016 - Lyric Video"
+    },
+    {
+      "number": 7,
+      "artist": "System Of A Down",
+      "title": "B.Y.O.B.",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=zUzd9KyIDrM",
+      "youtube_id": "zUzd9KyIDrM",
+      "youtube_title": "System Of A Down - B.Y.O.B. (Official HD Video)"
+    },
+    {
+      "number": 8,
+      "artist": "Bush",
+      "title": "Machinehead - Remastered",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=5WPbqYoz9HA",
+      "youtube_id": "5WPbqYoz9HA",
+      "youtube_title": "Bush - Machinehead"
+    },
+    {
+      "number": 9,
+      "artist": "Green Day",
+      "title": "Basket Case",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=VKjEdYrx9P0",
+      "youtube_id": "VKjEdYrx9P0",
+      "youtube_title": "Basket Case - Green Day"
+    },
+    {
+      "number": 10,
+      "artist": "Blondie",
+      "title": "Call Me",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=StKVS0eI85I",
+      "youtube_id": "StKVS0eI85I",
+      "youtube_title": "Blondie - Call me"
+    },
+    {
+      "number": 11,
+      "artist": "Lynyrd Skynyrd",
+      "title": "Sweet Home Alabama",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=-p8GXZcdrIk",
+      "youtube_id": "-p8GXZcdrIk",
+      "youtube_title": "Lynyrd Skynyrd - Sweet Home Alabama (Lyric Video)"
+    },
+    {
+      "number": 12,
+      "artist": "Iron Maiden",
+      "title": "Fear of the Dark",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=p32b5nNq1zw",
+      "youtube_id": "p32b5nNq1zw",
+      "youtube_title": "Iron Maiden - Fear of The Dark (HQ)"
+    },
+    {
+      "number": 13,
+      "artist": "U2",
+      "title": "With Or Without You",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=ujNeHIo7oTE",
+      "youtube_id": "ujNeHIo7oTE",
+      "youtube_title": "U2 - With Or Without You (Official Music Video)"
+    },
+    {
+      "number": 14,
+      "artist": "The Cure",
+      "title": "Just Like Heaven",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=n3nPiBai66M",
+      "youtube_id": "n3nPiBai66M",
+      "youtube_title": "The Cure - Just Like Heaven"
+    },
+    {
+      "number": 15,
+      "artist": "Oasis",
+      "title": "Champagne Supernova",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=tI-5uv4wryI",
+      "youtube_id": "tI-5uv4wryI",
+      "youtube_title": "Oasis - Champagne Supernova (Official Video)"
+    },
+    {
+      "number": 16,
+      "artist": "Slipknot",
+      "title": "Psychosocial",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=MjsUzI_BtGk",
+      "youtube_id": "MjsUzI_BtGk",
+      "youtube_title": "SLIPKNOT - Psychosocial (Official Music Video)"
+    },
+    {
+      "number": 17,
+      "artist": "Cutting Crew",
+      "title": "(I Just) Died In Your Arms",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=6dOwHzCHfgA",
+      "youtube_id": "6dOwHzCHfgA",
+      "youtube_title": "Cutting Crew - (I Just) Died In Your Arms (Official Music Video)"
+    },
+    {
+      "number": 18,
+      "artist": "Red Hot Chili Peppers",
+      "title": "Give It Away",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=R1qnNknKLsg",
+      "youtube_id": "R1qnNknKLsg",
+      "youtube_title": "Red Hot Chili Peppers - Give It Away (Official Music Video)"
+    },
+    {
+      "number": 19,
+      "artist": "MGK",
+      "title": "Bloody Valentine",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=wSdT-SArM2Q",
+      "youtube_id": "wSdT-SArM2Q",
+      "youtube_title": "Machine Gun Kelly - Bloody Valentine [Official Video]"
+    },
+    {
+      "number": 20,
+      "artist": "The Who",
+      "title": "My Generation",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=qN5zw04WxCc",
+      "youtube_id": "qN5zw04WxCc",
+      "youtube_title": "The Who - My Generation"
+    },
+    {
+      "number": 21,
+      "artist": "From Ashes to New",
+      "title": "Panic",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=f0xn-M4T3AQ",
+      "youtube_id": "f0xn-M4T3AQ",
+      "youtube_title": "From Ashes to New - Panic (Official Music Video)"
+    },
+    {
+      "number": 22,
+      "artist": "Greta Van Fleet",
+      "title": "Highway Tune",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=aJg4OJxp-co",
+      "youtube_id": "aJg4OJxp-co",
+      "youtube_title": "Greta Van Fleet - Highway Tune (Official Video)"
+    },
+    {
+      "number": 23,
+      "artist": "Cream",
+      "title": "Sunshine Of Your Love",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=mChxWMlsuzw",
+      "youtube_id": "mChxWMlsuzw",
+      "youtube_title": "CREAM Eric Clapton \"Sunshine Of Your Love\" LIVE! 1968 w Glen Campbell 50th Anniversary HD HQ"
+    },
+    {
+      "number": 24,
+      "artist": "Amaranthe",
+      "title": "Drop Dead Cynical",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=RdyExxpd3Pg",
+      "youtube_id": "RdyExxpd3Pg",
+      "youtube_title": "Amaranthe - Drop Dead Cynical (Official Music Video)"
+    },
+    {
+      "number": 25,
+      "artist": "Third Eye Blind",
+      "title": "Semi-Charmed Life",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=beINamVRGy4",
+      "youtube_id": "beINamVRGy4",
+      "youtube_title": "Third Eye Blind - Semi-Charmed Life (Official Music Video) [HD]"
+    },
+    {
+      "number": 26,
+      "artist": "blink-182",
+      "title": "What's My Age Again?",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=K7l5ZeVVoCA",
+      "youtube_id": "K7l5ZeVVoCA",
+      "youtube_title": "blink-182 - What's My Age Again? (Official Music Video)"
+    },
+    {
+      "number": 27,
+      "artist": "Motionless In White",
+      "title": "Another Life",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=uVysW4TWXS0",
+      "youtube_id": "uVysW4TWXS0",
+      "youtube_title": "Motionless In White - Another Life (Official Audio)"
+    },
+    {
+      "number": 28,
+      "artist": "Ratt",
+      "title": "Round and Round",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=0u8teXR8VE4",
+      "youtube_id": "0u8teXR8VE4",
+      "youtube_title": "RATT - Round And Round (Official Music Video)"
+    },
+    {
+      "number": 29,
+      "artist": "Killswitch Engage",
+      "title": "My Curse",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=F5S2ahSapQc",
+      "youtube_id": "F5S2ahSapQc",
+      "youtube_title": "Killswitch Engage - My Curse (LYRICS)"
+    },
+    {
+      "number": 30,
+      "artist": "The Knack",
+      "title": "My Sharona",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=bbr60I0u2Ng",
+      "youtube_id": "bbr60I0u2Ng",
+      "youtube_title": "The Knack - My Sharona"
+    },
+    {
+      "number": 31,
+      "artist": "Rise Against",
+      "title": "Satellite",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=6nQCxwneUwA",
+      "youtube_id": "6nQCxwneUwA",
+      "youtube_title": "Rise Against - Satellite"
+    },
+    {
+      "number": 32,
+      "artist": "Led Zeppelin",
+      "title": "Stairway to Heaven - Remaster",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=QkF3oxziUI4",
+      "youtube_id": "QkF3oxziUI4",
+      "youtube_title": "Led Zeppelin - Stairway To Heaven (Official Audio)"
+    },
+    {
+      "number": 33,
+      "artist": "Yes",
+      "title": "Owner of a Lonely Heart",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=SVOuYquXuuc",
+      "youtube_id": "SVOuYquXuuc",
+      "youtube_title": "YES - Owner of a Lonely Heart (Official Music Video)"
+    },
+    {
+      "number": 34,
+      "artist": "Electric Light Orchestra",
+      "title": "Don't Bring Me Down",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=z9nkzaOPP6g",
+      "youtube_id": "z9nkzaOPP6g",
+      "youtube_title": "Electric Light Orchestra - Don't Bring Me Down (Official Video)"
+    },
+    {
+      "number": 35,
+      "artist": "The Runaways",
+      "title": "Cherry Bomb",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=aNNp5GyzlKc",
+      "youtube_id": "aNNp5GyzlKc",
+      "youtube_title": "Dakota Fanning & Kristen Stewart - Cherry Bomb (Official Video)"
+    },
+    {
+      "number": 36,
+      "artist": "Dio",
+      "title": "Holy Diver",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=2lvs2FzF64o",
+      "youtube_id": "2lvs2FzF64o",
+      "youtube_title": "Dio - Holy Diver (Official Music Video) [HD]"
+    },
+    {
+      "number": 37,
+      "artist": "Guns N' Roses",
+      "title": "November Rain",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=8x23ajWSHyo",
+      "youtube_id": "8x23ajWSHyo",
+      "youtube_title": "Guns N' Roses - November Rain"
+    },
+    {
+      "number": 38,
+      "artist": "Iron Maiden",
+      "title": "The Trooper",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=X4bgXH3sJ2Q",
+      "youtube_id": "X4bgXH3sJ2Q",
+      "youtube_title": "Iron Maiden - The Trooper (Official Video)"
+    },
+    {
+      "number": 39,
+      "artist": "Mötley Crüe",
+      "title": "Kickstart My Heart",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=CmXWkMlKFkI",
+      "youtube_id": "CmXWkMlKFkI",
+      "youtube_title": "Mötley Crüe - Kickstart My Heart (Official Music Video)"
+    },
+    {
+      "number": 40,
+      "artist": "Motionless In White",
+      "title": "Masterpiece",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=rbFaVDfkI00",
+      "youtube_id": "rbFaVDfkI00",
+      "youtube_title": "Motionless In White - Masterpiece [Official Video]"
+    },
+    {
+      "number": 41,
+      "artist": "Rage Against The Machine",
+      "title": "Bulls On Parade",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=3L4YrGaR8E4",
+      "youtube_id": "3L4YrGaR8E4",
+      "youtube_title": "Rage Against The Machine - Bulls On Parade (Official HD Video)"
+    },
+    {
+      "number": 42,
+      "artist": "Nirvana",
+      "title": "Come As You Are",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
+      "youtube_id": "vabnZ9-ex7o",
+      "youtube_title": "Nirvana - Come As You Are (Official Music Video)"
+    },
+    {
+      "number": 43,
+      "artist": "Bruce Springsteen",
+      "title": "Born in the U.S.A.",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=EPhWR4d3FJQ",
+      "youtube_id": "EPhWR4d3FJQ",
+      "youtube_title": "Bruce Springsteen - Born in the U.S.A. (Official Video)"
+    },
+    {
+      "number": 44,
+      "artist": "Sum 41",
+      "title": "Fat Lip",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=CMX2lPum_pg",
+      "youtube_id": "CMX2lPum_pg",
+      "youtube_title": "Sum 41 - Fatlip"
+    },
+    {
+      "number": 45,
+      "artist": "T. Rex",
+      "title": "Get It On",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=-noFy_x7Yhg",
+      "youtube_id": "-noFy_x7Yhg",
+      "youtube_title": "T. Rex - Bang A Gong (Get It On) (Official Vinyl Video)"
+    },
+    {
+      "number": 46,
+      "artist": "Paramore",
+      "title": "Misery Business",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=dvHFVGvISSQ",
+      "youtube_id": "dvHFVGvISSQ",
+      "youtube_title": "Paramore - Misery Business (Official Music Video)"
+    },
+    {
+      "number": 47,
+      "artist": "Iggy Pop",
+      "title": "The Passenger",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=-fWw7FE9tTo",
+      "youtube_id": "-fWw7FE9tTo",
+      "youtube_title": "Iggy Pop - The Passenger (Official Video)"
+    },
+    {
+      "number": 48,
+      "artist": "The Hives",
+      "title": "Hate To Say I Told You So",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=Uz1Jwyxd4tE",
+      "youtube_id": "Uz1Jwyxd4tE",
+      "youtube_title": "The Hives - Hate to Say I Told You So (Official Music Video)"
+    },
+    {
+      "number": 49,
+      "artist": "Queensrÿche",
+      "title": "Silent Lucidity",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=jhat-xUQ6dw",
+      "youtube_id": "jhat-xUQ6dw",
+      "youtube_title": "Queensrÿche - Silent Lucidity (Official Music Video)"
+    },
+    {
+      "number": 50,
+      "artist": "Rise Against",
+      "title": "Savior",
+      "year": 2008,
+      "youtube_url": "https://www.youtube.com/watch?v=e8X3ACToii0",
+      "youtube_id": "e8X3ACToii0",
+      "youtube_title": "Rise Against - Savior (Official Music Video)"
+    },
+    {
+      "number": 51,
+      "artist": "Little Richard",
+      "title": "Tutti Frutti",
+      "year": 1955,
+      "youtube_url": "https://www.youtube.com/watch?v=ivhauEr3KxU",
+      "youtube_id": "ivhauEr3KxU",
+      "youtube_title": "Little Richard - Tutti Frutti (Official Lyric Video)"
+    },
+    {
+      "number": 52,
+      "artist": "Electric Callboy",
+      "title": "We Got the Moves",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=_4OglbPB9FI",
+      "youtube_id": "_4OglbPB9FI",
+      "youtube_title": "Electric Callboy - WE GOT THE MOVES (Lyrics)"
+    },
+    {
+      "number": 53,
+      "artist": "Dropkick Murphys",
+      "title": "Rose Tattoo",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=9d8SzG4FPyM",
+      "youtube_id": "9d8SzG4FPyM",
+      "youtube_title": "Dropkick Murphys - \"Rose Tattoo\" (Video)"
+    },
+    {
+      "number": 54,
+      "artist": "Joan Jett & the Blackhearts",
+      "title": "I Love Rock 'N Roll",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=wMsazR6Tnf8",
+      "youtube_id": "wMsazR6Tnf8",
+      "youtube_title": "\"I Love Rock 'n' Roll\" - Joan Jett & the Blackhearts (Official Video)"
+    },
+    {
+      "number": 55,
+      "artist": "ZZ Top",
+      "title": "La Grange",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=rG6b8gjMEkw",
+      "youtube_id": "rG6b8gjMEkw",
+      "youtube_title": "ZZ Top - La Grange (Official Audio)"
+    },
+    {
+      "number": 56,
+      "artist": "Muse",
+      "title": "Supermassive Black Hole",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=Qr_qDnDPyA4",
+      "youtube_id": "Qr_qDnDPyA4",
+      "youtube_title": "MUSE – SUPERMASSIVE BLACK HOLE (Official Music Video)"
+    },
+    {
+      "number": 57,
+      "artist": "Hole",
+      "title": "Celebrity Skin",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=O3dWBLoU--E",
+      "youtube_id": "O3dWBLoU--E",
+      "youtube_title": "Hole - Celebrity Skin (Video)"
+    },
+    {
+      "number": 58,
+      "artist": "Ghost",
+      "title": "Square Hammer",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=VqoyKzgkqR4",
+      "youtube_id": "VqoyKzgkqR4",
+      "youtube_title": "Ghost - Square Hammer (Official Music Video)"
+    },
+    {
+      "number": 59,
+      "artist": "Limp Bizkit",
+      "title": "Rollin' (Air Raid Vehicle)",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=AMX7XkO2-Y8",
+      "youtube_id": "AMX7XkO2-Y8",
+      "youtube_title": "Rollin' (Air Raid Vehicle)"
+    },
+    {
+      "number": 60,
+      "artist": "Asking Alexandria",
+      "title": "Alone In A Room",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=4cHb8AJDR5Y",
+      "youtube_id": "4cHb8AJDR5Y",
+      "youtube_title": "ASKING ALEXANDRIA - Alone In A Room (Official Music Video)"
+    },
+    {
+      "number": 61,
+      "artist": "Fleetwood Mac",
+      "title": "Go Your Own Way",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=ozl3L9fhKtE",
+      "youtube_id": "ozl3L9fhKtE",
+      "youtube_title": "Fleetwood Mac - Go Your Own Way (Official Music Video) [HD]"
+    },
+    {
+      "number": 62,
+      "artist": "The Guess Who",
+      "title": "American Woman",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=3r_qd2yxIsM",
+      "youtube_id": "3r_qd2yxIsM",
+      "youtube_title": "American Woman"
+    },
+    {
+      "number": 63,
+      "artist": "Asia",
+      "title": "Heat Of The Moment",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=88lgq7ZE9Xg",
+      "youtube_id": "88lgq7ZE9Xg",
+      "youtube_title": "ASIA - HEAT OF THE MOMENT 1982  (REMASTERED VERSION)"
+    },
+    {
+      "number": 64,
+      "artist": "Foreigner",
+      "title": "Juke Box Hero",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=jsGo_AZSb0E",
+      "youtube_id": "jsGo_AZSb0E",
+      "youtube_title": "Juke Box Hero"
+    },
+    {
+      "number": 65,
+      "artist": "Volbeat",
+      "title": "The Devil's Bleeding Crown",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=3nb7DD7vdQ0",
+      "youtube_id": "3nb7DD7vdQ0",
+      "youtube_title": "Volbeat - The Devil's Bleeding Crown"
+    },
+    {
+      "number": 66,
+      "artist": "Kraftklub",
+      "title": "Songs für Liam",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=w9V9jblqXo0",
+      "youtube_id": "w9V9jblqXo0",
+      "youtube_title": "Kraftklub- Songs für Liam (Kraftklub mit K) *Original*"
+    },
+    {
+      "number": 67,
+      "artist": "System Of A Down",
+      "title": "Chop Suey!",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=CSvFpBOe8eY",
+      "youtube_id": "CSvFpBOe8eY",
+      "youtube_title": "System Of A Down - Chop Suey! (Official HD Video)"
+    },
+    {
+      "number": 68,
+      "artist": "Die Ärzte",
+      "title": "Schrei nach Liebe",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=6X9CEi8wkBc",
+      "youtube_id": "6X9CEi8wkBc",
+      "youtube_title": "die ärzte - Schrei nach Liebe (Offizielles Video - Refurbished 2025)"
+    },
+    {
+      "number": 69,
+      "artist": "Wheatus",
+      "title": "Teenage Dirtbag",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=FC3y9llDXuM",
+      "youtube_id": "FC3y9llDXuM",
+      "youtube_title": "Wheatus - Teenage Dirtbag (Official Video)"
+    },
+    {
+      "number": 70,
+      "artist": "Whitesnake",
+      "title": "Here I Go Again",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=WyF8RHM1OCg",
+      "youtube_id": "WyF8RHM1OCg",
+      "youtube_title": "Whitesnake - Here I Go Again '87 (Official Music Video)"
+    },
+    {
+      "number": 71,
+      "artist": "Avenged Sevenfold",
+      "title": "Hail to the King",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=PI-dpqOa3rk",
+      "youtube_id": "PI-dpqOa3rk",
+      "youtube_title": "Avenged Sevenfold - Hail To The King (Live At The GRAMMY Museum®)"
+    },
+    {
+      "number": 72,
+      "artist": "Bring Me The Horizon",
+      "title": "Sleepwalking",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=lir3dzYIhz0",
+      "youtube_id": "lir3dzYIhz0",
+      "youtube_title": "Bring Me The Horizon - Sleepwalking"
+    },
+    {
+      "number": 73,
+      "artist": "Survivor",
+      "title": "Eye of the Tiger",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=btPJPFnesV4",
+      "youtube_id": "btPJPFnesV4",
+      "youtube_title": "Survivor - Eye Of The Tiger (Official HD Video)"
+    },
+    {
+      "number": 74,
+      "artist": "Roy Orbison",
+      "title": "Oh' Pretty Woman",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=Am38jAK38DU",
+      "youtube_id": "Am38jAK38DU",
+      "youtube_title": "Roy Orbison - Oh, Pretty Woman (Monument Concert 1965)"
+    },
+    {
+      "number": 75,
+      "artist": "Europe",
+      "title": "The Final Countdown",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=lZzcQ-uQ8R0",
+      "youtube_id": "lZzcQ-uQ8R0",
+      "youtube_title": "Europe - The Final Countdown (audio)"
+    },
+    {
+      "number": 76,
+      "artist": "Bill Haley & His Comets",
+      "title": "Rock Around The Clock",
+      "year": 1954,
+      "youtube_url": "https://www.youtube.com/watch?v=_hXxX7ymRJc",
+      "youtube_id": "_hXxX7ymRJc",
+      "youtube_title": "Bill Haley & His Comets - Rock Around The Clock [Official Music Video]"
+    },
+    {
+      "number": 77,
+      "artist": "The Pretty Reckless",
+      "title": "Death by Rock and Roll",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=BX6KILafIS0",
+      "youtube_id": "BX6KILafIS0",
+      "youtube_title": "The Pretty Reckless - Death By Rock And Roll (Lyric Video)"
+    },
+    {
+      "number": 78,
+      "artist": "Stone Temple Pilots",
+      "title": "Interstate Love Song",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=yjJL9DGU7Gg",
+      "youtube_id": "yjJL9DGU7Gg",
+      "youtube_title": "Stone Temple Pilots - Interstate Love Song (Official Music Video)"
+    },
+    {
+      "number": 79,
+      "artist": "Scorpions",
+      "title": "No One Like You",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=O5hGSAdKge0",
+      "youtube_id": "O5hGSAdKge0",
+      "youtube_title": "Scorpions - No One Like You (Official Video) HD"
+    },
+    {
+      "number": 80,
+      "artist": "Accept",
+      "title": "Balls to the Wall",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=3wMwuAEfKus",
+      "youtube_id": "3wMwuAEfKus",
+      "youtube_title": "Accept -  \"Balls To The Wall \"  (HQ)"
+    },
+    {
+      "number": 81,
+      "artist": "Kansas",
+      "title": "Carry on Wayward Son",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=P5ZJui3aPoQ",
+      "youtube_id": "P5ZJui3aPoQ",
+      "youtube_title": "Kansas - Carry on Wayward Son (Official Video)"
+    },
+    {
+      "number": 82,
+      "artist": "My Chemical Romance",
+      "title": "Welcome to the Black Parade",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=RRKJiM9Njr8",
+      "youtube_id": "RRKJiM9Njr8",
+      "youtube_title": "My Chemical Romance - Welcome To The Black Parade [Official Music Video] [HD]"
+    },
+    {
+      "number": 83,
+      "artist": "Chuck Berry",
+      "title": "Maybellene",
+      "year": 1955,
+      "youtube_url": "https://www.youtube.com/watch?v=RMkIK0qZnjw",
+      "youtube_id": "RMkIK0qZnjw",
+      "youtube_title": "Maybelline"
+    },
+    {
+      "number": 84,
+      "artist": "Joan Jett & the Blackhearts",
+      "title": "I Hate Myself for Loving You",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=V6m7b5xJq7Y",
+      "youtube_id": "V6m7b5xJq7Y",
+      "youtube_title": "I Hate Myself for Loving You"
+    },
+    {
+      "number": 85,
+      "artist": "Architects",
+      "title": "Animals",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=n8hImk9kVbA",
+      "youtube_id": "n8hImk9kVbA",
+      "youtube_title": "Animals by Architects (fan made) Music Video"
+    },
+    {
+      "number": 86,
+      "artist": "Breaking Benjamin",
+      "title": "I Will Not Bow",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=7qrRzNidzIc",
+      "youtube_id": "7qrRzNidzIc",
+      "youtube_title": "Breaking Benjamin - I Will Not Bow"
+    },
+    {
+      "number": 87,
+      "artist": "Korn",
+      "title": "Freak On a Leash",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=jRGrNDV2mKc",
+      "youtube_id": "jRGrNDV2mKc",
+      "youtube_title": "Korn - Freak On A Leash (Official Video)"
+    },
+    {
+      "number": 88,
+      "artist": "Ghost",
+      "title": "Dance Macabre",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=7Gr63DiEUxw",
+      "youtube_id": "7Gr63DiEUxw",
+      "youtube_title": "Ghost - Dance Macabre (Official Music Video)"
+    },
+    {
+      "number": 89,
+      "artist": "Sublime",
+      "title": "What I Got",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=0Uc3ZrmhDN4",
+      "youtube_id": "0Uc3ZrmhDN4",
+      "youtube_title": "Sublime - What I Got (Official Music Video)"
+    },
+    {
+      "number": 90,
+      "artist": "The Everly Brothers",
+      "title": "Wake up Little Susie",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=iTseFBze0NM",
+      "youtube_id": "iTseFBze0NM",
+      "youtube_title": "Everly Brothers - Wake up Little Susie (live 1983) HD 0815007"
+    },
+    {
+      "number": 91,
+      "artist": "Twisted Sister",
+      "title": "I Wanna Rock",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=tyHpTG1MjVU",
+      "youtube_id": "tyHpTG1MjVU",
+      "youtube_title": "I Wanna Rock (2016 Remaster)"
+    },
+    {
+      "number": 92,
+      "artist": "Soundgarden",
+      "title": "Black Hole Sun",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=3mbBbFH9fAg",
+      "youtube_id": "3mbBbFH9fAg",
+      "youtube_title": "Soundgarden - Black Hole Sun"
+    },
+    {
+      "number": 93,
+      "artist": "Bon Jovi",
+      "title": "Bad Medicine",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=eOUtsybozjg",
+      "youtube_id": "eOUtsybozjg",
+      "youtube_title": "Bon Jovi - Bad Medicine (Official Music Video)"
+    },
+    {
+      "number": 94,
+      "artist": "KISS",
+      "title": "Rock And Roll All Nite",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=EFMD7Usflbg",
+      "youtube_id": "EFMD7Usflbg",
+      "youtube_title": "Kiss - Rock And Roll All Nite (From Kiss eXposed)"
+    },
+    {
+      "number": 95,
+      "artist": "Counting Crows",
+      "title": "Mr. Jones",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=-oqAU5VxFWs",
+      "youtube_id": "-oqAU5VxFWs",
+      "youtube_title": "Counting Crows - Mr. Jones (Official Music Video)"
+    },
+    {
+      "number": 96,
+      "artist": "Drowning Pool",
+      "title": "Bodies",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=04F4xlWSFh0",
+      "youtube_id": "04F4xlWSFh0",
+      "youtube_title": "Drowning Pool - Bodies (Official HD Music Video)"
+    },
+    {
+      "number": 97,
+      "artist": "TOOL",
+      "title": "Stinkfist",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=6zpvlMp04D0",
+      "youtube_id": "6zpvlMp04D0",
+      "youtube_title": "TOOL - Stinkfist"
+    },
+    {
+      "number": 98,
+      "artist": "The Killers",
+      "title": "Run For Cover",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=XO7JGfqPB0s",
+      "youtube_id": "XO7JGfqPB0s",
+      "youtube_title": "The Killers - Run For Cover"
+    },
+    {
+      "number": 99,
+      "artist": "3 Doors Down",
+      "title": "Kryptonite",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=_p4td1Ch9t8",
+      "youtube_id": "_p4td1Ch9t8",
+      "youtube_title": "3 Doors Down - Kryptonite (Official Video)"
+    },
+    {
+      "number": 100,
+      "artist": "Lynyrd Skynyrd",
+      "title": "Free Bird",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=0LwcvjNJTuM",
+      "youtube_id": "0LwcvjNJTuM",
+      "youtube_title": "Lynyrd Skynyrd - Free Bird (Official Audio)"
+    },
+    {
+      "number": 101,
+      "artist": "The Black Keys",
+      "title": "Howlin' for You",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=3AiRQyOKBJY",
+      "youtube_id": "3AiRQyOKBJY",
+      "youtube_title": "The Black Keys \"Howlin' for You\" on Late Night 2010"
+    },
+    {
+      "number": 102,
+      "artist": "Metallica",
+      "title": "Master Of Puppets",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=6xjJ2XIbGRk",
+      "youtube_id": "6xjJ2XIbGRk",
+      "youtube_title": "Metallica: Master of Puppets (Official Lyric Video)"
+    },
+    {
+      "number": 103,
+      "artist": "Thirty Seconds To Mars",
+      "title": "The Kill (Bury Me)",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=8yvGCAvOAfM",
+      "youtube_id": "8yvGCAvOAfM",
+      "youtube_title": "Thirty Seconds To Mars - The Kill (Bury Me)"
+    },
+    {
+      "number": 104,
+      "artist": "Nirvana",
+      "title": "Heart-Shaped Box",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=n6P0SitRwy8",
+      "youtube_id": "n6P0SitRwy8",
+      "youtube_title": "Nirvana - Heart-Shaped Box"
+    },
+    {
+      "number": 105,
+      "artist": "Paul Anka",
+      "title": "Put Your Head On My Shoulder",
+      "year": 1959,
+      "youtube_url": "https://www.youtube.com/watch?v=kvazBqAlx58",
+      "youtube_id": "kvazBqAlx58",
+      "youtube_title": "Put Your Head On My Shoulder"
+    },
+    {
+      "number": 106,
+      "artist": "The Clash",
+      "title": "Should I Stay or Should I Go - Remastered",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=xMaE6toi4mk",
+      "youtube_id": "xMaE6toi4mk",
+      "youtube_title": "The Clash - Should I Stay or Should I Go (Official Video)"
+    },
+    {
+      "number": 107,
+      "artist": "Red Hot Chili Peppers",
+      "title": "Scar Tissue",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=YlUKcNNmywk",
+      "youtube_id": "YlUKcNNmywk",
+      "youtube_title": "Red Hot Chili Peppers - Californication (Official Music Video) [HD UPGRADE]"
+    },
+    {
+      "number": 108,
+      "artist": "Motörhead",
+      "title": "Ace of Spades",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=3mbvWn1EY6g",
+      "youtube_id": "3mbvWn1EY6g",
+      "youtube_title": "Motörhead – Ace Of Spades (Official Video)"
+    },
+    {
+      "number": 109,
+      "artist": "Skid Row",
+      "title": "18 and Life",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=ztzkz0r1RG8",
+      "youtube_id": "ztzkz0r1RG8",
+      "youtube_title": "18 and Life"
+    },
+    {
+      "number": 110,
+      "artist": "Booker T. & the M.G.'s",
+      "title": "Green Onions",
+      "year": 1962,
+      "youtube_url": "https://www.youtube.com/watch?v=0oox9bJaGJ8",
+      "youtube_id": "0oox9bJaGJ8",
+      "youtube_title": "Booker T. & The MG's - Green Onions (Official Audio)"
+    },
+    {
+      "number": 111,
+      "artist": "Black Sabbath",
+      "title": "Iron Man",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=0qanF-91aJo",
+      "youtube_id": "0qanF-91aJo",
+      "youtube_title": "BLACK SABBATH - \"Paranoid\" (Official Video)"
+    },
+    {
+      "number": 112,
+      "artist": "Sleep Token",
+      "title": "The Summoning",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=tH37hvuSJPo",
+      "youtube_id": "tH37hvuSJPo",
+      "youtube_title": "The Summoning by Sleep Token Lyric. #SleepToken #TheSummoning #HeavyMetal #Music #Rock #Lyric #Song"
+    },
+    {
+      "number": 113,
+      "artist": "Godsmack",
+      "title": "Bulletproof",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=wKdOrFGojQE",
+      "youtube_id": "wKdOrFGojQE",
+      "youtube_title": "Godsmack - Bulletproof (Audio)"
+    },
+    {
+      "number": 114,
+      "artist": "Ray Charles",
+      "title": "Hit the Road Jack",
+      "year": 1961,
+      "youtube_url": "https://www.youtube.com/watch?v=uSiHqxgE2d0",
+      "youtube_id": "uSiHqxgE2d0",
+      "youtube_title": "Ray Charles - Hit The Road Jack (Official Lyrics Video)"
+    },
+    {
+      "number": 115,
+      "artist": "Spiritbox",
+      "title": "Circle With Me",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=I0WzT0OJ-E0",
+      "youtube_id": "I0WzT0OJ-E0",
+      "youtube_title": "Spiritbox - Circle With Me (Official Music Video)"
+    },
+    {
+      "number": 116,
+      "artist": "The Mamas & The Papas",
+      "title": "California Dreamin'",
+      "year": 1965,
+      "youtube_url": "https://www.youtube.com/watch?v=KOok1WzZbOY",
+      "youtube_id": "KOok1WzZbOY",
+      "youtube_title": "The Mamas & The Papas - California Dreamin' (Official HD Video)"
+    },
+    {
+      "number": 117,
+      "artist": "The Red Jumpsuit Apparatus",
+      "title": "Face Down",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=6Ux6SlOE9Qk",
+      "youtube_id": "6Ux6SlOE9Qk",
+      "youtube_title": "The Red Jumpsuit Apparatus - Face Down"
+    },
+    {
+      "number": 118,
+      "artist": "Arctic Monkeys",
+      "title": "R U Mine?",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=VQH8ZTgna3Q",
+      "youtube_id": "VQH8ZTgna3Q",
+      "youtube_title": "Arctic Monkeys - R U Mine? (Official Video)"
+    },
+    {
+      "number": 119,
+      "artist": "Bachman-Turner Overdrive",
+      "title": "You Ain't Seen Nothing Yet",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=Oxx5EziC8_w",
+      "youtube_id": "Oxx5EziC8_w",
+      "youtube_title": "Bachman Turner Overdrive   You Ain't Seen Nothing Yet 1974 Video Sound HQ"
+    },
+    {
+      "number": 120,
+      "artist": "Creedence Clearwater Revival",
+      "title": "Run Through The Jungle",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=mbjQiqkaD3U",
+      "youtube_id": "mbjQiqkaD3U",
+      "youtube_title": "Creedence Clearwater Revival - Run Through The Jungle (Stereo / Lyrics)"
+    },
+    {
+      "number": 121,
+      "artist": "Stone Sour",
+      "title": "Song #3",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=K73-hmaHPHY",
+      "youtube_id": "K73-hmaHPHY",
+      "youtube_title": "Stone Sour - Song #3 [OFFICIAL VIDEO]"
+    },
+    {
+      "number": 122,
+      "artist": "Sick Puppies",
+      "title": "You're Going Down",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=liW-kWFiXtQ",
+      "youtube_id": "liW-kWFiXtQ",
+      "youtube_title": "Sick Puppies - You're Going Down (Official Video)"
+    },
+    {
+      "number": 123,
+      "artist": "Bruce Springsteen",
+      "title": "Born to Run",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=IxuThNgl3YA",
+      "youtube_id": "IxuThNgl3YA",
+      "youtube_title": "Bruce Springsteen - Born to Run (Official Video)"
+    },
+    {
+      "number": 124,
+      "artist": "Fall Out Boy",
+      "title": "Centuries",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=LBr7kECsjcQ",
+      "youtube_id": "LBr7kECsjcQ",
+      "youtube_title": "Fall Out Boy - Centuries (Official Video)"
+    },
+    {
+      "number": 125,
+      "artist": "Buffalo Springfield",
+      "title": "For What It's Worth",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=80_39eAx3z8",
+      "youtube_id": "80_39eAx3z8",
+      "youtube_title": "Buffalo Springfield - For What It's Worth (Official Audio)"
+    },
+    {
+      "number": 126,
+      "artist": "Faith No More",
+      "title": "Epic",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=WkqPVMKsN20",
+      "youtube_id": "WkqPVMKsN20",
+      "youtube_title": "Epic"
+    },
+    {
+      "number": 127,
+      "artist": "Sum 41",
+      "title": "Still Waiting",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=qO-mSLxih-c",
+      "youtube_id": "qO-mSLxih-c",
+      "youtube_title": "Sum 41 - Still Waiting"
+    },
+    {
+      "number": 128,
+      "artist": "Eagles",
+      "title": "Hotel California",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=09839DpTctU",
+      "youtube_id": "09839DpTctU",
+      "youtube_title": "Eagles - Hotel California (Live 1977) (Official Video) [HD]"
+    },
+    {
+      "number": 129,
+      "artist": "Queens of the Stone Age",
+      "title": "No One Knows",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=s88r_q7oufE",
+      "youtube_id": "s88r_q7oufE",
+      "youtube_title": "Queens Of The Stone Age - No One Knows (Official Music Video)"
+    },
+    {
+      "number": 130,
+      "artist": "Judas Priest",
+      "title": "Painkiller",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=nM__lPTWThU",
+      "youtube_id": "nM__lPTWThU",
+      "youtube_title": "Judas Priest - Painkiller"
+    },
+    {
+      "number": 131,
+      "artist": "Beastie Boys",
+      "title": "Fight For Your Right",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=eBShN8qT4lk",
+      "youtube_id": "eBShN8qT4lk",
+      "youtube_title": "Beastie Boys - (You Gotta) Fight For Your Right (To Party) (Official Music Video)"
+    },
+    {
+      "number": 132,
+      "artist": "Panic! At The Disco",
+      "title": "I Write Sins Not Tragedies",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=XioHVMjtICI",
+      "youtube_id": "XioHVMjtICI",
+      "youtube_title": "Panic! At The Disco -  I Write Sins Not Tragedies Official Music Video"
+    },
+    {
+      "number": 133,
+      "artist": "Bullet For My Valentine",
+      "title": "Tears Don't Fall",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=4q3KTBBsbpE",
+      "youtube_id": "4q3KTBBsbpE",
+      "youtube_title": "Bullet For My Valentine - All These Things I Hate (Revolve Around Me) (Official HD Video)"
+    },
+    {
+      "number": 134,
+      "artist": "Megadeth",
+      "title": "Symphony Of Destruction",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=zzcgZ_p3CMM",
+      "youtube_id": "zzcgZ_p3CMM",
+      "youtube_title": "Megadeth - Symphony of Destruction 1992 (Official Video) ᴴᴰ"
+    },
+    {
+      "number": 135,
+      "artist": "Die Toten Hosen",
+      "title": "Bonnie & Clyde",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=JaR4RQAE2fc",
+      "youtube_id": "JaR4RQAE2fc",
+      "youtube_title": "Die Toten Hosen // „Bonnie & Clyde\" [Offizielles Musikvideo]"
+    },
+    {
+      "number": 136,
+      "artist": "Lit",
+      "title": "My Own Worst Enemy",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=sc5iTNVEOAg",
+      "youtube_id": "sc5iTNVEOAg",
+      "youtube_title": "Lit - My Own Worst Enemy (Official Music Video)"
+    },
+    {
+      "number": 137,
+      "artist": "Survivor",
+      "title": "Burning Heart",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=NeCwJ1IiQQw",
+      "youtube_id": "NeCwJ1IiQQw",
+      "youtube_title": "Survivor - Burning Heart (Audio)"
+    },
+    {
+      "number": 138,
+      "artist": "Måneskin",
+      "title": "GOSSIP (feat. Tom Morello)",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=XrsbfrFPATs",
+      "youtube_id": "XrsbfrFPATs",
+      "youtube_title": "Måneskin - GOSSIP ft. Tom Morello"
+    },
+    {
+      "number": 139,
+      "artist": "Stone Temple Pilots",
+      "title": "Plush",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=V5UOC0C0x8Q",
+      "youtube_id": "V5UOC0C0x8Q",
+      "youtube_title": "Stone Temple Pilots - Plush (Official Music Video)"
+    },
+    {
+      "number": 140,
+      "artist": "Def Leppard",
+      "title": "Pour Some Sugar On Me",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=0UIB9Y4OFPs",
+      "youtube_id": "0UIB9Y4OFPs",
+      "youtube_title": "DEF LEPPARD - \"Pour Some Sugar On Me\" (Official Music Video)"
+    },
+    {
+      "number": 141,
+      "artist": "Godsmack",
+      "title": "I Stand Alone",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=OYjZK_6i37M",
+      "youtube_id": "OYjZK_6i37M",
+      "youtube_title": "Godsmack - I Stand Alone"
+    },
+    {
+      "number": 142,
+      "artist": "Evanescence",
+      "title": "Going Under",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=CdhqVtpR2ts",
+      "youtube_id": "CdhqVtpR2ts",
+      "youtube_title": "Evanescence - Going Under (Official HD Music Video)"
+    },
+    {
+      "number": 143,
+      "artist": "Jimmy Eat World",
+      "title": "The Middle",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=oKsxPW6i3pM",
+      "youtube_id": "oKsxPW6i3pM",
+      "youtube_title": "Jimmy Eat World - The Middle (Official Music Video)"
+    },
+    {
+      "number": 144,
+      "artist": "Elvis Presley",
+      "title": "Hound Dog",
+      "year": 1956,
+      "youtube_url": "https://www.youtube.com/watch?v=cYwDUonrGFQ",
+      "youtube_id": "cYwDUonrGFQ",
+      "youtube_title": "Elvis Presley - Hound Dog (Official Lyric Video)"
+    },
+    {
+      "number": 145,
+      "artist": "Avril Lavigne",
+      "title": "Sk8er Boi",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=TIy3n2b7V9k",
+      "youtube_id": "TIy3n2b7V9k",
+      "youtube_title": "Avril Lavigne - Sk8er Boi (Official Video)"
+    },
+    {
+      "number": 146,
+      "artist": "The Doors",
+      "title": "Break on Through (To the Other Side)",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=NFeUko-lQHg",
+      "youtube_id": "NFeUko-lQHg",
+      "youtube_title": "Break on Through (To the Other Side)"
+    },
+    {
+      "number": 147,
+      "artist": "The Beach Boys",
+      "title": "Surfin' U.S.A.",
+      "year": 1963,
+      "youtube_url": "https://www.youtube.com/watch?v=enlOHxQ0tb4",
+      "youtube_id": "enlOHxQ0tb4",
+      "youtube_title": "The Beach Boys - Surfin' U.S.A. (Lyric Video)"
+    },
+    {
+      "number": 148,
+      "artist": "Jelly Roll",
+      "title": "Need A Favor",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=P1nRboaLTzU",
+      "youtube_id": "P1nRboaLTzU",
+      "youtube_title": "Jelly Roll - \"NEED A FAVOR\" (Official Music Video)"
+    },
+    {
+      "number": 149,
+      "artist": "Linkin Park",
+      "title": "The Emptiness Machine",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=SRXH9AbT280",
+      "youtube_id": "SRXH9AbT280",
+      "youtube_title": "The Emptiness Machine (Official Music Video) - Linkin Park"
+    },
+    {
+      "number": 150,
+      "artist": "Shinedown",
+      "title": "Cut the Cord",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=9itwt_opsvQ",
+      "youtube_id": "9itwt_opsvQ",
+      "youtube_title": "Shinedown - Cut The Cord (Official Video)"
+    },
+    {
+      "number": 151,
+      "artist": "I Prevail",
+      "title": "Hurricane",
+      "year": 2019,
+      "youtube_url": "https://www.youtube.com/watch?v=zhMt7kvgzRM",
+      "youtube_id": "zhMt7kvgzRM",
+      "youtube_title": "I Prevail - Hurricane (Official Music Video)"
+    },
+    {
+      "number": 152,
+      "artist": "Jet",
+      "title": "Are You Gonna Be My Girl",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=tuK6n2Lkza0",
+      "youtube_id": "tuK6n2Lkza0",
+      "youtube_title": "Jet - Are You Gonna Be My Girl (Official Music Video)"
+    },
+    {
+      "number": 153,
+      "artist": "Green Day",
+      "title": "American Idiot",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=kqkGY9jsBOw",
+      "youtube_id": "kqkGY9jsBOw",
+      "youtube_title": "Green Day - American Idiot (Official Audio)"
+    },
+    {
+      "number": 154,
+      "artist": "Pat Benatar",
+      "title": "Hit Me With Your Best Shot",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=JRD80XRMT7s",
+      "youtube_id": "JRD80XRMT7s",
+      "youtube_title": "Hit Me With Your Best Shot (Remastered)"
+    },
+    {
+      "number": 155,
+      "artist": "Ozzy Osbourne",
+      "title": "Crazy Train",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=tMDFv5m18Pw",
+      "youtube_id": "tMDFv5m18Pw",
+      "youtube_title": "Ozzy Osbourne - Crazy Train (Official Animated Video)"
+    },
+    {
+      "number": 156,
+      "artist": "Måneskin",
+      "title": "I Wanna be your slave",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=yOb9Xaug35M",
+      "youtube_id": "yOb9Xaug35M",
+      "youtube_title": "Måneskin - I WANNA BE YOUR SLAVE (Official Video)"
+    },
+    {
+      "number": 157,
+      "artist": "Linkin Park",
+      "title": "In the End",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=eVTXPUF4Oz4",
+      "youtube_id": "eVTXPUF4Oz4",
+      "youtube_title": "In The End [Official HD Music Video] - Linkin Park"
+    },
+    {
+      "number": 158,
+      "artist": "Pearl Jam",
+      "title": "Even Flow",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=FdIX36A8lMQ",
+      "youtube_id": "FdIX36A8lMQ",
+      "youtube_title": "Pearl Jam - Even Flow Lyrics"
+    },
+    {
+      "number": 159,
+      "artist": "Ram Jam",
+      "title": "Black Betty",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=I_2D8Eo15wE",
+      "youtube_id": "I_2D8Eo15wE",
+      "youtube_title": "Ram Jam - Black Betty (Official Video)"
+    },
+    {
+      "number": 160,
+      "artist": "KISS",
+      "title": "Detroit Rock City",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=iZq3i94mSsQ",
+      "youtube_id": "iZq3i94mSsQ",
+      "youtube_title": "Kiss - Detroit Rock City"
+    },
+    {
+      "number": 161,
+      "artist": "Queen",
+      "title": "Don't Stop Me Now",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=HgzGwKwLmgM",
+      "youtube_id": "HgzGwKwLmgM",
+      "youtube_title": "Queen - Don't Stop Me Now (Official Video)"
+    },
+    {
+      "number": 162,
+      "artist": "George Thorogood & The Destroyers",
+      "title": "Bad To The Bone",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=IyhJ69mD7xI",
+      "youtube_id": "IyhJ69mD7xI",
+      "youtube_title": "George Thorogood & The Destroyers - Bad To The Bone"
+    },
+    {
+      "number": 163,
+      "artist": "Alice Cooper",
+      "title": "Poison",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=Qq4j1LtCdww",
+      "youtube_id": "Qq4j1LtCdww",
+      "youtube_title": "Alice Cooper - Poison"
+    },
+    {
+      "number": 164,
+      "artist": "Kenny Loggins",
+      "title": "Danger Zone",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=siwpn14IE7E",
+      "youtube_id": "siwpn14IE7E",
+      "youtube_title": "Kenny Loggins - Danger Zone (Official Video - Top Gun)"
+    },
+    {
+      "number": 165,
+      "artist": "AC/DC",
+      "title": "Thunderstruck",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=v2AC41dglnM",
+      "youtube_id": "v2AC41dglnM",
+      "youtube_title": "AC/DC - Thunderstruck (Official Video)"
+    },
+    {
+      "number": 166,
+      "artist": "Black Sabbath",
+      "title": "Children of the Grave",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=0kqyn-vivxY",
+      "youtube_id": "0kqyn-vivxY",
+      "youtube_title": "Black Sabbath - Children of the Grave (Vietnam War)"
+    },
+    {
+      "number": 167,
+      "artist": "Die Toten Hosen",
+      "title": "Altes Fieber",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=CQYypFMTQcE",
+      "youtube_id": "CQYypFMTQcE",
+      "youtube_title": "Die Toten Hosen // Altes Fieber [Offizielles Musikvideo]"
+    },
+    {
+      "number": 168,
+      "artist": "Radiohead",
+      "title": "Creep",
+      "year": 1992,
+      "youtube_url": "https://www.youtube.com/watch?v=fAuT8_dboWo",
+      "youtube_id": "fAuT8_dboWo",
+      "youtube_title": "Radiohead - Creep (Remastered) (Audio)"
+    },
+    {
+      "number": 169,
+      "artist": "Rob Zombie",
+      "title": "Dragula",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=EqQuihD0hoI",
+      "youtube_id": "EqQuihD0hoI",
+      "youtube_title": "Rob Zombie - Dragula"
+    },
+    {
+      "number": 170,
+      "artist": "Breaking Benjamin",
+      "title": "Angels Fall",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=9zFfRSeA1ls",
+      "youtube_id": "9zFfRSeA1ls",
+      "youtube_title": "Breaking Benjamin - Angels Fall (Official Video)"
+    },
+    {
+      "number": 171,
+      "artist": "Halestorm",
+      "title": "I Miss the Misery",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=V5OC2IZW3Pg",
+      "youtube_id": "V5OC2IZW3Pg",
+      "youtube_title": "Halestorm - I Miss the Misery (2012)"
+    },
+    {
+      "number": 172,
+      "artist": "Spin Doctors",
+      "title": "Two Princes",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=wsdy_rct6uo",
+      "youtube_id": "wsdy_rct6uo",
+      "youtube_title": "Spin Doctors - Two Princes"
+    },
+    {
+      "number": 173,
+      "artist": "Judas Priest",
+      "title": "Breaking the Law",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=L397TWLwrUU",
+      "youtube_id": "L397TWLwrUU",
+      "youtube_title": "Judas Priest - Breaking The Law (Official Music Video)"
+    },
+    {
+      "number": 174,
+      "artist": "Volbeat",
+      "title": "Lola Montez",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=DdPpRdImfuA",
+      "youtube_id": "DdPpRdImfuA",
+      "youtube_title": "VOLBEAT - Lola Montez (Lyrics)"
+    },
+    {
+      "number": 175,
+      "artist": "Van Halen",
+      "title": "Ain't Talkin' 'Bout Love",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=qtwBFz6lfrY",
+      "youtube_id": "qtwBFz6lfrY",
+      "youtube_title": "Ain't Talkin' 'Bout Love (2015 Remaster)"
+    },
+    {
+      "number": 176,
+      "artist": "The Cars",
+      "title": "Just What I Needed",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=gvy2yqUHLLg",
+      "youtube_id": "gvy2yqUHLLg",
+      "youtube_title": "The Cars - Just What I Needed (Official Live Video)"
+    },
+    {
+      "number": 177,
+      "artist": "Nickelback",
+      "title": "San Quentin",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=bsmoFqvY5gw",
+      "youtube_id": "bsmoFqvY5gw",
+      "youtube_title": "Nickelback - San Quentin (Official Music Video)"
+    },
+    {
+      "number": 178,
+      "artist": "blink-182",
+      "title": "First Date",
+      "year": 2001,
+      "youtube_url": "https://www.youtube.com/watch?v=vVy9Lgpg1m8",
+      "youtube_id": "vVy9Lgpg1m8",
+      "youtube_title": "blink-182 - First Date (Official Video)"
+    },
+    {
+      "number": 179,
+      "artist": "Wolfmother",
+      "title": "Joker And The Thief",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=Nr0SqIAFohk",
+      "youtube_id": "Nr0SqIAFohk",
+      "youtube_title": "Wolfmother - Joker And The Thief (Audio)"
+    },
+    {
+      "number": 180,
+      "artist": "Panic! At The Disco",
+      "title": "Don't Threaten Me with a Good Time",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=0hU3o7QbgKs",
+      "youtube_id": "0hU3o7QbgKs",
+      "youtube_title": "Panic! At The Disco - Don't Threaten Me With A Good Time (Official Video)"
+    },
+    {
+      "number": 181,
+      "artist": "Sabaton",
+      "title": "To Hell and Back",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=RhmHSAClG1c",
+      "youtube_id": "RhmHSAClG1c",
+      "youtube_title": "SABATON - To Hell And Back (Official Music Video)"
+    },
+    {
+      "number": 182,
+      "artist": "Smash Mouth",
+      "title": "All Star",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=L_jWHffIx5E",
+      "youtube_id": "L_jWHffIx5E",
+      "youtube_title": "Smash Mouth - All Star"
+    },
+    {
+      "number": 183,
+      "artist": "Black Stone Cherry",
+      "title": "White Trash Millionaire",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=ZQ8itDYP6HU",
+      "youtube_id": "ZQ8itDYP6HU",
+      "youtube_title": "Black Stone Cherry - White Trash Millionaire [OFFICIAL VIDEO]"
+    },
+    {
+      "number": 184,
+      "artist": "Royal Republic",
+      "title": "Getting Along",
+      "year": 2016,
+      "youtube_url": "https://www.youtube.com/watch?v=bu3ruL8WJgc",
+      "youtube_id": "bu3ruL8WJgc",
+      "youtube_title": "Getting Along"
+    },
+    {
+      "number": 185,
+      "artist": "Meat Loaf",
+      "title": "I'd Do Anything For Love (But I Won't Do That)",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=9X_ViIPA-Gc",
+      "youtube_id": "9X_ViIPA-Gc",
+      "youtube_title": "Meat Loaf - I'd Do Anything For Love (But I Won't Do That) (Official Music Video)"
+    },
+    {
+      "number": 186,
+      "artist": "H-Blockx",
+      "title": "Risin' High - Def Core Grind Version",
+      "year": 1993,
+      "youtube_url": "https://www.youtube.com/watch?v=2gdchItioqQ",
+      "youtube_id": "2gdchItioqQ",
+      "youtube_title": "H-Blockx - Risin' High (Official Music Video) [Digital HD Remastered]"
+    },
+    {
+      "number": 187,
+      "artist": "Seether",
+      "title": "Fake It",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=gy8HPSIFXEM",
+      "youtube_id": "gy8HPSIFXEM",
+      "youtube_title": "Seether - Fake It"
+    },
+    {
+      "number": 188,
+      "artist": "The White Stripes",
+      "title": "Seven Nation Army",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=0J2QdDbelmY",
+      "youtube_id": "0J2QdDbelmY",
+      "youtube_title": "The White Stripes - Seven Nation Army (Official Music Video)"
+    },
+    {
+      "number": 189,
+      "artist": "Nazareth",
+      "title": "Love Hurts",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=WUff6gpqd8s",
+      "youtube_id": "WUff6gpqd8s",
+      "youtube_title": "Nazareth - Love Hurts (Official Audio)"
+    },
+    {
+      "number": 190,
+      "artist": "The Rolling Stones",
+      "title": "Gimme Shelter",
+      "year": 1969,
+      "youtube_url": "https://www.youtube.com/watch?v=RbmS3tQJ7Os",
+      "youtube_id": "RbmS3tQJ7Os",
+      "youtube_title": "The Rolling Stones - Gimme Shelter (Official Lyric Video)"
+    },
+    {
+      "number": 191,
+      "artist": "The Offspring",
+      "title": "The Kids Aren't Alright",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=7iNbnineUCI",
+      "youtube_id": "7iNbnineUCI",
+      "youtube_title": "The Offspring - The Kids Aren't Alright (Official Music Video)"
+    },
+    {
+      "number": 192,
+      "artist": "The Offspring",
+      "title": "Self Esteem",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=EtNZnhxWLHo",
+      "youtube_id": "EtNZnhxWLHo",
+      "youtube_title": "Self Esteem"
+    },
+    {
+      "number": 193,
+      "artist": "Five Finger Death Punch",
+      "title": "Jekyll and Hyde",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=x9RfXb3JHw8",
+      "youtube_id": "x9RfXb3JHw8",
+      "youtube_title": "Five Finger Death Punch - Jekyll and Hyde (Official Audio)"
+    },
+    {
+      "number": 194,
+      "artist": "The Glorious Sons",
+      "title": "S.O.S. (Sawed Off Shotgun)",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=JcYaAu01Q2Y",
+      "youtube_id": "JcYaAu01Q2Y",
+      "youtube_title": "The Glorious Sons - Sawed Off Shotgun (Official Audio)"
+    },
+    {
+      "number": 195,
+      "artist": "Billy Talent",
+      "title": "Red Flag",
+      "year": 2006,
+      "youtube_url": "https://www.youtube.com/watch?v=l2UktJtKpFw",
+      "youtube_id": "l2UktJtKpFw",
+      "youtube_title": "Billy Talent - Red Flag (Official Music Video)"
+    },
+    {
+      "number": 196,
+      "artist": "The Pretty Reckless",
+      "title": "Heaven Knows",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=JVZe5K3PZig",
+      "youtube_id": "JVZe5K3PZig",
+      "youtube_title": "The Pretty Reckless - Heaven Knows (Official Audio)"
+    },
+    {
+      "number": 197,
+      "artist": "Fall Out Boy",
+      "title": "Dance, Dance",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=C6MOKXm8x50",
+      "youtube_id": "C6MOKXm8x50",
+      "youtube_title": "Fall Out Boy - Dance, Dance (Official Music Video)"
+    },
+    {
+      "number": 198,
+      "artist": "Papa Roach",
+      "title": "Help",
+      "year": 2017,
+      "youtube_url": "https://www.youtube.com/watch?v=HYLTsdeO2uA",
+      "youtube_id": "HYLTsdeO2uA",
+      "youtube_title": "Papa Roach - HELP (Official Video)"
+    },
+    {
+      "number": 199,
+      "artist": "Bon Jovi",
+      "title": "You Give Love A Bad Name",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=Aqc3VTpz9HQ",
+      "youtube_id": "Aqc3VTpz9HQ",
+      "youtube_title": "You Give Love A Bad Name"
+    },
+    {
+      "number": 200,
+      "artist": "The Kinks",
+      "title": "All Day and All of the Night",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=fOGMRnKl5co",
+      "youtube_id": "fOGMRnKl5co",
+      "youtube_title": "The Kinks - All Day And All Of The Night (Official Audio)"
+    },
+    {
+      "number": 201,
+      "artist": "Placebo",
+      "title": "Every You Every Me",
+      "year": 1998,
+      "youtube_url": "https://www.youtube.com/watch?v=OMaycNcPsHI",
+      "youtube_id": "OMaycNcPsHI",
+      "youtube_title": "Placebo - Every You Every Me (Official Music Video)"
+    },
+    {
+      "number": 202,
+      "artist": "Guns N' Roses",
+      "title": "Paradise City",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=Rbm6GXllBiw",
+      "youtube_id": "Rbm6GXllBiw",
+      "youtube_title": "Guns N' Roses - Paradise City (Official Music Video)"
+    },
+    {
+      "number": 203,
+      "artist": "All Time Low",
+      "title": "Monsters (feat. blackbear)",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=RvMniYi8t30",
+      "youtube_id": "RvMniYi8t30",
+      "youtube_title": "Monsters (feat. blackbear)"
+    },
+    {
+      "number": 204,
+      "artist": "Metallica",
+      "title": "Enter Sandman",
+      "year": 1991,
+      "youtube_url": "https://www.youtube.com/watch?v=CD-E-LDc384",
+      "youtube_id": "CD-E-LDc384",
+      "youtube_title": "Metallica: Enter Sandman (Official Music Video)"
+    },
+    {
+      "number": 205,
+      "artist": "Poison",
+      "title": "Nothin' But A Good Time",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=_88L-CU7PD4",
+      "youtube_id": "_88L-CU7PD4",
+      "youtube_title": "Poison - Nothin' But A Good Time"
+    },
+    {
+      "number": 206,
+      "artist": "Greta Van Fleet",
+      "title": "You're The One",
+      "year": 2018,
+      "youtube_url": "https://www.youtube.com/watch?v=9Wyn-s4Wc4s",
+      "youtube_id": "9Wyn-s4Wc4s",
+      "youtube_title": "Greta Van Fleet - You’re The One (Live on SNL / 2019)"
+    },
+    {
+      "number": 207,
+      "artist": "The Monkees",
+      "title": "I'm a Believer",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=xvqeSJlgaNk",
+      "youtube_id": "xvqeSJlgaNk",
+      "youtube_title": "The Monkees - Daydream Believer (Official Music Video)"
+    },
+    {
+      "number": 208,
+      "artist": "Rage Against The Machine",
+      "title": "Guerrilla Radio",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=Rm1nCYOZB-s",
+      "youtube_id": "Rm1nCYOZB-s",
+      "youtube_title": "Rage Against The Machine - Guerrilla Radio (Official HD Video)"
+    },
+    {
+      "number": 209,
+      "artist": "Disturbed",
+      "title": "Down with the Sickness",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=09LTT0xwdfw",
+      "youtube_id": "09LTT0xwdfw",
+      "youtube_title": "Disturbed - Down With The Sickness (Official Music Video) [HD UPGRADE]"
+    },
+    {
+      "number": 210,
+      "artist": "Maurice Williams",
+      "title": "Stay",
+      "year": 1960,
+      "youtube_url": "https://www.youtube.com/watch?v=pOkeOz2Z_xk",
+      "youtube_id": "pOkeOz2Z_xk",
+      "youtube_title": "\"Stay\" by Maurice Williams and The Zodiacs"
+    },
+    {
+      "number": 211,
+      "artist": "Guano Apes",
+      "title": "Open Your Eyes",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=UNo2-viKfW8",
+      "youtube_id": "UNo2-viKfW8",
+      "youtube_title": "Guano Apes - Open Your Eyes (Official Video)"
+    },
+    {
+      "number": 212,
+      "artist": "The Smashing Pumpkins",
+      "title": "1979",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=4aeETEoNfOg",
+      "youtube_id": "4aeETEoNfOg",
+      "youtube_title": "The Smashing Pumpkins - 1979 (Official Music Video)"
+    },
+    {
+      "number": 213,
+      "artist": "Audioslave",
+      "title": "Like a Stone",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=7QU1nvuxaMA",
+      "youtube_id": "7QU1nvuxaMA",
+      "youtube_title": "Audioslave - Like a Stone (Official Video)"
+    },
+    {
+      "number": 214,
+      "artist": "Kings of Leon",
+      "title": "Radioactive",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=wPBbMbKSZrQ",
+      "youtube_id": "wPBbMbKSZrQ",
+      "youtube_title": "Kings Of Leon - Radioactive (Official Video)"
+    },
+    {
+      "number": 215,
+      "artist": "Yellowcard",
+      "title": "Ocean Avenue",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=X9fLbfzCqWw",
+      "youtube_id": "X9fLbfzCqWw",
+      "youtube_title": "Yellowcard - Ocean Avenue"
+    },
+    {
+      "number": 216,
+      "artist": "Alice In Chains",
+      "title": "Man in the Box",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=TAqZb52sgpU",
+      "youtube_id": "TAqZb52sgpU",
+      "youtube_title": "Alice In Chains - Man in the Box (Official Video)"
+    },
+    {
+      "number": 217,
+      "artist": "Warrant",
+      "title": "Cherry Pie",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=OjyZKfdwlng",
+      "youtube_id": "OjyZKfdwlng",
+      "youtube_title": "Warrant - Cherry Pie (Official Video)"
+    },
+    {
+      "number": 218,
+      "artist": "Creed",
+      "title": "Higher",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=J16lInLZRms",
+      "youtube_id": "J16lInLZRms",
+      "youtube_title": "Creed - Higher (Official HD Music Video)"
+    },
+    {
+      "number": 219,
+      "artist": "Incubus",
+      "title": "Drive",
+      "year": 1999,
+      "youtube_url": "https://www.youtube.com/watch?v=fgT9zGkiLig",
+      "youtube_id": "fgT9zGkiLig",
+      "youtube_title": "Incubus - Drive"
+    },
+    {
+      "number": 220,
+      "artist": "Pink Floyd",
+      "title": "Another Brick In The Wall, Pt. 2",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=HrxX9TBj2zY",
+      "youtube_id": "HrxX9TBj2zY",
+      "youtube_title": "Pink Floyd - Another Brick In The Wall, Part Two (Official Music Video)"
+    },
+    {
+      "number": 221,
+      "artist": "Mötley Crüe",
+      "title": "Girls, Girls, Girls",
+      "year": 1987,
+      "youtube_url": "https://www.youtube.com/watch?v=d2XdmyBtCRQ",
+      "youtube_id": "d2XdmyBtCRQ",
+      "youtube_title": "Mötley Crüe - Girls Girls Girls (Official Music Video)"
+    },
+    {
+      "number": 222,
+      "artist": "The Black Keys",
+      "title": "Lonely Boy",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=a_426RiwST8",
+      "youtube_id": "a_426RiwST8",
+      "youtube_title": "The Black Keys - Lonely Boy [Official Music Video]"
+    },
+    {
+      "number": 223,
+      "artist": "Creedence Clearwater Revival",
+      "title": "Fortunate Son",
+      "year": 1969,
+      "youtube_url": "https://www.youtube.com/watch?v=ZWijx_AgPiA",
+      "youtube_id": "ZWijx_AgPiA",
+      "youtube_title": "Creedence Clearwater Revival - Fortunate Son"
+    },
+    {
+      "number": 224,
+      "artist": "Matchbox Twenty",
+      "title": "Push",
+      "year": 1996,
+      "youtube_url": "https://www.youtube.com/watch?v=HAkHqYlqops",
+      "youtube_id": "HAkHqYlqops",
+      "youtube_title": "Matchbox Twenty - Push (Official Video) [HD Remaster]"
+    },
+    {
+      "number": 225,
+      "artist": "The Killers",
+      "title": "Mr. Brightside",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=gGdGFtwCNBE",
+      "youtube_id": "gGdGFtwCNBE",
+      "youtube_title": "The Killers - Mr. Brightside (Official Music Video)"
+    },
+    {
+      "number": 226,
+      "artist": "Tom Petty",
+      "title": "Free Fallin'",
+      "year": 1989,
+      "youtube_url": "https://www.youtube.com/watch?v=1lWJXDG2i0A",
+      "youtube_id": "1lWJXDG2i0A",
+      "youtube_title": "Tom Petty - Free Fallin'"
+    },
+    {
+      "number": 227,
+      "artist": "The Beatles",
+      "title": "Come Together",
+      "year": 1969,
+      "youtube_url": "https://www.youtube.com/watch?v=45cYwDMibGo",
+      "youtube_id": "45cYwDMibGo",
+      "youtube_title": "The Beatles - The Beatles - Come Together (Official Music Video) [Remastered 2015]"
+    },
+    {
+      "number": 228,
+      "artist": "Aerosmith",
+      "title": "Dream On",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=iJDtukGW79Y",
+      "youtube_id": "iJDtukGW79Y",
+      "youtube_title": "Aerosmith - Dream On (Official HD Video)"
+    },
+    {
+      "number": 229,
+      "artist": "Powerwolf",
+      "title": "Army of the Night",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=1zN7J64IeBo",
+      "youtube_id": "1zN7J64IeBo",
+      "youtube_title": "POWERWOLF - Army Of The Night (Official Video) | Napalm Records"
+    },
+    {
+      "number": 230,
+      "artist": "The Rolling Stones",
+      "title": "Paint It, Black",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=O4irXQhgMqg",
+      "youtube_id": "O4irXQhgMqg",
+      "youtube_title": "The Rolling Stones - Paint It, Black (Official Lyric Video)"
+    },
+    {
+      "number": 231,
+      "artist": "Foo Fighters",
+      "title": "Everlong",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=eBG7P-K-r1Y",
+      "youtube_id": "eBG7P-K-r1Y",
+      "youtube_title": "Foo Fighters - Everlong (Official HD Video)"
+    },
+    {
+      "number": 232,
+      "artist": "Broilers",
+      "title": "Tanzt du noch einmal mit mir?",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=tMt5hl14yXs",
+      "youtube_id": "tMt5hl14yXs",
+      "youtube_title": "Broilers - »Tanzt du noch einmal mit mir?« (Outback Session)"
+    },
+    {
+      "number": 233,
+      "artist": "Bryan Adams",
+      "title": "Run To You",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=nCBASt507WA",
+      "youtube_id": "nCBASt507WA",
+      "youtube_title": "Bryan Adams - Run To You"
+    },
+    {
+      "number": 234,
+      "artist": "Three Days Grace",
+      "title": "I Hate Everything About You",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=d8ekz_CSBVg",
+      "youtube_id": "d8ekz_CSBVg",
+      "youtube_title": "Three Days Grace - I Hate Everything About You (Official Video)"
+    },
+    {
+      "number": 235,
+      "artist": "Journey",
+      "title": "Separate Ways",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=LatorN4P9aA",
+      "youtube_id": "LatorN4P9aA",
+      "youtube_title": "Journey - Separate Ways (Worlds Apart) (Official HD Video - 1983)"
+    },
+    {
+      "number": 236,
+      "artist": "Paramore",
+      "title": "Still into You",
+      "year": 2013,
+      "youtube_url": "https://www.youtube.com/watch?v=S4o7vRDs3XE",
+      "youtube_id": "S4o7vRDs3XE",
+      "youtube_title": "Paramore - Still Into You (Official Music Video)"
+    },
+    {
+      "number": 237,
+      "artist": "ZZ Top",
+      "title": "Sharp Dressed Man",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=7wRHBLwpASw",
+      "youtube_id": "7wRHBLwpASw",
+      "youtube_title": "ZZ Top - Sharp Dressed Man (Official Music Video) [HD Remaster]"
+    },
+    {
+      "number": 238,
+      "artist": "Heart",
+      "title": "Barracuda",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=VdOkQ6THDVw",
+      "youtube_id": "VdOkQ6THDVw",
+      "youtube_title": "Heart - Barracuda (Audio)"
+    },
+    {
+      "number": 239,
+      "artist": "Papa Roach",
+      "title": "Last Resort",
+      "year": 2000,
+      "youtube_url": "https://www.youtube.com/watch?v=j0lSpNtjPM8",
+      "youtube_id": "j0lSpNtjPM8",
+      "youtube_title": "Papa Roach - Last Resort (Squeaky Clean Version) (Official Music Video)"
+    },
+    {
+      "number": 240,
+      "artist": "Steppenwolf",
+      "title": "Born To Be Wild",
+      "year": 1968,
+      "youtube_url": "https://www.youtube.com/watch?v=J7A1pauduXU",
+      "youtube_id": "J7A1pauduXU",
+      "youtube_title": "Steppenwolf - Born To Be Wild  (Official Music Video)"
+    },
+    {
+      "number": 241,
+      "artist": "Weezer",
+      "title": "Buddy Holly",
+      "year": 1994,
+      "youtube_url": "https://www.youtube.com/watch?v=SiJie3Z7DG8",
+      "youtube_id": "SiJie3Z7DG8",
+      "youtube_title": "Weezer - Buddy Holly (2024 Remaster)"
+    },
+    {
+      "number": 242,
+      "artist": "Bullet For My Valentine",
+      "title": "Your Betrayal",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=IHgFJEJgUrg",
+      "youtube_id": "IHgFJEJgUrg",
+      "youtube_title": "Bullet For My Valentine - Your Betrayal (Official Video)"
+    },
+    {
+      "number": 243,
+      "artist": "The Cult",
+      "title": "She Sells Sanctuary",
+      "year": 1985,
+      "youtube_url": "https://www.youtube.com/watch?v=tGGriaLbna0",
+      "youtube_id": "tGGriaLbna0",
+      "youtube_title": "The Cult - She Sells Sanctuary HD/HQ"
+    },
+    {
+      "number": 244,
+      "artist": "Korn",
+      "title": "Coming Undone",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=CSJXle3LP_Q",
+      "youtube_id": "CSJXle3LP_Q",
+      "youtube_title": "Korn - Coming Undone"
+    },
+    {
+      "number": 245,
+      "artist": "Elvis Presley",
+      "title": "Jailhouse Rock",
+      "year": 1957,
+      "youtube_url": "https://www.youtube.com/watch?v=PpsUOOfb-vE",
+      "youtube_id": "PpsUOOfb-vE",
+      "youtube_title": "Elvis Presley - Jailhouse Rock (Official Audio)"
+    },
+    {
+      "number": 246,
+      "artist": "Three Days Grace",
+      "title": "Break",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=_4VCpTZye10",
+      "youtube_id": "_4VCpTZye10",
+      "youtube_title": "Three Days Grace - Break (Official Video)"
+    },
+    {
+      "number": 247,
+      "artist": "Beartooth",
+      "title": "Riptide",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=Zv3t0Fvgvik",
+      "youtube_id": "Zv3t0Fvgvik",
+      "youtube_title": "Beartooth - Riptide (Official Music Video)"
+    },
+    {
+      "number": 248,
+      "artist": "Jimi Hendrix",
+      "title": "Hey Joe",
+      "year": 1966,
+      "youtube_url": "https://www.youtube.com/watch?v=rXwMrBb2x1Q",
+      "youtube_id": "rXwMrBb2x1Q",
+      "youtube_title": "The Jimi Hendrix Experience - Hey Joe (Official Audio)"
+    },
+    {
+      "number": 249,
+      "artist": "Good Charlotte",
+      "title": "The Anthem",
+      "year": 2002,
+      "youtube_url": "https://www.youtube.com/watch?v=desJKYvdq9A",
+      "youtube_id": "desJKYvdq9A",
+      "youtube_title": "Good Charlotte - The Anthem (Official Video)"
+    },
+    {
+      "number": 250,
+      "artist": "Heroes Del Silencio",
+      "title": "Entre dos tierras",
+      "year": 1990,
+      "youtube_url": "https://www.youtube.com/watch?v=1H8wSL8x9bA",
+      "youtube_id": "1H8wSL8x9bA",
+      "youtube_title": "Heroes Del Silencio \"Entre dos tierras\" (La2 - 1990)"
+    },
+    {
+      "number": 251,
+      "artist": "Bowling For Soup",
+      "title": "1985",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=K38xNqZvBJI",
+      "youtube_id": "K38xNqZvBJI",
+      "youtube_title": "Bowling For Soup - 1985"
+    },
+    {
+      "number": 252,
+      "artist": "Danzig",
+      "title": "Mother",
+      "year": 1988,
+      "youtube_url": "https://www.youtube.com/watch?v=KGXGt_Rf2h4",
+      "youtube_id": "KGXGt_Rf2h4",
+      "youtube_title": "Danzig   Mother"
+    },
+    {
+      "number": 253,
+      "artist": "Pearl Jam",
+      "title": "Dark Matter",
+      "year": 2024,
+      "youtube_url": "https://www.youtube.com/watch?v=6Fx8LprPMIU",
+      "youtube_id": "6Fx8LprPMIU",
+      "youtube_title": "Pearl Jam - Dark Matter (Official Visualizer)"
+    },
+    {
+      "number": 254,
+      "artist": "Muse",
+      "title": "Won’t Stand Down",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=d55ELY17CFM",
+      "youtube_id": "d55ELY17CFM",
+      "youtube_title": "Muse - WON'T STAND DOWN (Official Video)"
+    },
+    {
+      "number": 255,
+      "artist": "Alice Cooper",
+      "title": "School's Out",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=2Oo8QzDHimQ",
+      "youtube_id": "2Oo8QzDHimQ",
+      "youtube_title": "Alice Cooper - School's Out (from Alice Cooper: Trashes The World)"
+    },
+    {
+      "number": 256,
+      "artist": "Deftones",
+      "title": "My Own Summer (Shove It)",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=XOzs1FehYOA",
+      "youtube_id": "XOzs1FehYOA",
+      "youtube_title": "Deftones - My Own Summer (Official Music Video) [HD Remaster]"
+    },
+    {
+      "number": 257,
+      "artist": "Royal Blood",
+      "title": "Trouble’s Coming",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=uURsMKMloM8",
+      "youtube_id": "uURsMKMloM8",
+      "youtube_title": "Royal Blood - Trouble's Coming (Official Video)"
+    },
+    {
+      "number": 258,
+      "artist": "Van Halen",
+      "title": "Panama",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=fuKDBPw8wQA",
+      "youtube_id": "fuKDBPw8wQA",
+      "youtube_title": "Van Halen - Panama (Official Music Video)"
+    },
+    {
+      "number": 259,
+      "artist": "A Day To Remember",
+      "title": "All I Want",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=Pn-6eOxnEMI",
+      "youtube_id": "Pn-6eOxnEMI",
+      "youtube_title": "A Day To Remember - All I Want"
+    },
+    {
+      "number": 260,
+      "artist": "Aerosmith",
+      "title": "Walk This Way",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=4c8O2n1Gfto",
+      "youtube_id": "4c8O2n1Gfto",
+      "youtube_title": "Aerosmith - Walk This Way (Audio)"
+    },
+    {
+      "number": 261,
+      "artist": "Chuck Berry",
+      "title": "Johnny B. Goode",
+      "year": 1958,
+      "youtube_url": "https://www.youtube.com/watch?v=Y-9Y4CCIWnM",
+      "youtube_id": "Y-9Y4CCIWnM",
+      "youtube_title": "Johnny Be Goode"
+    },
+    {
+      "number": 262,
+      "artist": "Blur",
+      "title": "Song 2",
+      "year": 1997,
+      "youtube_url": "https://www.youtube.com/watch?v=SSbBvKaM6sk",
+      "youtube_id": "SSbBvKaM6sk",
+      "youtube_title": "Blur - Song 2 (Official Music Video)"
+    },
+    {
+      "number": 263,
+      "artist": "Fountains Of Wayne",
+      "title": "Stacy's Mom",
+      "year": 2003,
+      "youtube_url": "https://www.youtube.com/watch?v=dZLfasMPOU4",
+      "youtube_id": "dZLfasMPOU4",
+      "youtube_title": "Fountains Of Wayne - Stacy's Mom (Official Music Video)"
+    },
+    {
+      "number": 264,
+      "artist": "Nickelback",
+      "title": "Rockstar",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=ta-v8foO8r0",
+      "youtube_id": "ta-v8foO8r0",
+      "youtube_title": "Nickelback ~ Rockstar ~ 2005 ~ Single Audio Video"
+    },
+    {
+      "number": 265,
+      "artist": "Slayer",
+      "title": "Raining Blood",
+      "year": 1986,
+      "youtube_url": "https://www.youtube.com/watch?v=CkaE237oiwE",
+      "youtube_id": "CkaE237oiwE",
+      "youtube_title": "Raining Blood"
+    },
+    {
+      "number": 266,
+      "artist": "Skillet",
+      "title": "Monster",
+      "year": 2009,
+      "youtube_url": "https://www.youtube.com/watch?v=1mjlM_RnsVE",
+      "youtube_id": "1mjlM_RnsVE",
+      "youtube_title": "Skillet - Monster (Official Video)"
+    },
+    {
+      "number": 267,
+      "artist": "The All-American Rejects",
+      "title": "Dirty Little Secret",
+      "year": 2005,
+      "youtube_url": "https://www.youtube.com/watch?v=gPDcwjJ8pLg",
+      "youtube_id": "gPDcwjJ8pLg",
+      "youtube_title": "The All-American Rejects - Dirty Little Secret (Official Music Video)"
+    },
+    {
+      "number": 268,
+      "artist": "Bad Omens",
+      "title": "Just Pretend",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=GLRFl26Q92s",
+      "youtube_id": "GLRFl26Q92s",
+      "youtube_title": "BAD OMENS - Just Pretend (Official Music Video)"
+    },
+    {
+      "number": 269,
+      "artist": "Free",
+      "title": "All Right Now",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=5wiF6b4rxno",
+      "youtube_id": "5wiF6b4rxno",
+      "youtube_title": "Free - All Right Now"
+    },
+    {
+      "number": 270,
+      "artist": "The Who",
+      "title": "Baba O'Riley",
+      "year": 1971,
+      "youtube_url": "https://www.youtube.com/watch?v=QRTNm6GLJYI",
+      "youtube_id": "QRTNm6GLJYI",
+      "youtube_title": "The Who - Baba O'Riley (Lyric Video)"
+    },
+    {
+      "number": 271,
+      "artist": "My Chemical Romance",
+      "title": "Na Na Na (Na Na Na Na Na Na Na Na Na)",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=4fZ4PyMQ9rU",
+      "youtube_id": "4fZ4PyMQ9rU",
+      "youtube_title": "Na Na Na (Na Na Na Na Na Na Na Na Na)"
+    },
+    {
+      "number": 272,
+      "artist": "Scorpions",
+      "title": "Rock You Like A Hurricane",
+      "year": 1984,
+      "youtube_url": "https://www.youtube.com/watch?v=6yP1tcy9a10",
+      "youtube_id": "6yP1tcy9a10",
+      "youtube_title": "Scorpions - Rock You Like A Hurricane (Official Music Video)"
+    },
+    {
+      "number": 273,
+      "artist": "Foreigner",
+      "title": "Cold as Ice",
+      "year": 1977,
+      "youtube_url": "https://www.youtube.com/watch?v=ySb1f9zWJkQ",
+      "youtube_id": "ySb1f9zWJkQ",
+      "youtube_title": "Foreigner - Cold As Ice (Official Music Video)"
+    },
+    {
+      "number": 274,
+      "artist": "Pink Floyd",
+      "title": "Money - 2023 Remaster",
+      "year": 1973,
+      "youtube_url": "https://www.youtube.com/watch?v=-0kcet4aPpQ",
+      "youtube_id": "-0kcet4aPpQ",
+      "youtube_title": "Pink Floyd - Money (Official Music Video)"
+    },
+    {
+      "number": 275,
+      "artist": "Billy Idol",
+      "title": "White Wedding",
+      "year": 1982,
+      "youtube_url": "https://www.youtube.com/watch?v=AAZQaYKZMTI",
+      "youtube_id": "AAZQaYKZMTI",
+      "youtube_title": "Billy Idol - White Wedding Pt 1"
+    },
+    {
+      "number": 276,
+      "artist": "Styx",
+      "title": "Renegade",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=E9eLz4DrwF8",
+      "youtube_id": "E9eLz4DrwF8",
+      "youtube_title": "Renegade"
+    },
+    {
+      "number": 277,
+      "artist": "Foo Fighters",
+      "title": "The Pretender",
+      "year": 2007,
+      "youtube_url": "https://www.youtube.com/watch?v=SBjQ9tuuTJQ",
+      "youtube_id": "SBjQ9tuuTJQ",
+      "youtube_title": "Foo Fighters - The Pretender"
+    },
+    {
+      "number": 278,
+      "artist": "Gene Vincent",
+      "title": "Be Bop a Lula",
+      "year": 1956,
+      "youtube_url": "https://www.youtube.com/watch?v=lpitKOk5TSc",
+      "youtube_id": "lpitKOk5TSc",
+      "youtube_title": "Be bop a lula"
+    },
+    {
+      "number": 279,
+      "artist": "The Police",
+      "title": "Roxanne",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=3T1c7GkzRQQ",
+      "youtube_id": "3T1c7GkzRQQ",
+      "youtube_title": "The Police - Roxanne (Official Music Video)"
+    },
+    {
+      "number": 280,
+      "artist": "TOTO",
+      "title": "Hold the Line",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=htgr3pvBr-I",
+      "youtube_id": "htgr3pvBr-I",
+      "youtube_title": "Toto - Hold The Line (Official Video)"
+    },
+    {
+      "number": 281,
+      "artist": "Thin Lizzy",
+      "title": "The Boys Are Back In Town",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=wIE5wwvicew",
+      "youtube_id": "wIE5wwvicew",
+      "youtube_title": "Thin Lizzy - The Boys Are Back In Town (Official Lyric Video)"
+    },
+    {
+      "number": 282,
+      "artist": "Bring Me The Horizon",
+      "title": "LosT",
+      "year": 2023,
+      "youtube_url": "https://www.youtube.com/watch?v=L6tHMDaGgho",
+      "youtube_id": "L6tHMDaGgho",
+      "youtube_title": "Bring Me The Horizon - LosT (Lyric Video)"
+    },
+    {
+      "number": 283,
+      "artist": "Corey Taylor",
+      "title": "CMFT Must Be Stopped (feat. Tech N9ne and Kid Bookie)",
+      "year": 2020,
+      "youtube_url": "https://www.youtube.com/watch?v=BEPI69cx22E",
+      "youtube_id": "BEPI69cx22E",
+      "youtube_title": "Corey Taylor - CMFT Must Be Stopped (feat. Tech N9ne & Kid Bookie) [OFFICIAL VIDEO]"
+    },
+    {
+      "number": 284,
+      "artist": "Blue Öyster Cult",
+      "title": "(Don't Fear) The Reaper",
+      "year": 1976,
+      "youtube_url": "https://www.youtube.com/watch?v=Dy4HA3vUv2c",
+      "youtube_id": "Dy4HA3vUv2c",
+      "youtube_title": "Blue Oyster Cult - (Don't Fear) The Reaper (Official Audio)"
+    },
+    {
+      "number": 285,
+      "artist": "Disturbed",
+      "title": "The Vengeful One",
+      "year": 2015,
+      "youtube_url": "https://www.youtube.com/watch?v=8nW-IPrzM1g",
+      "youtube_id": "8nW-IPrzM1g",
+      "youtube_title": "Disturbed - The Vengeful One (Official Music Video) [4K UPGRADE]"
+    },
+    {
+      "number": 286,
+      "artist": "Journey",
+      "title": "Don't Stop Believin'",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=VcjzHMhBtf0",
+      "youtube_id": "VcjzHMhBtf0",
+      "youtube_title": "Journey - Don't Stop Believin' (Escape Tour 1981: Live In Houston)"
+    },
+    {
+      "number": 287,
+      "artist": "Neon Trees",
+      "title": "Everybody Talks",
+      "year": 2011,
+      "youtube_url": "https://www.youtube.com/watch?v=ulNS48wPZ4Q",
+      "youtube_id": "ulNS48wPZ4Q",
+      "youtube_title": "Neon Trees - Everybody Talks (Lyrics) | It started with a whisper"
+    },
+    {
+      "number": 288,
+      "artist": "No Doubt",
+      "title": "Just A Girl",
+      "year": 1995,
+      "youtube_url": "https://www.youtube.com/watch?v=PHzOOQfhPFg",
+      "youtube_id": "PHzOOQfhPFg",
+      "youtube_title": "No Doubt - Just A Girl"
+    },
+    {
+      "number": 289,
+      "artist": "Rush",
+      "title": "Tom Sawyer",
+      "year": 1981,
+      "youtube_url": "https://www.youtube.com/watch?v=Gztabfs5ngA",
+      "youtube_id": "Gztabfs5ngA",
+      "youtube_title": "Tom Sawyer - Rush (HD Remaster by Platinum Productions)"
+    },
+    {
+      "number": 290,
+      "artist": "Shinedown",
+      "title": "Planet Zero",
+      "year": 2022,
+      "youtube_url": "https://www.youtube.com/watch?v=IipnUpoW-58",
+      "youtube_id": "IipnUpoW-58",
+      "youtube_title": "Shinedown - Planet Zero (Official Video)"
+    },
+    {
+      "number": 291,
+      "artist": "Wage War",
+      "title": "If Tomorrow Never Comes",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=qV_yJgqT2aY",
+      "youtube_id": "qV_yJgqT2aY",
+      "youtube_title": "11 Wage War - If Tomorrow Never Comes"
+    },
+    {
+      "number": 292,
+      "artist": "Blind Channel",
+      "title": "Dark Side",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=JXEK-fc3_BU",
+      "youtube_id": "JXEK-fc3_BU",
+      "youtube_title": "Blind Channel - Dark Side (Lyric Video) // UMK21"
+    },
+    {
+      "number": 293,
+      "artist": "Stone Sour",
+      "title": "Absolute Zero",
+      "year": 2012,
+      "youtube_url": "https://www.youtube.com/watch?v=j98jxCqh1IA",
+      "youtube_id": "j98jxCqh1IA",
+      "youtube_title": "Stone Sour - Absolute Zero (Germany 2012 Musicvideo - fan art)"
+    },
+    {
+      "number": 294,
+      "artist": "The Struts",
+      "title": "Could Have Been Me",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=ARhk9K_mviE",
+      "youtube_id": "ARhk9K_mviE",
+      "youtube_title": "The Struts - Could Have Been Me"
+    },
+    {
+      "number": 295,
+      "artist": "Jefferson Airplane",
+      "title": "White Rabbit",
+      "year": 1967,
+      "youtube_url": "https://www.youtube.com/watch?v=pnJM_jC7j_4",
+      "youtube_id": "pnJM_jC7j_4",
+      "youtube_title": "Jefferson Airplane - White Rabbit (Official Audio)"
+    },
+    {
+      "number": 296,
+      "artist": "Avenged Sevenfold",
+      "title": "Nightmare",
+      "year": 2010,
+      "youtube_url": "https://www.youtube.com/watch?v=EEGAeVEy5T4",
+      "youtube_id": "EEGAeVEy5T4",
+      "youtube_title": "Avenged Sevenfold - Nightmare (Live From Hollywood)"
+    },
+    {
+      "number": 297,
+      "artist": "Queen",
+      "title": "Bohemian Rhapsody",
+      "year": 1975,
+      "youtube_url": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
+      "youtube_id": "fJ9rUzIMcZQ",
+      "youtube_title": "Queen – Bohemian Rhapsody (Official Video Remastered)"
+    },
+    {
+      "number": 298,
+      "artist": "Billy Idol",
+      "title": "Dancing With Myself",
+      "year": 1980,
+      "youtube_url": "https://www.youtube.com/watch?v=FG1NrQYXjLU",
+      "youtube_id": "FG1NrQYXjLU",
+      "youtube_title": "Billy Idol - Dancing With Myself"
+    },
+    {
+      "number": 299,
+      "artist": "Slipknot",
+      "title": "Duality",
+      "year": 2004,
+      "youtube_url": "https://www.youtube.com/watch?v=L67svuppHcc",
+      "youtube_id": "L67svuppHcc",
+      "youtube_title": "\"Duality\" Slipknot 2004"
+    },
+    {
+      "number": 300,
+      "artist": "Ozzy Osbourne",
+      "title": "Bark at the Moon",
+      "year": 1983,
+      "youtube_url": "https://www.youtube.com/watch?v=LplPi2CxNHI",
+      "youtube_id": "LplPi2CxNHI",
+      "youtube_title": "Ozzy Osbourne - Bark at the Moon (Official Music Video)"
+    },
+    {
+      "number": 301,
+      "artist": "Avril Lavigne",
+      "title": "Bite Me",
+      "year": 2021,
+      "youtube_url": "https://www.youtube.com/watch?v=ciqUEV9F0OY",
+      "youtube_id": "ciqUEV9F0OY",
+      "youtube_title": "Avril Lavigne - Bite Me (Official Video)"
+    },
+    {
+      "number": 302,
+      "artist": "Led Zeppelin",
+      "title": "Immigrant Song - Remaster",
+      "year": 1970,
+      "youtube_url": "https://www.youtube.com/watch?v=RlNhD0oS5pk",
+      "youtube_id": "RlNhD0oS5pk",
+      "youtube_title": "Led Zeppelin - Immigrant Song (Live 1972) (Official Video)"
+    },
+    {
+      "number": 303,
+      "artist": "The Animals",
+      "title": "House of the Rising Sun",
+      "year": 1964,
+      "youtube_url": "https://www.youtube.com/watch?v=2JUO8oKzups",
+      "youtube_id": "2JUO8oKzups",
+      "youtube_title": "The Animals   House of the Rising Sun 1964 Offical Music Video"
+    },
+    {
+      "number": 304,
+      "artist": "The Clash",
+      "title": "London Calling",
+      "year": 1979,
+      "youtube_url": "https://www.youtube.com/watch?v=EfK-WX2pa8c",
+      "youtube_id": "EfK-WX2pa8c",
+      "youtube_title": "The Clash - London Calling (Official Video)"
+    },
+    {
+      "number": 305,
+      "artist": "Sweet",
+      "title": "Fox On The Run",
+      "year": 1974,
+      "youtube_url": "https://www.youtube.com/watch?v=eE9tV1WGTgE",
+      "youtube_id": "eE9tV1WGTgE",
+      "youtube_title": "Lenka - Everything At Once (Official Video)"
+    },
+    {
+      "number": 306,
+      "artist": "Ramones",
+      "title": "I Wanna Be Sedated",
+      "year": 1978,
+      "youtube_url": "https://www.youtube.com/watch?v=bm51ihfi1p4",
+      "youtube_id": "bm51ihfi1p4",
+      "youtube_title": "Ramones - I Wanna Be Sedated (Official Music Video)"
+    },
+    {
+      "number": 307,
+      "artist": "Deep Purple",
+      "title": "Highway Star",
+      "year": 1972,
+      "youtube_url": "https://www.youtube.com/watch?v=AqEW53Ui2no",
+      "youtube_id": "AqEW53Ui2no",
+      "youtube_title": "Deep Purple - Highway Star (Official Video)"
+    },
+    {
+      "number": 308,
+      "artist": "Royal Blood",
+      "title": "Figure It Out",
+      "year": 2014,
+      "youtube_url": "https://www.youtube.com/watch?v=jhgVu2lsi_k",
+      "youtube_id": "jhgVu2lsi_k",
+      "youtube_title": "Royal Blood - Figure It Out (Official Video)"
+    }
+  ]
+}
