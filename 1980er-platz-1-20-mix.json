@@ -1,0 +1,1602 @@
+[
+  {
+    "number": 1,
+    "artist": "Goombay Dance Band",
+    "title": "Sun of Jamaica",
+    "year": 1980,
+    "youtube_id": "P5OrPKTFBIY",
+    "youtube_url": "https://www.youtube.com/watch?v=P5OrPKTFBIY"
+  },
+  {
+    "number": 2,
+    "artist": "Pink Floyd",
+    "title": "Another Brick in the Wall, Pt. 2",
+    "year": 1980,
+    "youtube_id": "HrxX9TBj2zY",
+    "youtube_url": "https://www.youtube.com/watch?v=HrxX9TBj2zY"
+  },
+  {
+    "number": 3,
+    "artist": "Ottawan",
+    "title": "D.I.S.C.O.",
+    "year": 1980,
+    "youtube_id": "0wMe8sqOoIA",
+    "youtube_url": "https://www.youtube.com/watch?v=0wMe8sqOoIA"
+  },
+  {
+    "number": 4,
+    "artist": "Peter Kent",
+    "title": "It's a Real Good Feeling",
+    "year": 1980,
+    "youtube_id": "SBkCsQMR8tU",
+    "youtube_url": "https://www.youtube.com/watch?v=SBkCsQMR8tU"
+  },
+  {
+    "number": 5,
+    "artist": "Styx",
+    "title": "Boat on the River",
+    "year": 1980,
+    "youtube_id": "K9Qs8-BkiLw",
+    "youtube_url": "https://www.youtube.com/watch?v=K9Qs8-BkiLw"
+  },
+  {
+    "number": 6,
+    "artist": "Frank Zappa",
+    "title": "Bobby Brown",
+    "year": 1980,
+    "youtube_id": "SXi_zoW-Wr4",
+    "youtube_url": "https://www.youtube.com/watch?v=SXi_zoW-Wr4"
+  },
+  {
+    "number": 7,
+    "artist": "Marti Webb",
+    "title": "Take That Look off Your Face",
+    "year": 1980,
+    "youtube_id": "EtxPMvafqbE",
+    "youtube_url": "https://www.youtube.com/watch?v=EtxPMvafqbE"
+  },
+  {
+    "number": 8,
+    "artist": "Earth & Fire",
+    "title": "Weekend",
+    "year": 1980,
+    "youtube_id": "4iK5e76auJA",
+    "youtube_url": "https://www.youtube.com/watch?v=4iK5e76auJA"
+  },
+  {
+    "number": 9,
+    "artist": "Garland Jeffreys",
+    "title": "Matador",
+    "year": 1980,
+    "youtube_id": "xjzYavYbdAE",
+    "youtube_url": "https://www.youtube.com/watch?v=xjzYavYbdAE"
+  },
+  {
+    "number": 10,
+    "artist": "Mike Krüger",
+    "title": "Der Nippel",
+    "year": 1980,
+    "youtube_id": "jnlw0nmK72k",
+    "youtube_url": "https://www.youtube.com/watch?v=jnlw0nmK72k"
+  },
+  {
+    "number": 11,
+    "artist": "The Sugarhill Gang",
+    "title": "Rapper's Delight",
+    "year": 1980,
+    "youtube_id": "mcCK99wHrk0",
+    "youtube_url": "https://www.youtube.com/watch?v=mcCK99wHrk0"
+  },
+  {
+    "number": 12,
+    "artist": "Marianne Faithfull",
+    "title": "The Ballad of Lucy Jordan",
+    "year": 1980,
+    "youtube_id": "zx7P-xB2dxs",
+    "youtube_url": "https://www.youtube.com/watch?v=zx7P-xB2dxs"
+  },
+  {
+    "number": 13,
+    "artist": "Lipps, Inc.",
+    "title": "Funkytown",
+    "year": 1980,
+    "youtube_id": "u-XqzY5y8uA",
+    "youtube_url": "https://www.youtube.com/watch?v=u-XqzY5y8uA"
+  },
+  {
+    "number": 14,
+    "artist": "Secret Service",
+    "title": "Oh Susie",
+    "year": 1980,
+    "youtube_id": "jZ1Naw81N2w",
+    "youtube_url": "https://www.youtube.com/watch?v=jZ1Naw81N2w"
+  },
+  {
+    "number": 15,
+    "artist": "Gibson Brothers",
+    "title": "Que Sera Mi Vida",
+    "year": 1980,
+    "youtube_id": "NKwsGIw9ASM",
+    "youtube_url": "https://www.youtube.com/watch?v=NKwsGIw9ASM"
+  },
+  {
+    "number": 16,
+    "artist": "Olivia Newton-John",
+    "title": "Xanadu",
+    "year": 1980,
+    "youtube_id": "dKSB2O2Shts",
+    "youtube_url": "https://www.youtube.com/watch?v=dKSB2O2Shts"
+  },
+  {
+    "number": 17,
+    "artist": "Saragossa Band",
+    "title": "Zabadak",
+    "year": 1980,
+    "youtube_id": "8R2bSSbaDHA",
+    "youtube_url": "https://www.youtube.com/watch?v=8R2bSSbaDHA"
+  },
+  {
+    "number": 18,
+    "artist": "Dr. Hook",
+    "title": "Sexy Eyes",
+    "year": 1980,
+    "youtube_id": "poRjqrGHKho",
+    "youtube_url": "https://www.youtube.com/watch?v=poRjqrGHKho"
+  },
+  {
+    "number": 19,
+    "artist": "ABBA",
+    "title": "I Have a Dream",
+    "year": 1980,
+    "youtube_id": "LxBbX9IdA2Y",
+    "youtube_url": "https://www.youtube.com/watch?v=LxBbX9IdA2Y"
+  },
+  {
+    "number": 20,
+    "artist": "Matchbox",
+    "title": "Midnite Dynamos",
+    "year": 1980,
+    "youtube_id": "loJK7mt8C8A",
+    "youtube_url": "https://www.youtube.com/watch?v=loJK7mt8C8A"
+  },
+  {
+    "number": 21,
+    "artist": "Electronica's",
+    "title": "Dance Little Bird",
+    "year": 1981,
+    "youtube_id": "NYz_Od8dzPc",
+    "youtube_url": "https://www.youtube.com/watch?v=NYz_Od8dzPc"
+  },
+  {
+    "number": 22,
+    "artist": "Stars on 45",
+    "title": "Stars on 45",
+    "year": 1981,
+    "youtube_id": "VXcWSppu3A8",
+    "youtube_url": "https://www.youtube.com/watch?v=VXcWSppu3A8"
+  },
+  {
+    "number": 23,
+    "artist": "Visage",
+    "title": "Fade to Grey",
+    "year": 1981,
+    "youtube_id": "UMPC8QJF6sI",
+    "youtube_url": "https://www.youtube.com/watch?v=UMPC8QJF6sI"
+  },
+  {
+    "number": 24,
+    "artist": "Kim Carnes",
+    "title": "Bette Davis Eyes",
+    "year": 1981,
+    "youtube_id": "EPOIS5taqA8",
+    "youtube_url": "https://www.youtube.com/watch?v=EPOIS5taqA8"
+  },
+  {
+    "number": 25,
+    "artist": "Frank Duval",
+    "title": "Angel of Mine",
+    "year": 1981,
+    "youtube_id": "GUlkB2XDiRs",
+    "youtube_url": "https://www.youtube.com/watch?v=GUlkB2XDiRs"
+  },
+  {
+    "number": 26,
+    "artist": "Phil Collins",
+    "title": "In the Air Tonight",
+    "year": 1981,
+    "youtube_id": "YkADj0TPrJA",
+    "youtube_url": "https://www.youtube.com/watch?v=YkADj0TPrJA"
+  },
+  {
+    "number": 27,
+    "artist": "Ottawan",
+    "title": "Hands Up",
+    "year": 1981,
+    "youtube_id": "L2pihJJpP80",
+    "youtube_url": "https://www.youtube.com/watch?v=L2pihJJpP80"
+  },
+  {
+    "number": 28,
+    "artist": "Joe Dolce",
+    "title": "Shaddap You Face",
+    "year": 1981,
+    "youtube_id": "sFacWGBJ_cs",
+    "youtube_url": "https://www.youtube.com/watch?v=sFacWGBJ_cs"
+  },
+  {
+    "number": 29,
+    "artist": "Kim Wilde",
+    "title": "Kids in America",
+    "year": 1981,
+    "youtube_id": "8BYKpQ_6GbM",
+    "youtube_url": "https://www.youtube.com/watch?v=8BYKpQ_6GbM"
+  },
+  {
+    "number": 30,
+    "artist": "Bernie Paul",
+    "title": "Oh No No",
+    "year": 1981,
+    "youtube_id": "hW70YfPyjyg",
+    "youtube_url": "https://www.youtube.com/watch?v=hW70YfPyjyg"
+  },
+  {
+    "number": 31,
+    "artist": "Barclay James Harvest",
+    "title": "Life Is for Living",
+    "year": 1981,
+    "youtube_id": "WD2utw8X17w",
+    "youtube_url": "https://www.youtube.com/watch?v=WD2utw8X17w"
+  },
+  {
+    "number": 32,
+    "artist": "Fred Sonnenschein",
+    "title": "Ja, wenn wir alle Englein wären",
+    "year": 1981,
+    "youtube_id": "4AAImumO5Ec",
+    "youtube_url": "https://www.youtube.com/watch?v=4AAImumO5Ec"
+  },
+  {
+    "number": 33,
+    "artist": "Jona Lewie",
+    "title": "Stop the Cavalry",
+    "year": 1981,
+    "youtube_id": "2HkJHApgKqw",
+    "youtube_url": "https://www.youtube.com/watch?v=2HkJHApgKqw"
+  },
+  {
+    "number": 34,
+    "artist": "ABBA",
+    "title": "Super Trouper",
+    "year": 1981,
+    "youtube_id": "kxv57eSpTkw",
+    "youtube_url": "https://www.youtube.com/watch?v=kxv57eSpTkw"
+  },
+  {
+    "number": 35,
+    "artist": "Roland Kaiser",
+    "title": "Lieb mich ein letztes Mal",
+    "year": 1981,
+    "youtube_id": "E4agDi1lVyQ",
+    "youtube_url": "https://www.youtube.com/watch?v=E4agDi1lVyQ"
+  },
+  {
+    "number": 36,
+    "artist": "Electric Light Orchestra",
+    "title": "Hold On Tight",
+    "year": 1981,
+    "youtube_id": "UkekqVPIc2M",
+    "youtube_url": "https://www.youtube.com/watch?v=UkekqVPIc2M"
+  },
+  {
+    "number": 37,
+    "artist": "Kim Wilde",
+    "title": "Chequered Love",
+    "year": 1981,
+    "youtube_id": "Re58O6EpNzg",
+    "youtube_url": "https://www.youtube.com/watch?v=Re58O6EpNzg"
+  },
+  {
+    "number": 38,
+    "artist": "Max Werner",
+    "title": "Rain in May",
+    "year": 1981,
+    "youtube_id": "ftEJ8xSMQSo",
+    "youtube_url": "https://www.youtube.com/watch?v=ftEJ8xSMQSo"
+  },
+  {
+    "number": 39,
+    "artist": "Queen",
+    "title": "Flash",
+    "year": 1981,
+    "youtube_id": "LfmrHTdXgK4",
+    "youtube_url": "https://www.youtube.com/watch?v=LfmrHTdXgK4"
+  },
+  {
+    "number": 40,
+    "artist": "Robert Palmer",
+    "title": "Looking for Clues",
+    "year": 1981,
+    "youtube_id": "92wCPfqyVbg",
+    "youtube_url": "https://www.youtube.com/watch?v=92wCPfqyVbg"
+  },
+  {
+    "number": 41,
+    "artist": "O.M.D.",
+    "title": "Maid of Orleans",
+    "year": 1982,
+    "youtube_id": "vmwMhjbThKg",
+    "youtube_url": "https://www.youtube.com/watch?v=vmwMhjbThKg"
+  },
+  {
+    "number": 42,
+    "artist": "Andy Borg",
+    "title": "Adios Amor",
+    "year": 1982,
+    "youtube_id": "yp02CEIWX8c",
+    "youtube_url": "https://www.youtube.com/watch?v=yp02CEIWX8c"
+  },
+  {
+    "number": 43,
+    "artist": "Spider Murphy Gang",
+    "title": "Skandal im Sperrbezirk",
+    "year": 1982,
+    "youtube_id": "oESfa8jt0p8",
+    "youtube_url": "https://www.youtube.com/watch?v=oESfa8jt0p8"
+  },
+  {
+    "number": 44,
+    "artist": "Trio",
+    "title": "Da Da Da",
+    "year": 1982,
+    "youtube_id": "RCdNmkjd6qg",
+    "youtube_url": "https://www.youtube.com/watch?v=RCdNmkjd6qg"
+  },
+  {
+    "number": 45,
+    "artist": "Nicole",
+    "title": "Ein bißchen Frieden",
+    "year": 1982,
+    "youtube_id": "hp_b-095yPc",
+    "youtube_url": "https://www.youtube.com/watch?v=hp_b-095yPc"
+  },
+  {
+    "number": 46,
+    "artist": "F.R. David",
+    "title": "Words",
+    "year": 1982,
+    "youtube_id": "uBC3whoCz2Y",
+    "youtube_url": "https://www.youtube.com/watch?v=uBC3whoCz2Y"
+  },
+  {
+    "number": 47,
+    "artist": "Falco",
+    "title": "Der Kommissar",
+    "year": 1982,
+    "youtube_id": "dPCu8mQZWqU",
+    "youtube_url": "https://www.youtube.com/watch?v=dPCu8mQZWqU"
+  },
+  {
+    "number": 48,
+    "artist": "Markus",
+    "title": "Ich will Spaß",
+    "year": 1982,
+    "youtube_id": "UW7lB7p0Eow",
+    "youtube_url": "https://www.youtube.com/watch?v=UW7lB7p0Eow"
+  },
+  {
+    "number": 49,
+    "artist": "Joachim Witt",
+    "title": "Goldener Reiter",
+    "year": 1982,
+    "youtube_id": "DTFh2dnYy8Q",
+    "youtube_url": "https://www.youtube.com/watch?v=DTFh2dnYy8Q"
+  },
+  {
+    "number": 50,
+    "artist": "Al Bano",
+    "title": "Felicità",
+    "year": 1982,
+    "youtube_id": "xUj-lfx6vbo",
+    "youtube_url": "https://www.youtube.com/watch?v=xUj-lfx6vbo"
+  },
+  {
+    "number": 51,
+    "artist": "Paul McCartney",
+    "title": "Ebony and Ivory",
+    "year": 1982,
+    "youtube_id": "R_IeYjqL8GU",
+    "youtube_url": "https://www.youtube.com/watch?v=R_IeYjqL8GU"
+  },
+  {
+    "number": 52,
+    "artist": "Hubert Kah",
+    "title": "Rosemarie",
+    "year": 1982,
+    "youtube_id": "eoxN2UUA5ZI",
+    "youtube_url": "https://www.youtube.com/watch?v=eoxN2UUA5ZI"
+  },
+  {
+    "number": 53,
+    "artist": "Gottlieb Wendehals",
+    "title": "Polonäse Blankenese",
+    "year": 1982,
+    "youtube_id": "1t7PTLEvlkM",
+    "youtube_url": "https://www.youtube.com/watch?v=1t7PTLEvlkM"
+  },
+  {
+    "number": 54,
+    "artist": "Nena",
+    "title": "Nur geträumt",
+    "year": 1982,
+    "youtube_id": "HEGRwUuWn64",
+    "youtube_url": "https://www.youtube.com/watch?v=HEGRwUuWn64"
+  },
+  {
+    "number": 55,
+    "artist": "Steve Miller Band",
+    "title": "Abracadabra",
+    "year": 1982,
+    "youtube_id": "tY8B0uQpwZs",
+    "youtube_url": "https://www.youtube.com/watch?v=tY8B0uQpwZs"
+  },
+  {
+    "number": 56,
+    "artist": "Hubert Kah",
+    "title": "Sternenhimmel",
+    "year": 1982,
+    "youtube_id": "co5tV9VW9o8",
+    "youtube_url": "https://www.youtube.com/watch?v=co5tV9VW9o8"
+  },
+  {
+    "number": 57,
+    "artist": "Kim Wilde",
+    "title": "Cambodia",
+    "year": 1982,
+    "youtube_id": "BERFZja9wb0",
+    "youtube_url": "https://www.youtube.com/watch?v=BERFZja9wb0"
+  },
+  {
+    "number": 58,
+    "artist": "Shakin' Stevens",
+    "title": "Oh Julie",
+    "year": 1982,
+    "youtube_id": "6AtOcWOPT50",
+    "youtube_url": "https://www.youtube.com/watch?v=6AtOcWOPT50"
+  },
+  {
+    "number": 59,
+    "artist": "Alice",
+    "title": "Una notte speciale",
+    "year": 1982,
+    "youtube_id": "z7G3N64wuVw",
+    "youtube_url": "https://www.youtube.com/watch?v=z7G3N64wuVw"
+  },
+  {
+    "number": 60,
+    "artist": "Spider Murphy Gang",
+    "title": "Wo bist du?",
+    "year": 1982,
+    "youtube_id": "YiUDcTOSlSs",
+    "youtube_url": "https://www.youtube.com/watch?v=YiUDcTOSlSs"
+  },
+  {
+    "number": 61,
+    "artist": "Irene Cara",
+    "title": "Flashdance... What a Feeling",
+    "year": 1983,
+    "youtube_id": "ILWSp0m9G2U",
+    "youtube_url": "https://www.youtube.com/watch?v=ILWSp0m9G2U"
+  },
+  {
+    "number": 62,
+    "artist": "Mike Oldfield",
+    "title": "Moonlight Shadow",
+    "year": 1983,
+    "youtube_id": "e80qhyovOnA",
+    "youtube_url": "https://www.youtube.com/watch?v=e80qhyovOnA"
+  },
+  {
+    "number": 63,
+    "artist": "Peter Schilling",
+    "title": "Major Tom (völlig losgelöst)",
+    "year": 1983,
+    "youtube_id": "vr_UK0tSb8M",
+    "youtube_url": "https://www.youtube.com/watch?v=vr_UK0tSb8M"
+  },
+  {
+    "number": 64,
+    "artist": "Robin Gibb",
+    "title": "Juliet",
+    "year": 1983,
+    "youtube_id": "D3k3y7dykx0",
+    "youtube_url": "https://www.youtube.com/watch?v=D3k3y7dykx0"
+  },
+  {
+    "number": 65,
+    "artist": "Nena",
+    "title": "99 Luftballons",
+    "year": 1983,
+    "youtube_id": "Fpu5a0Bl8eY",
+    "youtube_url": "https://www.youtube.com/watch?v=Fpu5a0Bl8eY"
+  },
+  {
+    "number": 66,
+    "artist": "Gazebo",
+    "title": "I Like Chopin",
+    "year": 1983,
+    "youtube_id": "Dtrgwqei7ww",
+    "youtube_url": "https://www.youtube.com/watch?v=Dtrgwqei7ww"
+  },
+  {
+    "number": 67,
+    "artist": "Laid Back",
+    "title": "Sunshine Reggae",
+    "year": 1983,
+    "youtube_id": "R82XGJV_nkU",
+    "youtube_url": "https://www.youtube.com/watch?v=R82XGJV_nkU"
+  },
+  {
+    "number": 68,
+    "artist": "Geier Sturzflug",
+    "title": "Bruttosozialprodukt",
+    "year": 1983,
+    "youtube_id": "R_7T7-pa9NA",
+    "youtube_url": "https://www.youtube.com/watch?v=R_7T7-pa9NA"
+  },
+  {
+    "number": 69,
+    "artist": "Michael Jackson",
+    "title": "Billie Jean",
+    "year": 1983,
+    "youtube_id": "Zi_XLOBDo_Y",
+    "youtube_url": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y"
+  },
+  {
+    "number": 70,
+    "artist": "Rod Stewart",
+    "title": "Baby Jane",
+    "year": 1983,
+    "youtube_id": "dxl2r6GuL2w",
+    "youtube_url": "https://www.youtube.com/watch?v=dxl2r6GuL2w"
+  },
+  {
+    "number": 71,
+    "artist": "Culture Club",
+    "title": "Do You Really Want to Hurt Me",
+    "year": 1983,
+    "youtube_id": "2nXGPZaTKik",
+    "youtube_url": "https://www.youtube.com/watch?v=2nXGPZaTKik"
+  },
+  {
+    "number": 72,
+    "artist": "Phil Collins",
+    "title": "You Can't Hurry Love",
+    "year": 1983,
+    "youtube_id": "C9IwBJYTwQ0",
+    "youtube_url": "https://www.youtube.com/watch?v=C9IwBJYTwQ0"
+  },
+  {
+    "number": 73,
+    "artist": "DÖF",
+    "title": "Codo ... düse im Sauseschritt",
+    "year": 1983,
+    "youtube_id": "0xV3zmxnpyg",
+    "youtube_url": "https://www.youtube.com/watch?v=0xV3zmxnpyg"
+  },
+  {
+    "number": 74,
+    "artist": "Rose Laurens",
+    "title": "Africa (Voodoo Master)",
+    "year": 1983,
+    "youtube_id": "kfWeK2lbHQE",
+    "youtube_url": "https://www.youtube.com/watch?v=kfWeK2lbHQE"
+  },
+  {
+    "number": 75,
+    "artist": "David Bowie",
+    "title": "Let's Dance",
+    "year": 1983,
+    "youtube_id": "VbD_kBJc_gI",
+    "youtube_url": "https://www.youtube.com/watch?v=VbD_kBJc_gI"
+  },
+  {
+    "number": 76,
+    "artist": "Eurythmics",
+    "title": "Sweet Dreams",
+    "year": 1983,
+    "youtube_id": "qeMFqkcPYcg",
+    "youtube_url": "https://www.youtube.com/watch?v=qeMFqkcPYcg"
+  },
+  {
+    "number": 77,
+    "artist": "Men Without Hats",
+    "title": "The Safety Dance",
+    "year": 1983,
+    "youtube_id": "nM4okRvCg2g",
+    "youtube_url": "https://www.youtube.com/watch?v=nM4okRvCg2g"
+  },
+  {
+    "number": 78,
+    "artist": "Captain Sensible",
+    "title": "Wot",
+    "year": 1983,
+    "youtube_id": "zuvgUtlEeB4",
+    "youtube_url": "https://www.youtube.com/watch?v=zuvgUtlEeB4"
+  },
+  {
+    "number": 79,
+    "artist": "Ryan Paris",
+    "title": "Dolce Vita",
+    "year": 1983,
+    "youtube_id": "EXmABxvHTG4",
+    "youtube_url": "https://www.youtube.com/watch?v=EXmABxvHTG4"
+  },
+  {
+    "number": 80,
+    "artist": "Kajagoogoo",
+    "title": "Too Shy",
+    "year": 1983,
+    "youtube_id": "rkpG4XApJ28",
+    "youtube_url": "https://www.youtube.com/watch?v=rkpG4XApJ28"
+  },
+  {
+    "number": 81,
+    "artist": "Alphaville",
+    "title": "Big in Japan",
+    "year": 1984,
+    "youtube_id": "tl6u2NASUzU",
+    "youtube_url": "https://www.youtube.com/watch?v=tl6u2NASUzU"
+  },
+  {
+    "number": 82,
+    "artist": "Stevie Wonder",
+    "title": "I Just Called to Say I Love You",
+    "year": 1984,
+    "youtube_id": "PJ-qGM2Sh_I",
+    "youtube_url": "https://www.youtube.com/watch?v=PJ-qGM2Sh_I"
+  },
+  {
+    "number": 83,
+    "artist": "Laura Branigan",
+    "title": "Self Control",
+    "year": 1984,
+    "youtube_id": "RP0_8J7uxhs",
+    "youtube_url": "https://www.youtube.com/watch?v=RP0_8J7uxhs"
+  },
+  {
+    "number": 84,
+    "artist": "Talk Talk",
+    "title": "Such a Shame",
+    "year": 1984,
+    "youtube_id": "lLdvpFIPReA",
+    "youtube_url": "https://www.youtube.com/watch?v=lLdvpFIPReA"
+  },
+  {
+    "number": 85,
+    "artist": "Frankie Goes to Hollywood",
+    "title": "Relax",
+    "year": 1984,
+    "youtube_id": "Yem_iEHiyJ0",
+    "youtube_url": "https://www.youtube.com/watch?v=Yem_iEHiyJ0"
+  },
+  {
+    "number": 86,
+    "artist": "Nino de Angelo",
+    "title": "Jenseits von Eden",
+    "year": 1984,
+    "youtube_id": "7wFRYTXBAVI",
+    "youtube_url": "https://www.youtube.com/watch?v=7wFRYTXBAVI"
+  },
+  {
+    "number": 87,
+    "artist": "Real Life",
+    "title": "Send Me an Angel",
+    "year": 1984,
+    "youtube_id": "4jJkVGrvhC4",
+    "youtube_url": "https://www.youtube.com/watch?v=4jJkVGrvhC4"
+  },
+  {
+    "number": 88,
+    "artist": "Frankie Goes to Hollywood",
+    "title": "Two Tribes",
+    "year": 1984,
+    "youtube_id": "pO1HC8pHZw0",
+    "youtube_url": "https://www.youtube.com/watch?v=pO1HC8pHZw0"
+  },
+  {
+    "number": 89,
+    "artist": "Evelyn Thomas",
+    "title": "High Energy",
+    "year": 1984,
+    "youtube_id": "RTDwJEBe21s",
+    "youtube_url": "https://www.youtube.com/watch?v=RTDwJEBe21s"
+  },
+  {
+    "number": 90,
+    "artist": "Limahl",
+    "title": "The NeverEnding Story",
+    "year": 1984,
+    "youtube_id": "2WN0T-Ee3q4",
+    "youtube_url": "https://www.youtube.com/watch?v=2WN0T-Ee3q4"
+  },
+  {
+    "number": 91,
+    "artist": "The Flying Pickets",
+    "title": "Only You",
+    "year": 1984,
+    "youtube_id": "FN2X5JwMdEE",
+    "youtube_url": "https://www.youtube.com/watch?v=FN2X5JwMdEE"
+  },
+  {
+    "number": 92,
+    "artist": "Depeche Mode",
+    "title": "People Are People",
+    "year": 1984,
+    "youtube_id": "MzGnX-MbYE4",
+    "youtube_url": "https://www.youtube.com/watch?v=MzGnX-MbYE4"
+  },
+  {
+    "number": 93,
+    "artist": "Bronski Beat",
+    "title": "Smalltown Boy",
+    "year": 1984,
+    "youtube_id": "88sARuFu-tc",
+    "youtube_url": "https://www.youtube.com/watch?v=88sARuFu-tc"
+  },
+  {
+    "number": 94,
+    "artist": "Herbert Grönemeyer",
+    "title": "Männer",
+    "year": 1984,
+    "youtube_id": "QvUxi7X6lBg",
+    "youtube_url": "https://www.youtube.com/watch?v=QvUxi7X6lBg"
+  },
+  {
+    "number": 95,
+    "artist": "Masquerade",
+    "title": "Guardian Angel",
+    "year": 1984,
+    "youtube_id": "EfJ6ZLGzARA",
+    "youtube_url": "https://www.youtube.com/watch?v=EfJ6ZLGzARA"
+  },
+  {
+    "number": 96,
+    "artist": "Pat Benatar",
+    "title": "Love Is a Battlefield",
+    "year": 1984,
+    "youtube_id": "IGVZOLV9SPo",
+    "youtube_url": "https://www.youtube.com/watch?v=IGVZOLV9SPo"
+  },
+  {
+    "number": 97,
+    "artist": "Klaus Lage Band",
+    "title": "1000 und 1 Nacht",
+    "year": 1984,
+    "youtube_id": "s-Sqe30hn4U",
+    "youtube_url": "https://www.youtube.com/watch?v=s-Sqe30hn4U"
+  },
+  {
+    "number": 98,
+    "artist": "Alphaville",
+    "title": "Sounds Like a Melody",
+    "year": 1984,
+    "youtube_id": "sUz2DK-ucWc",
+    "youtube_url": "https://www.youtube.com/watch?v=sUz2DK-ucWc"
+  },
+  {
+    "number": 99,
+    "artist": "Wham!",
+    "title": "Wake Me Up Before You Go-Go",
+    "year": 1984,
+    "youtube_id": "pIgZ7gMze7A",
+    "youtube_url": "https://www.youtube.com/watch?v=pIgZ7gMze7A"
+  },
+  {
+    "number": 100,
+    "artist": "Raf",
+    "title": "Self Control",
+    "year": 1984,
+    "youtube_id": "1_TQjEn6cpQ",
+    "youtube_url": "https://www.youtube.com/watch?v=1_TQjEn6cpQ"
+  },
+  {
+    "number": 101,
+    "artist": "Opus",
+    "title": "Live Is Life",
+    "year": 1985,
+    "youtube_id": "pATX-lV0VFk",
+    "youtube_url": "https://www.youtube.com/watch?v=pATX-lV0VFk"
+  },
+  {
+    "number": 102,
+    "artist": "Modern Talking",
+    "title": "You're My Heart, You're My Soul",
+    "year": 1985,
+    "youtube_id": "4kHl4FoK1Ys",
+    "youtube_url": "https://www.youtube.com/watch?v=4kHl4FoK1Ys"
+  },
+  {
+    "number": 103,
+    "artist": "Falco",
+    "title": "Rock Me Amadeus",
+    "year": 1985,
+    "youtube_id": "cVikZ8Oe_XA",
+    "youtube_url": "https://www.youtube.com/watch?v=cVikZ8Oe_XA"
+  },
+  {
+    "number": 104,
+    "artist": "Sandra",
+    "title": "(I'll Never Be) Maria Magdalena",
+    "year": 1985,
+    "youtube_id": "qwrrpBc7xWA",
+    "youtube_url": "https://www.youtube.com/watch?v=qwrrpBc7xWA"
+  },
+  {
+    "number": 105,
+    "artist": "Tina Turner",
+    "title": "We Don't Need Another Hero",
+    "year": 1985,
+    "youtube_id": "Jle1z4tmgz0",
+    "youtube_url": "https://www.youtube.com/watch?v=Jle1z4tmgz0"
+  },
+  {
+    "number": 106,
+    "artist": "Paul Hardcastle",
+    "title": "19",
+    "year": 1985,
+    "youtube_id": "0sajngb0W6I",
+    "youtube_url": "https://www.youtube.com/watch?v=0sajngb0W6I"
+  },
+  {
+    "number": 107,
+    "artist": "Baltimora",
+    "title": "Tarzan Boy",
+    "year": 1985,
+    "youtube_id": "xkmgcvr5Ezc",
+    "youtube_url": "https://www.youtube.com/watch?v=xkmgcvr5Ezc"
+  },
+  {
+    "number": 108,
+    "artist": "Murray Head",
+    "title": "One Night in Bangkok",
+    "year": 1985,
+    "youtube_id": "rgc_LRjlbTU",
+    "youtube_url": "https://www.youtube.com/watch?v=rgc_LRjlbTU"
+  },
+  {
+    "number": 109,
+    "artist": "Modern Talking",
+    "title": "Cheri, Cheri Lady",
+    "year": 1985,
+    "youtube_id": "eNvUS-6PTbs",
+    "youtube_url": "https://www.youtube.com/watch?v=eNvUS-6PTbs"
+  },
+  {
+    "number": 110,
+    "artist": "Tears for Fears",
+    "title": "Shout",
+    "year": 1985,
+    "youtube_id": "Ye7FKc1JQe4",
+    "youtube_url": "https://www.youtube.com/watch?v=Ye7FKc1JQe4"
+  },
+  {
+    "number": 111,
+    "artist": "Round One",
+    "title": "Theme from Rocky",
+    "year": 1985,
+    "youtube_id": "ffg1-8-rsCs",
+    "youtube_url": "https://www.youtube.com/watch?v=ffg1-8-rsCs"
+  },
+  {
+    "number": 112,
+    "artist": "Harold Faltermeyer",
+    "title": "Axel F",
+    "year": 1985,
+    "youtube_id": "jEXGuemSLBQ",
+    "youtube_url": "https://www.youtube.com/watch?v=jEXGuemSLBQ"
+  },
+  {
+    "number": 113,
+    "artist": "Modern Talking",
+    "title": "You Can Win If You Want",
+    "year": 1985,
+    "youtube_id": "byXKpRKc-Jo",
+    "youtube_url": "https://www.youtube.com/watch?v=byXKpRKc-Jo"
+  },
+  {
+    "number": 114,
+    "artist": "a-ha",
+    "title": "Take on Me",
+    "year": 1985,
+    "youtube_id": "djV11Xbc914",
+    "youtube_url": "https://www.youtube.com/watch?v=djV11Xbc914"
+  },
+  {
+    "number": 115,
+    "artist": "USA for Africa",
+    "title": "We Are the World",
+    "year": 1985,
+    "youtube_id": "9AjkUyX0rVw",
+    "youtube_url": "https://www.youtube.com/watch?v=9AjkUyX0rVw"
+  },
+  {
+    "number": 116,
+    "artist": "Foreigner",
+    "title": "I Want to Know What Love Is",
+    "year": 1985,
+    "youtube_id": "r3Pr1_v7hsw",
+    "youtube_url": "https://www.youtube.com/watch?v=r3Pr1_v7hsw"
+  },
+  {
+    "number": 117,
+    "artist": "David Bowie",
+    "title": "This Is Not America",
+    "year": 1985,
+    "youtube_id": "ubc3o2KZA4w",
+    "youtube_url": "https://www.youtube.com/watch?v=ubc3o2KZA4w"
+  },
+  {
+    "number": 118,
+    "artist": "Raggio di Luna",
+    "title": "Comanchero",
+    "year": 1985,
+    "youtube_id": "iWVrqrKoxV0",
+    "youtube_url": "https://www.youtube.com/watch?v=iWVrqrKoxV0"
+  },
+  {
+    "number": 119,
+    "artist": "Two of Us",
+    "title": "Blue Night Shadow",
+    "year": 1985,
+    "youtube_id": "oM_oVBKroHk",
+    "youtube_url": "https://www.youtube.com/watch?v=oM_oVBKroHk"
+  },
+  {
+    "number": 120,
+    "artist": "Bad Boys Blue",
+    "title": "You're a Woman",
+    "year": 1985,
+    "youtube_id": "5dkpk1gmaDc",
+    "youtube_url": "https://www.youtube.com/watch?v=5dkpk1gmaDc"
+  },
+  {
+    "number": 121,
+    "artist": "Falco",
+    "title": "Jeanny, Part I",
+    "year": 1986,
+    "youtube_id": "Urw-iutHw5E",
+    "youtube_url": "https://www.youtube.com/watch?v=Urw-iutHw5E"
+  },
+  {
+    "number": 122,
+    "artist": "Level 42",
+    "title": "Lessons in Love",
+    "year": 1986,
+    "youtube_id": "t256k9aZd-4",
+    "youtube_url": "https://www.youtube.com/watch?v=t256k9aZd-4"
+  },
+  {
+    "number": 123,
+    "artist": "Chris Norman",
+    "title": "Midnight Lady",
+    "year": 1986,
+    "youtube_id": "rTcHYM7f_c8",
+    "youtube_url": "https://www.youtube.com/watch?v=rTcHYM7f_c8"
+  },
+  {
+    "number": 124,
+    "artist": "Sam Cooke",
+    "title": "Wonderful World",
+    "year": 1986,
+    "youtube_id": "R4GLAKEjU4w",
+    "youtube_url": "https://www.youtube.com/watch?v=R4GLAKEjU4w"
+  },
+  {
+    "number": 125,
+    "artist": "Europe",
+    "title": "The Final Countdown",
+    "year": 1986,
+    "youtube_id": "9jK-NcRmVcw",
+    "youtube_url": "https://www.youtube.com/watch?v=9jK-NcRmVcw"
+  },
+  {
+    "number": 126,
+    "artist": "Samantha Fox",
+    "title": "Touch Me",
+    "year": 1986,
+    "youtube_id": "W1btg3mpEOc",
+    "youtube_url": "https://www.youtube.com/watch?v=W1btg3mpEOc"
+  },
+  {
+    "number": 127,
+    "artist": "Münchener Freiheit",
+    "title": "Ohne Dich",
+    "year": 1986,
+    "youtube_id": "SkGlB3ethO8",
+    "youtube_url": "https://www.youtube.com/watch?v=SkGlB3ethO8"
+  },
+  {
+    "number": 128,
+    "artist": "Bananarama",
+    "title": "Venus",
+    "year": 1986,
+    "youtube_id": "d4-1ASpdT1Y",
+    "youtube_url": "https://www.youtube.com/watch?v=d4-1ASpdT1Y"
+  },
+  {
+    "number": 129,
+    "artist": "Frankie Goes to Hollywood",
+    "title": "Rage Hard",
+    "year": 1986,
+    "youtube_id": "ivJMeg_DTRE",
+    "youtube_url": "https://www.youtube.com/watch?v=ivJMeg_DTRE"
+  },
+  {
+    "number": 130,
+    "artist": "MC Miker G & Deejay Sven",
+    "title": "Holiday Rap",
+    "year": 1986,
+    "youtube_id": "Ics05z-GG6Y",
+    "youtube_url": "https://www.youtube.com/watch?v=Ics05z-GG6Y"
+  },
+  {
+    "number": 131,
+    "artist": "Billy Ocean",
+    "title": "When the Going Gets Tough",
+    "year": 1986,
+    "youtube_id": "Ui98AU4cK9Y",
+    "youtube_url": "https://www.youtube.com/watch?v=Ui98AU4cK9Y"
+  },
+  {
+    "number": 132,
+    "artist": "Bruce & Bongo",
+    "title": "Geil",
+    "year": 1986,
+    "youtube_id": "LigPBmxBt1o",
+    "youtube_url": "https://www.youtube.com/watch?v=LigPBmxBt1o"
+  },
+  {
+    "number": 133,
+    "artist": "Madonna",
+    "title": "Papa Don't Preach",
+    "year": 1986,
+    "youtube_id": "G333Is7VPOg",
+    "youtube_url": "https://www.youtube.com/watch?v=G333Is7VPOg"
+  },
+  {
+    "number": 134,
+    "artist": "Modern Talking",
+    "title": "Brother Louie",
+    "year": 1986,
+    "youtube_id": "Lp2qcCrdBLA",
+    "youtube_url": "https://www.youtube.com/watch?v=Lp2qcCrdBLA"
+  },
+  {
+    "number": 135,
+    "artist": "Modern Talking",
+    "title": "Atlantis Is Calling",
+    "year": 1986,
+    "youtube_id": "CB57CuT4smM",
+    "youtube_url": "https://www.youtube.com/watch?v=CB57CuT4smM"
+  },
+  {
+    "number": 136,
+    "artist": "Pet Shop Boys",
+    "title": "West End Girls",
+    "year": 1986,
+    "youtube_id": "p3j2NYZ8FKs",
+    "youtube_url": "https://www.youtube.com/watch?v=p3j2NYZ8FKs"
+  },
+  {
+    "number": 137,
+    "artist": "Falco",
+    "title": "Coming Home (Jeanny Part 2)",
+    "year": 1986,
+    "youtube_id": "qCpf7hWA7I4",
+    "youtube_url": "https://www.youtube.com/watch?v=qCpf7hWA7I4"
+  },
+  {
+    "number": 138,
+    "artist": "Animotion",
+    "title": "I Engineer",
+    "year": 1986,
+    "youtube_id": "zefaQgPqqac",
+    "youtube_url": "https://www.youtube.com/watch?v=zefaQgPqqac"
+  },
+  {
+    "number": 139,
+    "artist": "Stephanie",
+    "title": "Irresistible",
+    "year": 1986,
+    "youtube_id": "F3TX0sxgwxM",
+    "youtube_url": "https://www.youtube.com/watch?v=F3TX0sxgwxM"
+  },
+  {
+    "number": 140,
+    "artist": "Sheila E.",
+    "title": "A Love Bizarre",
+    "year": 1986,
+    "youtube_id": "jMJjfkwB_Io",
+    "youtube_url": "https://www.youtube.com/watch?v=jMJjfkwB_Io"
+  },
+  {
+    "number": 141,
+    "artist": "Desireless",
+    "title": "Voyage, Voyage",
+    "year": 1987,
+    "youtube_id": "NlgmH5q9uNk",
+    "youtube_url": "https://www.youtube.com/watch?v=NlgmH5q9uNk"
+  },
+  {
+    "number": 142,
+    "artist": "Madonna",
+    "title": "La Isla Bonita",
+    "year": 1987,
+    "youtube_id": "zpzdgmqIHOQ",
+    "youtube_url": "https://www.youtube.com/watch?v=zpzdgmqIHOQ"
+  },
+  {
+    "number": 143,
+    "artist": "Whitney Houston",
+    "title": "I Wanna Dance with Somebody",
+    "year": 1987,
+    "youtube_id": "eH3giaIzONA",
+    "youtube_url": "https://www.youtube.com/watch?v=eH3giaIzONA"
+  },
+  {
+    "number": 144,
+    "artist": "Mixed Emotions",
+    "title": "You Want Love",
+    "year": 1987,
+    "youtube_id": "ueXjGd1TXbM",
+    "youtube_url": "https://www.youtube.com/watch?v=ueXjGd1TXbM"
+  },
+  {
+    "number": 145,
+    "artist": "Bee Gees",
+    "title": "You Win Again",
+    "year": 1987,
+    "youtube_id": "xviuC-0FwQ0",
+    "youtube_url": "https://www.youtube.com/watch?v=xviuC-0FwQ0"
+  },
+  {
+    "number": 146,
+    "artist": "Pet Shop Boys",
+    "title": "It's a Sin",
+    "year": 1987,
+    "youtube_id": "dRHetRTOD1Q",
+    "youtube_url": "https://www.youtube.com/watch?v=dRHetRTOD1Q"
+  },
+  {
+    "number": 147,
+    "artist": "John Farnham",
+    "title": "You're the Voice",
+    "year": 1987,
+    "youtube_id": "tbkOZTSvrHs",
+    "youtube_url": "https://www.youtube.com/watch?v=tbkOZTSvrHs"
+  },
+  {
+    "number": 148,
+    "artist": "Jan Hammer",
+    "title": "Crockett's Theme",
+    "year": 1987,
+    "youtube_id": "T7c6wL5UFl4",
+    "youtube_url": "https://www.youtube.com/watch?v=T7c6wL5UFl4"
+  },
+  {
+    "number": 149,
+    "artist": "Jürgen von der Lippe",
+    "title": "Guten Morgen, liebe Sorgen",
+    "year": 1987,
+    "youtube_id": "AocdApEwnhk",
+    "youtube_url": "https://www.youtube.com/watch?v=AocdApEwnhk"
+  },
+  {
+    "number": 150,
+    "artist": "Richard Sanderson",
+    "title": "Reality",
+    "year": 1987,
+    "youtube_id": "VJX-Aa-jhIA",
+    "youtube_url": "https://www.youtube.com/watch?v=VJX-Aa-jhIA"
+  },
+  {
+    "number": 151,
+    "artist": "Rick Astley",
+    "title": "Never Gonna Give You Up",
+    "year": 1987,
+    "youtube_id": "dQw4w9WgXcQ",
+    "youtube_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  },
+  {
+    "number": 152,
+    "artist": "Billy Idol",
+    "title": "Sweet Sixteen",
+    "year": 1987,
+    "youtube_id": "ClxXDfvtoj0",
+    "youtube_url": "https://www.youtube.com/watch?v=ClxXDfvtoj0"
+  },
+  {
+    "number": 153,
+    "artist": "Sabrina",
+    "title": "Boys (Summertime Love)",
+    "year": 1987,
+    "youtube_id": "_OIPDU8kCNo",
+    "youtube_url": "https://www.youtube.com/watch?v=_OIPDU8kCNo"
+  },
+  {
+    "number": 154,
+    "artist": "George Michael",
+    "title": "I Want Your Sex",
+    "year": 1987,
+    "youtube_id": "r3AP26ywQsQ",
+    "youtube_url": "https://www.youtube.com/watch?v=r3AP26ywQsQ"
+  },
+  {
+    "number": 155,
+    "artist": "Housemartins",
+    "title": "Caravan of Love",
+    "year": 1987,
+    "youtube_id": "PHWdANTyLNc",
+    "youtube_url": "https://www.youtube.com/watch?v=PHWdANTyLNc"
+  },
+  {
+    "number": 156,
+    "artist": "Mel & Kim",
+    "title": "Showing Out",
+    "year": 1987,
+    "youtube_id": "14b-BASNVdI",
+    "youtube_url": "https://www.youtube.com/watch?v=14b-BASNVdI"
+  },
+  {
+    "number": 157,
+    "artist": "Bonnie Bianco",
+    "title": "Stay",
+    "year": 1987,
+    "youtube_id": "bkd8l8sxUVE",
+    "youtube_url": "https://www.youtube.com/watch?v=bkd8l8sxUVE"
+  },
+  {
+    "number": 158,
+    "artist": "OFF",
+    "title": "Electrica Salsa",
+    "year": 1987,
+    "youtube_id": "YcWbJojx-4s",
+    "youtube_url": "https://www.youtube.com/watch?v=YcWbJojx-4s"
+  },
+  {
+    "number": 159,
+    "artist": "Clowns & Helden",
+    "title": "Ich liebe Dich",
+    "year": 1987,
+    "youtube_id": "M3yHJ4a49oc",
+    "youtube_url": "https://www.youtube.com/watch?v=M3yHJ4a49oc"
+  },
+  {
+    "number": 160,
+    "artist": "Mel & Kim",
+    "title": "Respectable",
+    "year": 1987,
+    "youtube_id": "ykDsmAqExH8",
+    "youtube_url": "https://www.youtube.com/watch?v=ykDsmAqExH8"
+  },
+  {
+    "number": 161,
+    "artist": "Milli Vanilli",
+    "title": "Girl You Know It's True",
+    "year": 1988,
+    "youtube_id": "IJk66tLOTL4",
+    "youtube_url": "https://www.youtube.com/watch?v=IJk66tLOTL4"
+  },
+  {
+    "number": 162,
+    "artist": "Ofra Haza",
+    "title": "Im Nin'alu",
+    "year": 1988,
+    "youtube_id": "f3URFy1mL1k",
+    "youtube_url": "https://www.youtube.com/watch?v=f3URFy1mL1k"
+  },
+  {
+    "number": 163,
+    "artist": "Rainhard Fendrich",
+    "title": "Macho Macho",
+    "year": 1988,
+    "youtube_id": "182vv2rhGSc",
+    "youtube_url": "https://www.youtube.com/watch?v=182vv2rhGSc"
+  },
+  {
+    "number": 164,
+    "artist": "O.K.",
+    "title": "Okay",
+    "year": 1988,
+    "youtube_id": "juT__vlc07g",
+    "youtube_url": "https://www.youtube.com/watch?v=juT__vlc07g"
+  },
+  {
+    "number": 165,
+    "artist": "France Gall",
+    "title": "Ella, elle l'a",
+    "year": 1988,
+    "youtube_id": "lgHGU8gqz9U",
+    "youtube_url": "https://www.youtube.com/watch?v=lgHGU8gqz9U"
+  },
+  {
+    "number": 166,
+    "artist": "Mory Kanté",
+    "title": "Yeke Yeke",
+    "year": 1988,
+    "youtube_id": "o4DIOjccN8o",
+    "youtube_url": "https://www.youtube.com/watch?v=o4DIOjccN8o"
+  },
+  {
+    "number": 167,
+    "artist": "Fat Boys",
+    "title": "The Twist",
+    "year": 1988,
+    "youtube_id": "dNT-sc1ymEM",
+    "youtube_url": "https://www.youtube.com/watch?v=dNT-sc1ymEM"
+  },
+  {
+    "number": 168,
+    "artist": "Taylor Dayne",
+    "title": "Tell It to My Heart",
+    "year": 1988,
+    "youtube_id": "Ud6sU3AclT4",
+    "youtube_url": "https://www.youtube.com/watch?v=Ud6sU3AclT4"
+  },
+  {
+    "number": 169,
+    "artist": "Guillermo Marchena",
+    "title": "My Love Is a Tango",
+    "year": 1988,
+    "youtube_id": "Wofk_cxWHbU",
+    "youtube_url": "https://www.youtube.com/watch?v=Wofk_cxWHbU"
+  },
+  {
+    "number": 170,
+    "artist": "Phil Collins",
+    "title": "A Groovy Kind of Love",
+    "year": 1988,
+    "youtube_id": "HsC_SARyPzk",
+    "youtube_url": "https://www.youtube.com/watch?v=HsC_SARyPzk"
+  },
+  {
+    "number": 171,
+    "artist": "Pet Shop Boys",
+    "title": "Always on My Mind",
+    "year": 1988,
+    "youtube_id": "bDMCwSP5nf0",
+    "youtube_url": "https://www.youtube.com/watch?v=bDMCwSP5nf0"
+  },
+  {
+    "number": 172,
+    "artist": "Bobby McFerrin",
+    "title": "Don't Worry, Be Happy",
+    "year": 1988,
+    "youtube_id": "d-diB65scQU",
+    "youtube_url": "https://www.youtube.com/watch?v=d-diB65scQU"
+  },
+  {
+    "number": 173,
+    "artist": "Eddy Grant",
+    "title": "Gimme Hope Jo'anna",
+    "year": 1988,
+    "youtube_id": "3P-imA4618Y",
+    "youtube_url": "https://www.youtube.com/watch?v=3P-imA4618Y"
+  },
+  {
+    "number": 174,
+    "artist": "Michael Jackson",
+    "title": "Dirty Diana",
+    "year": 1988,
+    "youtube_id": "yUi_S6YWjZw",
+    "youtube_url": "https://www.youtube.com/watch?v=yUi_S6YWjZw"
+  },
+  {
+    "number": 175,
+    "artist": "Salt 'n' Pepa",
+    "title": "Push It",
+    "year": 1988,
+    "youtube_id": "vCadcBR95oU",
+    "youtube_url": "https://www.youtube.com/watch?v=vCadcBR95oU"
+  },
+  {
+    "number": 176,
+    "artist": "BVSMP",
+    "title": "I Need You",
+    "year": 1988,
+    "youtube_id": "-KfLtMIr8Ho",
+    "youtube_url": "https://www.youtube.com/watch?v=-KfLtMIr8Ho"
+  },
+  {
+    "number": 177,
+    "artist": "Whitney Houston",
+    "title": "One Moment in Time",
+    "year": 1988,
+    "youtube_id": "96aAx0kxVSA",
+    "youtube_url": "https://www.youtube.com/watch?v=96aAx0kxVSA"
+  },
+  {
+    "number": 178,
+    "artist": "S'Express",
+    "title": "Theme from S-Express",
+    "year": 1988,
+    "youtube_id": "-vpjNHYCgjw",
+    "youtube_url": "https://www.youtube.com/watch?v=-vpjNHYCgjw"
+  },
+  {
+    "number": 179,
+    "artist": "Yello",
+    "title": "The Race",
+    "year": 1988,
+    "youtube_id": "Y4QbJRAWvRU",
+    "youtube_url": "https://www.youtube.com/watch?v=Y4QbJRAWvRU"
+  },
+  {
+    "number": 180,
+    "artist": "Herbert Grönemeyer",
+    "title": "Was soll das",
+    "year": 1988,
+    "youtube_id": "6tFoIu9nhYQ",
+    "youtube_url": "https://www.youtube.com/watch?v=6tFoIu9nhYQ"
+  },
+  {
+    "number": 181,
+    "artist": "David Hasselhoff",
+    "title": "Looking for Freedom",
+    "year": 1989,
+    "youtube_id": "7S1rVGUtk4U",
+    "youtube_url": "https://www.youtube.com/watch?v=7S1rVGUtk4U"
+  },
+  {
+    "number": 182,
+    "artist": "Mysterious Art",
+    "title": "Das Omen (Teil 1)",
+    "year": 1989,
+    "youtube_id": "YUrduhE-_q8",
+    "youtube_url": "https://www.youtube.com/watch?v=YUrduhE-_q8"
+  },
+  {
+    "number": 183,
+    "artist": "Robin Beck",
+    "title": "The First Time",
+    "year": 1989,
+    "youtube_id": "J7n9XImoLVY",
+    "youtube_url": "https://www.youtube.com/watch?v=J7n9XImoLVY"
+  },
+  {
+    "number": 184,
+    "artist": "Roxette",
+    "title": "The Look",
+    "year": 1989,
+    "youtube_id": "eAByAzEkI1c",
+    "youtube_url": "https://www.youtube.com/watch?v=eAByAzEkI1c"
+  },
+  {
+    "number": 185,
+    "artist": "Kaoma",
+    "title": "Lambada",
+    "year": 1989,
+    "youtube_id": "iyLdoQGBchQ",
+    "youtube_url": "https://www.youtube.com/watch?v=iyLdoQGBchQ"
+  },
+  {
+    "number": 186,
+    "artist": "Madonna",
+    "title": "Like a Prayer",
+    "year": 1989,
+    "youtube_id": "79fzeNUqQbQ",
+    "youtube_url": "https://www.youtube.com/watch?v=79fzeNUqQbQ"
+  },
+  {
+    "number": 187,
+    "artist": "Jive Bunny & the Mastermixers",
+    "title": "Swing the Mood",
+    "year": 1989,
+    "youtube_id": "hTA6I6hn-z4",
+    "youtube_url": "https://www.youtube.com/watch?v=hTA6I6hn-z4"
+  },
+  {
+    "number": 188,
+    "artist": "Fine Young Cannibals",
+    "title": "She Drives Me Crazy",
+    "year": 1989,
+    "youtube_id": "UtvmTu4zAMg",
+    "youtube_url": "https://www.youtube.com/watch?v=UtvmTu4zAMg"
+  },
+  {
+    "number": 189,
+    "artist": "Soulsisters",
+    "title": "The Way to Your Heart",
+    "year": 1989,
+    "youtube_id": "AQnxufPCDMI",
+    "youtube_url": "https://www.youtube.com/watch?v=AQnxufPCDMI"
+  },
+  {
+    "number": 190,
+    "artist": "Bobby McFerrin",
+    "title": "Don't Worry, Be Happy",
+    "year": 1989,
+    "youtube_id": "d-diB65scQU",
+    "youtube_url": "https://www.youtube.com/watch?v=d-diB65scQU"
+  },
+  {
+    "number": 191,
+    "artist": "Marc Almond",
+    "title": "Something's Gotten Hold of My Heart",
+    "year": 1989,
+    "youtube_id": "I8ZIErShjw0",
+    "youtube_url": "https://www.youtube.com/watch?v=I8ZIErShjw0"
+  },
+  {
+    "number": 192,
+    "artist": "The Cure",
+    "title": "Lullaby",
+    "year": 1989,
+    "youtube_id": "ijxk-fgcg7c",
+    "youtube_url": "https://www.youtube.com/watch?v=ijxk-fgcg7c"
+  },
+  {
+    "number": 193,
+    "artist": "Holly Johnson",
+    "title": "Americanos",
+    "year": 1989,
+    "youtube_id": "Svki4Rp9tlU",
+    "youtube_url": "https://www.youtube.com/watch?v=Svki4Rp9tlU"
+  },
+  {
+    "number": 194,
+    "artist": "Lil Louis",
+    "title": "French Kiss",
+    "year": 1989,
+    "youtube_id": "3Y8w2W1uy2A",
+    "youtube_url": "https://www.youtube.com/watch?v=3Y8w2W1uy2A"
+  },
+  {
+    "number": 195,
+    "artist": "Bangles",
+    "title": "Eternal Flame",
+    "year": 1989,
+    "youtube_id": "PSoOFn3wQV4",
+    "youtube_url": "https://www.youtube.com/watch?v=PSoOFn3wQV4"
+  },
+  {
+    "number": 196,
+    "artist": "Tanita Tikaram",
+    "title": "Twist in My Sobriety",
+    "year": 1989,
+    "youtube_id": "7s8glZ-efMg",
+    "youtube_url": "https://www.youtube.com/watch?v=7s8glZ-efMg"
+  },
+  {
+    "number": 197,
+    "artist": "Paula Abdul",
+    "title": "Straight Up",
+    "year": 1989,
+    "youtube_id": "El1kgCqD7Xk",
+    "youtube_url": "https://www.youtube.com/watch?v=El1kgCqD7Xk"
+  },
+  {
+    "number": 198,
+    "artist": "Camouflage",
+    "title": "Love Is a Shield",
+    "year": 1989,
+    "youtube_id": "zXzqcDnzDgc",
+    "youtube_url": "https://www.youtube.com/watch?v=zXzqcDnzDgc"
+  },
+  {
+    "number": 199,
+    "artist": "Simple Minds",
+    "title": "Belfast Child",
+    "year": 1989,
+    "youtube_id": "7vhhTvcLoRw",
+    "youtube_url": "https://www.youtube.com/watch?v=7vhhTvcLoRw"
+  },
+  {
+    "number": 200,
+    "artist": "Enya",
+    "title": "Orinoco Flow",
+    "year": 1989,
+    "youtube_id": "LTrk4X9ACtw",
+    "youtube_url": "https://www.youtube.com/watch?v=LTrk4X9ACtw"
+  }
+]
