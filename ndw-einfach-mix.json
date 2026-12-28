@@ -1,0 +1,386 @@
+[
+  {
+    "number": 1,
+    "artist": "Ideal",
+    "title": "Blaue Augen",
+    "year": 1980,
+    "youtube_id": "uMokwYNn1Oo",
+    "youtube_url": "https://www.youtube.com/watch?v=uMokwYNn1Oo"
+  },
+  {
+    "number": 2,
+    "artist": "Grauzone",
+    "title": "Eisbär",
+    "year": 1981,
+    "youtube_id": "gQR8R29jXKA",
+    "youtube_url": "https://www.youtube.com/watch?v=gQR8R29jXKA"
+  },
+  {
+    "number": 3,
+    "artist": "DAF",
+    "title": "Der Mussolini",
+    "year": 1981,
+    "youtube_id": "6bWw2bzXmY0",
+    "youtube_url": "https://www.youtube.com/watch?v=6bWw2bzXmY0"
+  },
+  {
+    "number": 4,
+    "artist": "Trio",
+    "title": "Da Da Da (ich lieb dich nicht du liebst mich nicht aha aha aha)",
+    "year": 1982,
+    "youtube_id": "xqTBlft8gQA",
+    "youtube_url": "https://www.youtube.com/watch?v=xqTBlft8gQA"
+  },
+  {
+    "number": 5,
+    "artist": "Fehlfarben",
+    "title": "Ein Jahr (Es Geht Voran)",
+    "year": 1980,
+    "youtube_id": "MCUZzNX6tys",
+    "youtube_url": "https://www.youtube.com/watch?v=MCUZzNX6tys"
+  },
+  {
+    "number": 6,
+    "artist": "Falco",
+    "title": "Der Kommissar",
+    "year": 1981,
+    "youtube_id": "dPCu8mQZWqU",
+    "youtube_url": "https://www.youtube.com/watch?v=dPCu8mQZWqU"
+  },
+  {
+    "number": 7,
+    "artist": "Peter Schilling",
+    "title": "Major Tom (Völlig Losgelöst)",
+    "year": 1982,
+    "youtube_id": "vr_UK0tSb8M",
+    "youtube_url": "https://www.youtube.com/watch?v=vr_UK0tSb8M"
+  },
+  {
+    "number": 8,
+    "artist": "Die Doraus & Die Marinas",
+    "title": "Fred Vom Jupiter",
+    "year": 1981,
+    "youtube_id": "AscTsguqJuw",
+    "youtube_url": "https://www.youtube.com/watch?v=AscTsguqJuw"
+  },
+  {
+    "number": 9,
+    "artist": "Joachim Witt",
+    "title": "Goldener Reiter",
+    "year": 1981,
+    "youtube_id": "wLme-EQY-bQ",
+    "youtube_url": "https://www.youtube.com/watch?v=wLme-EQY-bQ"
+  },
+  {
+    "number": 10,
+    "artist": "Spliff",
+    "title": "Carbonara",
+    "year": 1982,
+    "youtube_id": "5ONPa1r9sdY",
+    "youtube_url": "https://www.youtube.com/watch?v=5ONPa1r9sdY"
+  },
+  {
+    "number": 11,
+    "artist": "DÖF",
+    "title": "Codo",
+    "year": 1983,
+    "youtube_id": "5Rl_0eBQlog",
+    "youtube_url": "https://www.youtube.com/watch?v=5Rl_0eBQlog"
+  },
+  {
+    "number": 12,
+    "artist": "Extrabreit",
+    "title": "Polizisten",
+    "year": 1981,
+    "youtube_id": "HjNXoG3_53Y",
+    "youtube_url": "https://www.youtube.com/watch?v=HjNXoG3_53Y"
+  },
+  {
+    "number": 13,
+    "artist": "Rio Reiser",
+    "title": "König von Deutschland",
+    "year": 1986,
+    "youtube_id": "BzGHhaMUqSQ",
+    "youtube_url": "https://www.youtube.com/watch?v=BzGHhaMUqSQ"
+  },
+  {
+    "number": 14,
+    "artist": "Nena",
+    "title": "Nur Geträumt",
+    "year": 1982,
+    "youtube_id": "HEGRwUuWn64",
+    "youtube_url": "https://www.youtube.com/watch?v=HEGRwUuWn64"
+  },
+  {
+    "number": 15,
+    "artist": "Ideal",
+    "title": "Eiszeit",
+    "year": 1981,
+    "youtube_id": "o0mbDO6S_lE",
+    "youtube_url": "https://www.youtube.com/watch?v=o0mbDO6S_lE"
+  },
+  {
+    "number": 16,
+    "artist": "Rheingold",
+    "title": "Dreiklangsdimensionen",
+    "year": 1980,
+    "youtube_id": "5QfMkWyLQyk",
+    "youtube_url": "https://www.youtube.com/watch?v=5QfMkWyLQyk"
+  },
+  {
+    "number": 17,
+    "artist": "Hubert Kah",
+    "title": "Sternenhimmel",
+    "year": 1982,
+    "youtube_id": "IluCZiiIUX4",
+    "youtube_url": "https://www.youtube.com/watch?v=IluCZiiIUX4"
+  },
+  {
+    "number": 18,
+    "artist": "Nena",
+    "title": "Leuchtturm",
+    "year": 1983,
+    "youtube_id": "JHD9vg6Cz1c",
+    "youtube_url": "https://www.youtube.com/watch?v=JHD9vg6Cz1c"
+  },
+  {
+    "number": 19,
+    "artist": "Nena",
+    "title": "99 Luftballons",
+    "year": 1983,
+    "youtube_id": "Fpu5a0Bl8eY",
+    "youtube_url": "https://www.youtube.com/watch?v=Fpu5a0Bl8eY"
+  },
+  {
+    "number": 20,
+    "artist": "Extrabreit",
+    "title": "Hurra, Hurra Die Schule Brennt",
+    "year": 1980,
+    "youtube_id": "KADRYcVP7KA",
+    "youtube_url": "https://www.youtube.com/watch?v=KADRYcVP7KA"
+  },
+  {
+    "number": 21,
+    "artist": "Spider Murphy Gang",
+    "title": "Skandal im Sperrbezirk",
+    "year": 1981,
+    "youtube_id": "5tYubjKbjVc",
+    "youtube_url": "https://www.youtube.com/watch?v=5tYubjKbjVc"
+  },
+  {
+    "number": 22,
+    "artist": "Kraftwerk",
+    "title": "Das Model",
+    "year": 1978,
+    "youtube_id": "91HBs6Wn5kk",
+    "youtube_url": "https://www.youtube.com/watch?v=91HBs6Wn5kk"
+  },
+  {
+    "number": 23,
+    "artist": "Ina Deter Band",
+    "title": "Neue Männer Braucht Das Land",
+    "year": 1982,
+    "youtube_id": "WUukC6o5bsk",
+    "youtube_url": "https://www.youtube.com/watch?v=WUukC6o5bsk"
+  },
+  {
+    "number": 24,
+    "artist": "Paso Doble",
+    "title": "Computerliebe (Die Module Spielen Verrückt)",
+    "year": 1984,
+    "youtube_id": "EeL4z8jPjn8",
+    "youtube_url": "https://www.youtube.com/watch?v=EeL4z8jPjn8"
+  },
+  {
+    "number": 25,
+    "artist": "Heinz Rudolf Kunze",
+    "title": "Dein Ist Mein Ganzes Herz",
+    "year": 1985,
+    "youtube_id": "elNdlfZCMeE",
+    "youtube_url": "https://www.youtube.com/watch?v=elNdlfZCMeE"
+  },
+  {
+    "number": 26,
+    "artist": "Geier Sturzflug",
+    "title": "Bruttosozialprodukt",
+    "year": 1983,
+    "youtube_id": "R_7T7-pa9NA",
+    "youtube_url": "https://www.youtube.com/watch?v=R_7T7-pa9NA"
+  },
+  {
+    "number": 27,
+    "artist": "Falco",
+    "title": "Rock Me Amadeus",
+    "year": 1985,
+    "youtube_id": "y-H895vrIU8",
+    "youtube_url": "https://www.youtube.com/watch?v=y-H895vrIU8"
+  },
+  {
+    "number": 28,
+    "artist": "Münchner Freiheit",
+    "title": "Ohne Dich (Schlaf Ich Heut Nacht Nicht Ein)",
+    "year": 1985,
+    "youtube_id": "0fUsuQUUotA",
+    "youtube_url": "https://www.youtube.com/watch?v=0fUsuQUUotA"
+  },
+  {
+    "number": 29,
+    "artist": "Spliff",
+    "title": "Déja Vu",
+    "year": 1982,
+    "youtube_id": "JZjAxW5Uv94",
+    "youtube_url": "https://www.youtube.com/watch?v=JZjAxW5Uv94"
+  },
+  {
+    "number": 30,
+    "artist": "Falco",
+    "title": "Jeanny (Patz 1) (?)",
+    "year": 1985,
+    "youtube_id": "Urw-iutHw5E",
+    "youtube_url": "https://www.youtube.com/watch?v=Urw-iutHw5E"
+  },
+  {
+    "number": 31,
+    "artist": "UKW",
+    "title": "Sommersprossen",
+    "year": 1982,
+    "youtube_id": "8bKJYsd1_cg",
+    "youtube_url": "https://www.youtube.com/watch?v=8bKJYsd1_cg"
+  },
+  {
+    "number": 32,
+    "artist": "Gänsehaut",
+    "title": "Karl Der Käfer",
+    "year": 1983,
+    "youtube_id": "HEFj0tqDUVE",
+    "youtube_url": "https://www.youtube.com/watch?v=HEFj0tqDUVE"
+  },
+  {
+    "number": 33,
+    "artist": "Markus",
+    "title": "Ich Will Spaß",
+    "year": 1982,
+    "youtube_id": "MvjqVxRljzo",
+    "youtube_url": "https://www.youtube.com/watch?v=MvjqVxRljzo"
+  },
+  {
+    "number": 34,
+    "artist": "United Balls",
+    "title": "Pogo In Togo",
+    "year": 1981,
+    "youtube_id": "XHRZsKnAtfY",
+    "youtube_url": "https://www.youtube.com/watch?v=XHRZsKnAtfY"
+  },
+  {
+    "number": 35,
+    "artist": "Steinwolke",
+    "title": "Katharine, Katharine",
+    "year": 1983,
+    "youtube_id": "K4TgPtG5KWU",
+    "youtube_url": "https://www.youtube.com/watch?v=K4TgPtG5KWU"
+  },
+  {
+    "number": 36,
+    "artist": "Die Ärzte",
+    "title": "Zu Spät",
+    "year": 1984,
+    "youtube_id": "ShPkW-JIlA4",
+    "youtube_url": "https://www.youtube.com/watch?v=ShPkW-JIlA4"
+  },
+  {
+    "number": 37,
+    "artist": "ZaZa",
+    "title": "Zauberstab",
+    "year": 1982,
+    "youtube_id": "LlJLrw0D9eE",
+    "youtube_url": "https://www.youtube.com/watch?v=LlJLrw0D9eE"
+  },
+  {
+    "number": 38,
+    "artist": "Markus",
+    "title": "Kleine Taschenlampe Brenn",
+    "year": 1982,
+    "youtube_id": "If0aUJXGDo0",
+    "youtube_url": "https://www.youtube.com/watch?v=If0aUJXGDo0"
+  },
+  {
+    "number": 39,
+    "artist": "Nena",
+    "title": "Irgendwie, Irgendwo, Irgendwann",
+    "year": 1984,
+    "youtube_id": "oMHLkcc9I9c",
+    "youtube_url": "https://www.youtube.com/watch?v=oMHLkcc9I9c"
+  },
+  {
+    "number": 40,
+    "artist": "Falco",
+    "title": "Vienna Calling",
+    "year": 1985,
+    "youtube_id": "MTlSjRMx5Ic",
+    "youtube_url": "https://www.youtube.com/watch?v=MTlSjRMx5Ic"
+  },
+  {
+    "number": 41,
+    "artist": "Extrabreit",
+    "title": "Flieger, Grüß Mir Die Sonne",
+    "year": 1980,
+    "youtube_id": "L-FiG10YykQ",
+    "youtube_url": "https://www.youtube.com/watch?v=L-FiG10YykQ"
+  },
+  {
+    "number": 42,
+    "artist": "Frl. Menke",
+    "title": "Hohe Berge",
+    "year": 1982,
+    "youtube_id": "VBu3qFl-RwE",
+    "youtube_url": "https://www.youtube.com/watch?v=VBu3qFl-RwE"
+  },
+  {
+    "number": 43,
+    "artist": "Spliff",
+    "title": "Das Blech",
+    "year": 1982,
+    "youtube_id": "GxsCCTENhDk",
+    "youtube_url": "https://www.youtube.com/watch?v=GxsCCTENhDk"
+  },
+  {
+    "number": 44,
+    "artist": "Klaus Lage Band",
+    "title": "1000 Und 1 Nacht (Zoom!)",
+    "year": 1984,
+    "youtube_id": "s-Sqe30hn4U",
+    "youtube_url": "https://www.youtube.com/watch?v=s-Sqe30hn4U"
+  },
+  {
+    "number": 45,
+    "artist": "Udo Lindenberg",
+    "title": "Sonderzug nach Pankow",
+    "year": 1983,
+    "youtube_id": "1oKKwuIZzr8",
+    "youtube_url": "https://www.youtube.com/watch?v=1oKKwuIZzr8"
+  },
+  {
+    "number": 46,
+    "artist": "Spider Murphy Gang",
+    "title": "Schickeria",
+    "year": 1981,
+    "youtube_id": "sKivaoGbdJE",
+    "youtube_url": "https://www.youtube.com/watch?v=sKivaoGbdJE"
+  },
+  {
+    "number": 47,
+    "artist": "K.I.Z.",
+    "title": "Die Sennerin vom Königsee",
+    "year": 1982,
+    "youtube_id": "TgFk9nOuOFU",
+    "youtube_url": "https://www.youtube.com/watch?v=TgFk9nOuOFU"
+  },
+  {
+    "number": 48,
+    "artist": "Ixi",
+    "title": "Der Knutschfleck",
+    "year": 1983,
+    "youtube_id": "U2byxlzYjAE",
+    "youtube_url": "https://www.youtube.com/watch?v=U2byxlzYjAE"
+  }
+]

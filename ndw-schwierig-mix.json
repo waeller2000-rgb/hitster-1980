@@ -1,0 +1,442 @@
+[
+  {
+    "number": 1,
+    "artist": "Ideal",
+    "title": "Berlin",
+    "year": 1980,
+    "youtube_id": "fpkOPh8ehMI",
+    "youtube_url": "https://www.youtube.com/watch?v=fpkOPh8ehMI"
+  },
+  {
+    "number": 2,
+    "artist": "Fehlfarben",
+    "title": "Paul Ist Tot",
+    "year": 1980,
+    "youtube_id": "hqMt5YxVlc8",
+    "youtube_url": "https://www.youtube.com/watch?v=hqMt5YxVlc8"
+  },
+  {
+    "number": 3,
+    "artist": "Trio",
+    "title": "Los Paul",
+    "year": 1981,
+    "youtube_id": "f1R_ERMQ6RM",
+    "youtube_url": "https://www.youtube.com/watch?v=f1R_ERMQ6RM"
+  },
+  {
+    "number": 4,
+    "artist": "Palais Schaumburg",
+    "title": "Wir Bauen Eine Neue Stadt",
+    "year": 1981,
+    "youtube_id": "cQOd6uSC4WU",
+    "youtube_url": "https://www.youtube.com/watch?v=cQOd6uSC4WU"
+  },
+  {
+    "number": 5,
+    "artist": "Foyer Des Arts",
+    "title": "Wissenswertes Über Erlangen",
+    "year": 1982,
+    "youtube_id": "IkVM1Jt55kQ",
+    "youtube_url": "https://www.youtube.com/watch?v=IkVM1Jt55kQ"
+  },
+  {
+    "number": 6,
+    "artist": "Malaria!",
+    "title": "Kaltes Klares Wasser",
+    "year": 1982,
+    "youtube_id": "YcUrkl7-k7M",
+    "youtube_url": "https://www.youtube.com/watch?v=YcUrkl7-k7M"
+  },
+  {
+    "number": 7,
+    "artist": "Abwärts",
+    "title": "Computerstaat",
+    "year": 1980,
+    "youtube_id": "d4Na1wNd900",
+    "youtube_url": "https://www.youtube.com/watch?v=d4Na1wNd900"
+  },
+  {
+    "number": 8,
+    "artist": "Foyer Des Arts",
+    "title": "Schimmliges Brot",
+    "year": 1985,
+    "youtube_id": "jpdInRPEhyo",
+    "youtube_url": "https://www.youtube.com/watch?v=jpdInRPEhyo"
+  },
+  {
+    "number": 9,
+    "artist": "Juckreiz",
+    "title": "FKK",
+    "year": 1983,
+    "youtube_id": "nFnCYBy0lP4",
+    "youtube_url": "https://www.youtube.com/watch?v=nFnCYBy0lP4"
+  },
+  {
+    "number": 10,
+    "artist": "Ideal",
+    "title": "Erschießen",
+    "year": 1981,
+    "youtube_id": "kt_BQWzskWs",
+    "youtube_url": "https://www.youtube.com/watch?v=kt_BQWzskWs"
+  },
+  {
+    "number": 11,
+    "artist": "Trio",
+    "title": "Anna - Lassmichrein Lassmichraus",
+    "year": 1982,
+    "youtube_id": "KUTaKtSjIhE",
+    "youtube_url": "https://www.youtube.com/watch?v=KUTaKtSjIhE"
+  },
+  {
+    "number": 12,
+    "artist": "Ideal",
+    "title": "Monotonie",
+    "year": 1981,
+    "youtube_id": "cTnYfv8HETk",
+    "youtube_url": "https://www.youtube.com/watch?v=cTnYfv8HETk"
+  },
+  {
+    "number": 13,
+    "artist": "Spliff",
+    "title": "Heut' Nacht",
+    "year": 1982,
+    "youtube_id": "VD4web2qJ-g",
+    "youtube_url": "https://www.youtube.com/watch?v=VD4web2qJ-g"
+  },
+  {
+    "number": 14,
+    "artist": "Nichts",
+    "title": "Tango 2000",
+    "year": 1982,
+    "youtube_id": "q2daJDB_6sk",
+    "youtube_url": "https://www.youtube.com/watch?v=q2daJDB_6sk"
+  },
+  {
+    "number": 15,
+    "artist": "Der Plan",
+    "title": "Da Vorne Steht 'Ne Ampel",
+    "year": 1980,
+    "youtube_id": "FrgvaeuoL24",
+    "youtube_url": "https://www.youtube.com/watch?v=FrgvaeuoL24"
+  },
+  {
+    "number": 16,
+    "artist": "Foyer Des Arts",
+    "title": "Eine Königin Mit Rädern Unten Dran",
+    "year": 1982,
+    "youtube_id": "xVLMBMxXlCA",
+    "youtube_url": "https://www.youtube.com/watch?v=xVLMBMxXlCA"
+  },
+  {
+    "number": 17,
+    "artist": "Liaisions Dangereuses",
+    "title": "Los Ninos Del Parque",
+    "year": 1981,
+    "youtube_id": "WuZlHOLMl1Q",
+    "youtube_url": "https://www.youtube.com/watch?v=WuZlHOLMl1Q"
+  },
+  {
+    "number": 18,
+    "artist": "DAF",
+    "title": "Kebabträume",
+    "year": 1980,
+    "youtube_id": "sm34lb4ygPg",
+    "youtube_url": "https://www.youtube.com/watch?v=sm34lb4ygPg"
+  },
+  {
+    "number": 19,
+    "artist": "Hans-A-Plast",
+    "title": "Spielfilm",
+    "year": 1981,
+    "youtube_id": "I9TJuSHzAfg",
+    "youtube_url": "https://www.youtube.com/watch?v=I9TJuSHzAfg"
+  },
+  {
+    "number": 20,
+    "artist": "Ideal",
+    "title": "Hundsgemein",
+    "year": 1980,
+    "youtube_id": "lznWzsfWUKk",
+    "youtube_url": "https://www.youtube.com/watch?v=lznWzsfWUKk"
+  },
+  {
+    "number": 21,
+    "artist": "Joachim Witt",
+    "title": "Tri Tra Trullala (Herbergsvater)",
+    "year": 1982,
+    "youtube_id": "rEYqCmudJ30",
+    "youtube_url": "https://www.youtube.com/watch?v=rEYqCmudJ30"
+  },
+  {
+    "number": 22,
+    "artist": "Pankow",
+    "title": "Werkstattsong",
+    "year": 1983,
+    "youtube_id": "r9k12KsMpbs",
+    "youtube_url": "https://www.youtube.com/watch?v=r9k12KsMpbs"
+  },
+  {
+    "number": 23,
+    "artist": "DAF",
+    "title": "Als Wär's Das Letzte Mal",
+    "year": 1981,
+    "youtube_id": "47WoZ4UdVXQ",
+    "youtube_url": "https://www.youtube.com/watch?v=47WoZ4UdVXQ"
+  },
+  {
+    "number": 24,
+    "artist": "Puhdys",
+    "title": "Jahreszeiten",
+    "year": 1982,
+    "youtube_id": "VJ3B5WYb-XY",
+    "youtube_url": "https://www.youtube.com/watch?v=VJ3B5WYb-XY"
+  },
+  {
+    "number": 25,
+    "artist": "S.Y.P.H.",
+    "title": "Zurück Zum Beton",
+    "year": 1980,
+    "youtube_id": "3BRnZZsNGho",
+    "youtube_url": "https://www.youtube.com/watch?v=3BRnZZsNGho"
+  },
+  {
+    "number": 26,
+    "artist": "Die Tödliche Doris",
+    "title": "Tanz Im Quadrat",
+    "year": 1981,
+    "youtube_id": "3-X19OeQe4Q",
+    "youtube_url": "https://www.youtube.com/watch?v=3-X19OeQe4Q"
+  },
+  {
+    "number": 27,
+    "artist": "Petra Zieger",
+    "title": "Schmusen Auf Dem Flur",
+    "year": 1982,
+    "youtube_id": "KatkGt80CDA",
+    "youtube_url": "https://www.youtube.com/watch?v=KatkGt80CDA"
+  },
+  {
+    "number": 28,
+    "artist": "Nichts",
+    "title": "Radio",
+    "year": 1981,
+    "youtube_id": "RPdztYiH7Ow",
+    "youtube_url": "https://www.youtube.com/watch?v=RPdztYiH7Ow"
+  },
+  {
+    "number": 29,
+    "artist": "Trio",
+    "title": "Sabine Sabine Sabine",
+    "year": 1981,
+    "youtube_id": "Svw7qCC5lRE",
+    "youtube_url": "https://www.youtube.com/watch?v=Svw7qCC5lRE"
+  },
+  {
+    "number": 30,
+    "artist": "DAF",
+    "title": "Verschwende Deine Jugend",
+    "year": 1981,
+    "youtube_id": "42lHxDFumek",
+    "youtube_url": "https://www.youtube.com/watch?v=42lHxDFumek"
+  },
+  {
+    "number": 31,
+    "artist": "Foyer Des Arts",
+    "title": "Hubschraubereinsatz",
+    "year": 1982,
+    "youtube_id": "JE-QiRdJ2_U",
+    "youtube_url": "https://www.youtube.com/watch?v=JE-QiRdJ2_U"
+  },
+  {
+    "number": 32,
+    "artist": "Trio",
+    "title": "Kummer",
+    "year": 1981,
+    "youtube_id": "2D-33EPQe2k",
+    "youtube_url": "https://www.youtube.com/watch?v=2D-33EPQe2k"
+  },
+  {
+    "number": 33,
+    "artist": "Interzone",
+    "title": "Armer Paul",
+    "year": 1982,
+    "youtube_id": "8cz4SSrORZE",
+    "youtube_url": "https://www.youtube.com/watch?v=8cz4SSrORZE"
+  },
+  {
+    "number": 34,
+    "artist": "Trio",
+    "title": "Ja Ja Ja (R1 Prod)",
+    "year": 1981,
+    "youtube_id": "lX_FLbrUTno",
+    "youtube_url": "https://www.youtube.com/watch?v=lX_FLbrUTno"
+  },
+  {
+    "number": 35,
+    "artist": "F.S.K.",
+    "title": "Was Kostet Die Welt",
+    "year": 1981,
+    "youtube_id": "6fPjpv8TVb4",
+    "youtube_url": "https://www.youtube.com/watch?v=6fPjpv8TVb4"
+  },
+  {
+    "number": 36,
+    "artist": "Die Krupps",
+    "title": "Wahre Arbeit, Wahrer Lohn",
+    "year": 1982,
+    "youtube_id": "mkV1ILpVV9w",
+    "youtube_url": "https://www.youtube.com/watch?v=mkV1ILpVV9w"
+  },
+  {
+    "number": 37,
+    "artist": "Bärchen Und Die Milchbubis",
+    "title": "Ich Will Nicht Älter Werden",
+    "year": 1981,
+    "youtube_id": "PsFl4UUCGnY",
+    "youtube_url": "https://www.youtube.com/watch?v=PsFl4UUCGnY"
+  },
+  {
+    "number": 38,
+    "artist": "Fehlfarben",
+    "title": "Militürk",
+    "year": 1980,
+    "youtube_id": "Vme45AaG1Ls",
+    "youtube_url": "https://www.youtube.com/watch?v=Vme45AaG1Ls"
+  },
+  {
+    "number": 39,
+    "artist": "DAF",
+    "title": "Der Räuber Und Der Prinz",
+    "year": 1981,
+    "youtube_id": "XfNLORw7r_M",
+    "youtube_url": "https://www.youtube.com/watch?v=XfNLORw7r_M"
+  },
+  {
+    "number": 40,
+    "artist": "Fehlfarben",
+    "title": "Gottseidank Nicht In England",
+    "year": 1980,
+    "youtube_id": "hI5b7Rmqqzg",
+    "youtube_url": "https://www.youtube.com/watch?v=hI5b7Rmqqzg"
+  },
+  {
+    "number": 41,
+    "artist": "Silly",
+    "title": "Heiße Würstchen",
+    "year": 1983,
+    "youtube_id": "mgPe0B1qON4",
+    "youtube_url": "https://www.youtube.com/watch?v=mgPe0B1qON4"
+  },
+  {
+    "number": 42,
+    "artist": "Nina Hagen",
+    "title": "Du Hast Den Farbfilm Vergessen",
+    "year": 1974,
+    "youtube_id": "R5LtP_8qKfg",
+    "youtube_url": "https://www.youtube.com/watch?v=R5LtP_8qKfg"
+  },
+  {
+    "number": 43,
+    "artist": "Falco",
+    "title": "Junge Römer",
+    "year": 1984,
+    "youtube_id": "DAPWGjMFW6Q",
+    "youtube_url": "https://www.youtube.com/watch?v=DAPWGjMFW6Q"
+  },
+  {
+    "number": 44,
+    "artist": "Falco",
+    "title": "Ganz Wien",
+    "year": 1982,
+    "youtube_id": "IW4UaJDABqA",
+    "youtube_url": "https://www.youtube.com/watch?v=IW4UaJDABqA"
+  },
+  {
+    "number": 45,
+    "artist": "Palais Schaumburg",
+    "title": "Telefon",
+    "year": 1981,
+    "youtube_id": "Ub4zXkH4z0U",
+    "youtube_url": "https://www.youtube.com/watch?v=Ub4zXkH4z0U"
+  },
+  {
+    "number": 46,
+    "artist": "Grauzone",
+    "title": "Film 2",
+    "year": 1981,
+    "youtube_id": "5VKgYc6J1Bw",
+    "youtube_url": "https://www.youtube.com/watch?v=5VKgYc6J1Bw"
+  },
+  {
+    "number": 47,
+    "artist": "Hans-A-Plast",
+    "title": "Für 'Ne Frau",
+    "year": 1979,
+    "youtube_id": "71fZXSOB4io",
+    "youtube_url": "https://www.youtube.com/watch?v=71fZXSOB4io"
+  },
+  {
+    "number": 48,
+    "artist": "Der KFC",
+    "title": "Wie Lange Noch",
+    "year": 1980,
+    "youtube_id": "MHD6a39OLw4",
+    "youtube_url": "https://www.youtube.com/watch?v=MHD6a39OLw4"
+  },
+  {
+    "number": 49,
+    "artist": "Nina Hagen Band",
+    "title": "TV-Glotzer (White Punks On Dope)",
+    "year": 1978,
+    "youtube_id": "PCwgJm74yRM",
+    "youtube_url": "https://www.youtube.com/watch?v=PCwgJm74yRM"
+  },
+  {
+    "number": 50,
+    "artist": "Fehlfarben",
+    "title": "Grauschleier",
+    "year": 1980,
+    "youtube_id": "btvq3F2llHw",
+    "youtube_url": "https://www.youtube.com/watch?v=btvq3F2llHw"
+  },
+  {
+    "number": 51,
+    "artist": "Hans-A-Plast",
+    "title": "Lederhosentyp",
+    "year": 1979,
+    "youtube_id": "lHql6RJHQM4",
+    "youtube_url": "https://www.youtube.com/watch?v=lHql6RJHQM4"
+  },
+  {
+    "number": 52,
+    "artist": "Trio",
+    "title": "Energie",
+    "year": 1981,
+    "youtube_id": "OHUhsm1Tgbo",
+    "youtube_url": "https://www.youtube.com/watch?v=OHUhsm1Tgbo"
+  },
+  {
+    "number": 53,
+    "artist": "Die Doraus & Die Marinas",
+    "title": "Die Welt Ist Schlecht",
+    "year": 1983,
+    "youtube_id": "YCH6H1gNtnA",
+    "youtube_url": "https://www.youtube.com/watch?v=YCH6H1gNtnA"
+  },
+  {
+    "number": 54,
+    "artist": "S.Y.P.H.",
+    "title": "Der Bauer Im Parkdeck",
+    "year": 1982,
+    "youtube_id": "_IGsZvgSx8k",
+    "youtube_url": "https://www.youtube.com/watch?v=_IGsZvgSx8k"
+  },
+  {
+    "number": 55,
+    "artist": "Grauzone",
+    "title": "Der Weg Zu Zweit",
+    "year": 1981,
+    "youtube_id": "W5SuC2PFk-A",
+    "youtube_url": "https://www.youtube.com/watch?v=W5SuC2PFk-A"
+  }
+]
