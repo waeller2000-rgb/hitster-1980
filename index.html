@@ -5,7 +5,15 @@
 <details id="solutionPanel"><summary>Lösung anzeigen</summary><p id="solutionText">Noch keine Karte gespielt.</p></details><details id="tipsPanel"><summary>Tipps</summary><p id="tipText"></p></details>
 <details id="videoPanel"><summary>Video anzeigen</summary><div id="player"></div></details>
 <details id="mixPanel"><summary>🎛️ Mix zusammenstellen</summary><p class="muted">Wähle selbst, wie viele Karten aus jeder Mix-Playlist gezogen werden sollen.</p><div id="mixRows"></div><p id="mixTotal">Gesamt: 0 Karten</p><button id="createMix">Mix erstellen und auswählen</button><p id="mixMessage" role="status"></p></details>
-<details id="adminPanel"><summary>Adminbereich</summary><label><input type="checkbox" id="randomStart" checked> Zufällige Startsekunde (45–70)</label><br><label>Manuelle Startsekunde <input type="number" id="startSecond" min="0" value="0"></label><br><label>Spieldauer in Sekunden (0 = unbegrenzt) <input type="number" id="duration" min="0" max="600" value="15"></label></details>
+<details id="adminPanel"><summary>Adminbereich</summary><label><input type="checkbox" id="randomStart" checked> Zufällige Startsekunde (45–70)</label><br><label>Manuelle Startsekunde <input type="number" id="startSecond" min="0" value="0"></label><br><label>Spieldauer in Sekunden (0 = unbegrenzt) <input type="number" id="duration" min="0" max="600" value="15"></label>
+<hr><h3>🔎 Suche in allen Kartensets</h3>
+<p class="muted">Titel, Interpret und Jahr können einzeln oder kombiniert gesucht werden.</p>
+<label>Titel <input id="searchTitle" type="search" placeholder="Songtitel" style="max-width:180px"></label>
+<label>Interpret <input id="searchArtist" type="search" placeholder="Interpret" style="max-width:180px"></label>
+<label>Jahr <input id="searchYear" type="number" min="1900" max="2100" placeholder="Jahr"></label>
+<div><button id="searchBtn" type="button">Alle Kartensets durchsuchen</button></div>
+<p id="searchStatus" class="muted" role="status"></p><div id="searchResults"></div>
+</details>
 <script>
 const regular=[['Deutschland Schlagerparty','set-0007.json'],['Deutschland Summer Party','set-0012.json'],['Deutschland Guilty Pleasures','set-0015.json'],['Deutschland Bingo','set-0019.json'],['Deutschland Bayern 1 Expansion Pack','set-0025.json'],['Tik Tok 100','tiktok-100.json'],['Antonias Liste','antonias-liste.json'],['Holgers Hits','holgers-hits.json'],['Original Hitster Basic','original-hitster-basic.json']];
 const mixSources=[['NDW Einfach','ndw-einfach-mix.json'],['NDW Schwierig','ndw-schwierig-mix.json'],['1980er Platz 1-20','1980er-platz-1-20-mix.json'],['1980er Platz 21-60','1980er-platz-21-60-mix.json']];
