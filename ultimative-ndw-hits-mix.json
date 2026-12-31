@@ -1,0 +1,702 @@
+[
+  {
+    "number": 1,
+    "artist": "Nena",
+    "title": "99 Luftballons",
+    "year": 1983,
+    "youtube_id": "Fpu5a0Bl8eY"
+  },
+  {
+    "number": 2,
+    "artist": "Trio",
+    "title": "Da Da Da ich lieb dich nicht du liebst mich nicht aha aha aha",
+    "year": 1982,
+    "youtube_id": "RCdNmkjd6qg"
+  },
+  {
+    "number": 3,
+    "artist": "Peter Schilling",
+    "title": "Major Tom (völlig losgelöst)",
+    "year": 1983,
+    "youtube_id": "KQRaj1vcnrs"
+  },
+  {
+    "number": 4,
+    "artist": "Falco",
+    "title": "Der Kommissar",
+    "year": 1981,
+    "youtube_id": "8-bgiiTxhzM"
+  },
+  {
+    "number": 5,
+    "artist": "Spider Murphy Gang",
+    "title": "Skandal im Sperrbezirk",
+    "year": 1981,
+    "youtube_id": "oESfa8jt0p8"
+  },
+  {
+    "number": 6,
+    "artist": "Joachim Witt",
+    "title": "Goldener Reiter",
+    "year": 1981,
+    "youtube_id": "4AxBgJ6wOAA"
+  },
+  {
+    "number": 7,
+    "artist": "Hubert Kah",
+    "title": "Sternenhimmel",
+    "year": 1982,
+    "youtube_id": "Krr2nWif65Q"
+  },
+  {
+    "number": 8,
+    "artist": "Markus",
+    "title": "Ich will Spaß",
+    "year": 1982,
+    "youtube_id": "UW7lB7p0Eow"
+  },
+  {
+    "number": 9,
+    "artist": "Markus & Nena",
+    "title": "Kleine Taschenlampe brenn'",
+    "year": 1982,
+    "youtube_id": "LqsHC6o8p-g"
+  },
+  {
+    "number": 10,
+    "artist": "DÖF",
+    "title": "Codo ... düse im Sauseschritt",
+    "year": 1983,
+    "youtube_id": "XzQ68MekYcc"
+  },
+  {
+    "number": 11,
+    "artist": "Nena",
+    "title": "Nur geträumt",
+    "year": 1982,
+    "youtube_id": "DGjZaiOPnAA"
+  },
+  {
+    "number": 12,
+    "artist": "Nena",
+    "title": "Leuchtturm",
+    "year": 1983,
+    "youtube_id": "dILoarLEcTw"
+  },
+  {
+    "number": 13,
+    "artist": "Nena",
+    "title": "Irgendwie, irgendwo, irgendwann",
+    "year": 1984,
+    "youtube_id": "oMHLkcc9I9c"
+  },
+  {
+    "number": 14,
+    "artist": "Geier Sturzflug",
+    "title": "Bruttosozialprodukt",
+    "year": 1983,
+    "youtube_id": "7Df3vRcoA50"
+  },
+  {
+    "number": 15,
+    "artist": "Extrabreit",
+    "title": "Hurra, hurra, die Schule brennt",
+    "year": 1980,
+    "youtube_id": "Ibuw9NphX5M"
+  },
+  {
+    "number": 16,
+    "artist": "Gottlieb Wendehals",
+    "title": "Polonäse Blankenese",
+    "year": 1981,
+    "youtube_id": "M5BwXDfMvFI"
+  },
+  {
+    "number": 17,
+    "artist": "Grauzone",
+    "title": "Eisbär",
+    "year": 1980,
+    "youtube_id": "bIIGKV27FaY"
+  },
+  {
+    "number": 18,
+    "artist": "Andreas Dorau & Die Marinas",
+    "title": "Fred vom Jupiter",
+    "year": 1981,
+    "youtube_id": "fS4NPhnfVSM"
+  },
+  {
+    "number": 19,
+    "artist": "UKW",
+    "title": "Sommersprossen",
+    "year": 1982,
+    "youtube_id": "iJhz7NjApzY"
+  },
+  {
+    "number": 20,
+    "artist": "Spider Murphy Gang",
+    "title": "Ich schau dich an",
+    "year": 1982,
+    "youtube_id": "njRIlxCknz8"
+  },
+  {
+    "number": 21,
+    "artist": "Spider Murphy Gang",
+    "title": "Schickeria",
+    "year": 1981,
+    "youtube_id": "ez5zjxJmQtw"
+  },
+  {
+    "number": 22,
+    "artist": "Hubert Kah",
+    "title": "Rosemarie",
+    "year": 1982,
+    "youtube_id": "eoxN2UUA5ZI"
+  },
+  {
+    "number": 23,
+    "artist": "Hubert Kah",
+    "title": "Einmal nur mit Erika (... dieser Welt entflieh'n)",
+    "year": 1983,
+    "youtube_id": "bhd21MwBOdk"
+  },
+  {
+    "number": 24,
+    "artist": "Ixi",
+    "title": "Der Knutschfleck",
+    "year": 1983,
+    "youtube_id": "BfDGc6k94so"
+  },
+  {
+    "number": 25,
+    "artist": "UKW",
+    "title": "Ich will",
+    "year": 1982,
+    "youtube_id": "5FoW-Q-31TI"
+  },
+  {
+    "number": 26,
+    "artist": "Nena",
+    "title": "Rette mich",
+    "year": 1984,
+    "youtube_id": "OKhsJ_tywQs"
+  },
+  {
+    "number": 27,
+    "artist": "Nena",
+    "title": "Fragezeichen",
+    "year": 1983,
+    "youtube_id": "cvUuyGgvBaI"
+  },
+  {
+    "number": 28,
+    "artist": "Peter Schilling",
+    "title": "Die Wüste lebt",
+    "year": 1983,
+    "youtube_id": "ykEjUWrVxTQ"
+  },
+  {
+    "number": 29,
+    "artist": "Peter Schilling",
+    "title": "Terra Titanic",
+    "year": 1984,
+    "youtube_id": "m212MgaibXY"
+  },
+  {
+    "number": 30,
+    "artist": "Trio",
+    "title": "Anna – Lassmichrein lassmichraus",
+    "year": 1982,
+    "youtube_id": "eq2Ru8SjBcg"
+  },
+  {
+    "number": 31,
+    "artist": "Trio",
+    "title": "Bum Bum",
+    "year": 1983,
+    "youtube_id": "Ulk80QI4EIo"
+  },
+  {
+    "number": 32,
+    "artist": "Trio",
+    "title": "Herz ist Trumpf (Dann rufst du an ...)",
+    "year": 1983,
+    "youtube_id": "oSqdiyg4iAU"
+  },
+  {
+    "number": 33,
+    "artist": "Trio",
+    "title": "Turaluraluralu – Ich mach BuBu was machst du",
+    "year": 1983,
+    "youtube_id": "28PBfJn5xeg"
+  },
+  {
+    "number": 34,
+    "artist": "Geier Sturzflug",
+    "title": "Besuchen Sie Europa (solange es noch steht)",
+    "year": 1983,
+    "youtube_id": "yx5xhlwUxxA"
+  },
+  {
+    "number": 35,
+    "artist": "Geier Sturzflug",
+    "title": "Pure Lust am Leben",
+    "year": 1984,
+    "youtube_id": "USacb5lIVG8"
+  },
+  {
+    "number": 36,
+    "artist": "Extrabreit",
+    "title": "Flieger, grüß mir die Sonne",
+    "year": 1981,
+    "youtube_id": "7e61KF2eH3g"
+  },
+  {
+    "number": 37,
+    "artist": "Nino de Angelo",
+    "title": "Jenseits von Eden",
+    "year": 1983,
+    "youtube_id": "zsMQdQNlwfk"
+  },
+  {
+    "number": 38,
+    "artist": "BAP",
+    "title": "Verdamp lang her",
+    "year": 1981,
+    "youtube_id": "JTO77kruFt0"
+  },
+  {
+    "number": 39,
+    "artist": "Schrott nach 8",
+    "title": "Zuppa Romana",
+    "year": 1983,
+    "youtube_id": "ZmZjTwcQU8I"
+  },
+  {
+    "number": 40,
+    "artist": "Fehlfarben",
+    "title": "Ein Jahr (Es geht voran)",
+    "year": 1980,
+    "youtube_id": "Kvek60dvq50"
+  },
+  {
+    "number": 41,
+    "artist": "Deutsch Amerikanische Freundschaft (DAF)",
+    "title": "Der Mussolini",
+    "year": 1981,
+    "youtube_id": "eYcUGO-ISXQ"
+  },
+  {
+    "number": 42,
+    "artist": "Ina Deter Band",
+    "title": "Neue Männer braucht das Land",
+    "year": 1983,
+    "youtube_id": "GK51vq95j1s"
+  },
+  {
+    "number": 43,
+    "artist": "Münchener Freiheit",
+    "title": "Ohne dich (schlaf' ich heut Nacht nicht ein)",
+    "year": 1985,
+    "youtube_id": "SkGlB3ethO8"
+  },
+  {
+    "number": 44,
+    "artist": "Ideal",
+    "title": "Blaue Augen",
+    "year": 1980,
+    "youtube_id": "zbaTJDnDRuY"
+  },
+  {
+    "number": 45,
+    "artist": "Ideal",
+    "title": "Keine Heimat",
+    "year": 1982,
+    "youtube_id": "o5JCjUSLp_U"
+  },
+  {
+    "number": 46,
+    "artist": "Ideal",
+    "title": "Eiszeit",
+    "year": 1981,
+    "youtube_id": "C2KZjho2voY"
+  },
+  {
+    "number": 47,
+    "artist": "Ideal",
+    "title": "Monotonie",
+    "year": 1981,
+    "youtube_id": "MRrreEyMx0c"
+  },
+  {
+    "number": 48,
+    "artist": "Frl. Menke",
+    "title": "Hohe Berge",
+    "year": 1982,
+    "youtube_id": "7Ae-IsVhSp0"
+  },
+  {
+    "number": 49,
+    "artist": "Frl. Menke",
+    "title": "Tretboot in Seenot",
+    "year": 1982,
+    "youtube_id": "RAsaTHEcnEA"
+  },
+  {
+    "number": 50,
+    "artist": "Gänsehaut",
+    "title": "Karl der Käfer",
+    "year": 1983,
+    "youtube_id": "SLErVV1TxUI"
+  },
+  {
+    "number": 51,
+    "artist": "Paso Doble",
+    "title": "Computerliebe",
+    "year": 1985,
+    "youtube_id": "7NnSpff_VqA"
+  },
+  {
+    "number": 52,
+    "artist": "BAP",
+    "title": "Kristalnaach",
+    "year": 1982,
+    "youtube_id": "kK5O1rL0NwE"
+  },
+  {
+    "number": 53,
+    "artist": "Die Toten Hosen",
+    "title": "Eisgekühlter Bommerlunder",
+    "year": 1983,
+    "youtube_id": "t03Nh0hyBY4"
+  },
+  {
+    "number": 54,
+    "artist": "Purple Schulz",
+    "title": "Sehnsucht",
+    "year": 1984,
+    "youtube_id": "NSRrAYeh5OU"
+  },
+  {
+    "number": 55,
+    "artist": "Purple Schulz",
+    "title": "Verliebte Jungs",
+    "year": 1985,
+    "youtube_id": "sp_TaTu0A_A"
+  },
+  {
+    "number": 56,
+    "artist": "Klaus Lage Band",
+    "title": "1000 und 1 Nacht (Zoom!)",
+    "year": 1984,
+    "youtube_id": "Ug3HFmW8AVA"
+  },
+  {
+    "number": 57,
+    "artist": "Klaus Lage Band",
+    "title": "Monopoli",
+    "year": 1984,
+    "youtube_id": "INCG7zTJsog"
+  },
+  {
+    "number": 58,
+    "artist": "Klaus Lage Band",
+    "title": "Faust auf Faust",
+    "year": 1985,
+    "youtube_id": "8X4xIlllBPk"
+  },
+  {
+    "number": 59,
+    "artist": "S.T.S.",
+    "title": "Fürstenfeld",
+    "year": 1984,
+    "youtube_id": "FpRmP0XUVcA"
+  },
+  {
+    "number": 60,
+    "artist": "Clown  & Helden",
+    "title": "Ich liebe dich",
+    "year": 1986,
+    "youtube_id": "9BYyZHdCQ5U"
+  },
+  {
+    "number": 61,
+    "artist": "Münchener Freiheit",
+    "title": "Tausenmal du",
+    "year": 1986,
+    "youtube_id": "zF5XQmy2aII"
+  },
+  {
+    "number": 62,
+    "artist": "Geier Sturzflug",
+    "title": "Eins kann mir keiner nehmen",
+    "year": 1983,
+    "youtube_id": "USacb5lIVG8"
+  },
+  {
+    "number": 63,
+    "artist": "Hubert Kah",
+    "title": "Engel 07",
+    "year": 1984,
+    "youtube_id": "DBzoAQd1ma8"
+  },
+  {
+    "number": 64,
+    "artist": "Rainhard Fendrich",
+    "title": "Oben ohne",
+    "year": 1982,
+    "youtube_id": "K8EEvjrjnp0"
+  },
+  {
+    "number": 65,
+    "artist": "Falco",
+    "title": "Junge Roemer",
+    "year": 1984,
+    "youtube_id": "DAPWGjMFW6Q"
+  },
+  {
+    "number": 66,
+    "artist": "Falco",
+    "title": "Maschine brennt",
+    "year": 1982,
+    "youtube_id": "6RhQKkIAR64"
+  },
+  {
+    "number": 67,
+    "artist": "Falco",
+    "title": "Auf der Flucht",
+    "year": 1982,
+    "youtube_id": "heJ_SIND-cQ"
+  },
+  {
+    "number": 68,
+    "artist": "Falco",
+    "title": "Rock Me Amadeus",
+    "year": 1985,
+    "youtube_id": "y-H895vrIU8"
+  },
+  {
+    "number": 69,
+    "artist": "Falco",
+    "title": "Vienna Calling",
+    "year": 1985,
+    "youtube_id": "MTlSjRMx5Ic"
+  },
+  {
+    "number": 70,
+    "artist": "Falco",
+    "title": "Jeanny",
+    "year": 1985,
+    "youtube_id": "Urw-iutHw5E"
+  },
+  {
+    "number": 71,
+    "artist": "Joachim Witt",
+    "title": "Herbergsvater",
+    "year": 1981,
+    "youtube_id": "NuN65ICbxwk"
+  },
+  {
+    "number": 72,
+    "artist": "Spliff",
+    "title": "Das Blech",
+    "year": 1982,
+    "youtube_id": "auYFE82GSsg"
+  },
+  {
+    "number": 73,
+    "artist": "Erste Allgemeine Verunsicherung (EAV)",
+    "title": "Märchenprinz",
+    "year": 1985,
+    "youtube_id": "-aguFCFbnzE"
+  },
+  {
+    "number": 74,
+    "artist": "Erste Allgemeine Verunsicherung (EAV)",
+    "title": "Ba-Ba-Banküberfall",
+    "year": 1985,
+    "youtube_id": "rXUlmP5MvnE"
+  },
+  {
+    "number": 75,
+    "artist": "Spliff",
+    "title": "Carbonara",
+    "year": 1982,
+    "youtube_id": "A1cMbolFc-A"
+  },
+  {
+    "number": 76,
+    "artist": "Spliff",
+    "title": "Deja Vu",
+    "year": 1982,
+    "youtube_id": "ygxU9EzjCnY"
+  },
+  {
+    "number": 77,
+    "artist": "Felix de Luxe",
+    "title": "Taxi nach Paris",
+    "year": 1984,
+    "youtube_id": "A-pJ3-Ozwbo"
+  },
+  {
+    "number": 78,
+    "artist": "Foyer des Arts",
+    "title": "Wissenswertes über Erlangen",
+    "year": 1982,
+    "youtube_id": "Z4Ic1mzzAiI"
+  },
+  {
+    "number": 79,
+    "artist": "BAP",
+    "title": "Do kanns zaubre",
+    "year": 1982,
+    "youtube_id": "3jq1CRvqwIo"
+  },
+  {
+    "number": 80,
+    "artist": "Die Ärzte",
+    "title": "Zu spät",
+    "year": 1984,
+    "youtube_id": "X648-JAusbg"
+  },
+  {
+    "number": 81,
+    "artist": "Bots",
+    "title": "Sieben Tage lang",
+    "year": 1980,
+    "youtube_id": "FmhxxLgQs5o"
+  },
+  {
+    "number": 82,
+    "artist": "Spider Murphy Gang",
+    "title": "Pfüati Gott Elisabeth",
+    "year": 1984,
+    "youtube_id": "TscS1gg5-PM"
+  },
+  {
+    "number": 83,
+    "artist": "Heinz Rudolf Kunze",
+    "title": "Dein ist mein ganzes Herz",
+    "year": 1985,
+    "youtube_id": "UoOIZfIlUuQ"
+  },
+  {
+    "number": 84,
+    "artist": "Udo Lindenberg",
+    "title": "Sonderzug nach Pankow",
+    "year": 1983,
+    "youtube_id": "b-NSfmhiTBg"
+  },
+  {
+    "number": 85,
+    "artist": "Herbert Grönemeyer",
+    "title": "Männer",
+    "year": 1984,
+    "youtube_id": "_IZsxfo8ITw"
+  },
+  {
+    "number": 86,
+    "artist": "Herbert Grönemeyer",
+    "title": "Bochum",
+    "year": 1984,
+    "youtube_id": "Gtd9Bg9S85U"
+  },
+  {
+    "number": 87,
+    "artist": "Herbert Grönemeyer",
+    "title": "Flugzeuge im Bauch",
+    "year": 1985,
+    "youtube_id": "do4sP6uEliA"
+  },
+  {
+    "number": 88,
+    "artist": "Herbert Grönemeyer",
+    "title": "Alkohol",
+    "year": 1984,
+    "youtube_id": "0KO-EOD7tT8"
+  },
+  {
+    "number": 89,
+    "artist": "Rheingold",
+    "title": "Dreiklangsdimensionen",
+    "year": 1980,
+    "youtube_id": "MIqhXC0rvco"
+  },
+  {
+    "number": 90,
+    "artist": "Rodgau Monotones",
+    "title": "Die Hesse komme!",
+    "year": 1984,
+    "youtube_id": "F3uAGhWdrxo"
+  },
+  {
+    "number": 91,
+    "artist": "Stephan Remmler",
+    "title": "Vogel der Nacht",
+    "year": 1986,
+    "youtube_id": "x_0dnK5sAX8"
+  },
+  {
+    "number": 92,
+    "artist": "Rio Reiser",
+    "title": "König von Deutschland",
+    "year": 1986,
+    "youtube_id": "BzGHhaMUqSQ"
+  },
+  {
+    "number": 93,
+    "artist": "Karat",
+    "title": "Der blaue Planet",
+    "year": 1982,
+    "youtube_id": "FJp2JaskW7E"
+  },
+  {
+    "number": 94,
+    "artist": "Opus",
+    "title": "Live Is Life",
+    "year": 1984,
+    "youtube_id": "pATX-lV0VFk"
+  },
+  {
+    "number": 95,
+    "artist": "Rainhard Fendrich",
+    "title": "Es lebe der Sport",
+    "year": 1982,
+    "youtube_id": "lIOGZOlm3MI"
+  },
+  {
+    "number": 96,
+    "artist": "Spider Murphy Gang",
+    "title": "Wo bist du?",
+    "year": 1982,
+    "youtube_id": "v7kaZ1jbyAs"
+  },
+  {
+    "number": 97,
+    "artist": "Spider Murphy Gang",
+    "title": "Mir san a bayrische Band",
+    "year": 1983,
+    "youtube_id": "M08Knyg5kw8"
+  },
+  {
+    "number": 98,
+    "artist": "Steinwolke",
+    "title": "Katharine, Katharine",
+    "year": 1983,
+    "youtube_id": "6Nh-R9tSHO8"
+  },
+  {
+    "number": 99,
+    "artist": "ZaZa",
+    "title": "Zauberstab",
+    "year": 1982,
+    "youtube_id": "VmGaJ-6o3MI"
+  },
+  {
+    "number": 100,
+    "artist": "Kiz",
+    "title": "Die Sennerin vom Königsee",
+    "year": 1983,
+    "youtube_id": "CVdjrXLqJQs"
+  }
+]
