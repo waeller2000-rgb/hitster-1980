@@ -11,7 +11,7 @@
 <label>Titel <input id="searchTitle" type="search" placeholder="Songtitel" style="max-width:180px"></label>
 <label>Interpret <input id="searchArtist" type="search" placeholder="Interpret" style="max-width:180px"></label>
 <label>Jahr <input id="searchYear" type="number" min="1900" max="2100" placeholder="Jahr"></label>
-<div><button id="searchBtn" type="button">Alle Kartensets durchsuchen</button></div>
+<div><button id="searchBtn" type="button">Alle Kartensets durchsuchen</button><button id="useSearchSet" type="button" disabled>▶ Treffer als Kartenset spielen</button></div>
 <p id="searchStatus" class="muted" role="status"></p><div id="searchResults"></div>
 </details>
 <script>
@@ -51,7 +51,7 @@ $('createMix').onclick=()=>{const chosen=[];for(const input of $('mixRows').quer
   const foldSearch=v=>String(v??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de').replace(/ß/g,'ss').trim();
   async function searchAll(){
     const title=foldSearch($('searchTitle').value),artist=foldSearch($('searchArtist').value),year=$('searchYear').value.trim();
-    const resultBox=$('searchResults');resultBox.replaceChildren();
+    const resultBox=$('searchResults');resultBox.replaceChildren();$('useSearchSet').disabled=true;cache.delete('__search');
     if(!title&&!artist&&!year){$('searchStatus').textContent='Bitte mindestens ein Suchfeld ausfüllen.';return}
     $('searchStatus').textContent='Kartensets werden durchsucht …';
     const sources=[...regular,...mixSources];if(cache.get('__mix')?.length)sources.push(['Mein Mix','__mix']);
@@ -64,14 +64,15 @@ $('createMix').onclick=()=>{const chosen=[];for(const input of $('mixRows').quer
           found.push({label,path,card});}
       }catch(e){failures.push(label)}}));
     found.sort((a,b)=>a.card.artist.localeCompare(b.card.artist,'de')||a.card.title.localeCompare(b.card.title,'de'));
+      const searchCards=found.map((hit,i)=>({...hit.card,number:i+1}));cache.set('__search',searchCards);played.set('__search',new Set());$('useSearchSet').disabled=!searchCards.length;
     $('searchStatus').textContent=found.length+' Treffer'+(failures.length?' · Nicht geladen: '+failures.join(', '):'');
-    for(const hit of found){const row=document.createElement('div');row.className='mixrow';
+    for(const [resultIndex,hit] of found.entries()){const row=document.createElement('div');row.className='mixrow';
       const text=document.createElement('span');text.textContent=hit.card.artist+' – '+hit.card.title+' ('+(hit.card.year||'?')+') · '+hit.label+' · Nr. '+hit.card.number;
       const btn=document.createElement('button');btn.textContent='▶ Abspielen';btn.type='button';
-      btn.onclick=async()=>{cache.set('__search',[{...hit.card,number:1}]);played.set('__search',new Set());$('setSelect').value='__search';await selectSet();play(cache.get('__search')[0]);$('adminPanel').open=false;window.scrollTo({top:0,behavior:'smooth'})};
+      btn.onclick=async()=>{$('setSelect').value='__search';await selectSet();play(cache.get('__search')[resultIndex]);$('adminPanel').open=false;window.scrollTo({top:0,behavior:'smooth'})};
       row.append(text,btn);resultBox.append(row)}
   }
-  $('tipLength').addEventListener('change',showTips);$('searchBtn').onclick=searchAll;
+  $('tipLength').addEventListener('change',showTips);$('searchBtn').onclick=searchAll;$('useSearchSet').onclick=async()=>{if(!cache.get('__search')?.length)return;$('setSelect').value='__search';await selectSet();$('adminPanel').open=false;window.scrollTo({top:0,behavior:'smooth'});};
   for(const id of ['searchTitle','searchArtist','searchYear'])$(id).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();searchAll()}});
 renderOptions();selectSet();initMix();loadYouTubeAPI();
 </script></body></html>
