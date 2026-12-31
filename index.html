@@ -63,10 +63,18 @@ $('createMix').onclick=()=>{const chosen=[];for(const input of $('mixRows').quer
           if(year&&String(card.year)!==year)continue;
           found.push({label,path,card});}
       }catch(e){failures.push(label)}}));
-    found.sort((a,b)=>a.card.artist.localeCompare(b.card.artist,'de')||a.card.title.localeCompare(b.card.title,'de'));
-      const searchCards=found.map((hit,i)=>({...hit.card,number:i+1}));cache.set('__search',searchCards);played.set('__search',new Set());$('useSearchSet').disabled=!searchCards.length;
-    $('searchStatus').textContent=found.length+' Treffer'+(failures.length?' · Nicht geladen: '+failures.join(', '):'');
-    for(const [resultIndex,hit] of found.entries()){const row=document.createElement('div');row.className='mixrow';
+    // Gleicher Interpret und Titel in mehreren Kartensets: nur einen Treffer anzeigen.
+      const uniqueFound=[];const seenSongs=new Set(),seenVideos=new Set();
+      const songKey=v=>foldSearch(v).replace(/[^a-z0-9]/g,'');
+      for(const hit of found){const key=songKey(hit.card.artist)+'|'+songKey(hit.card.title);
+        const video=String(hit.card.youtube_id||'').trim();
+        if(seenSongs.has(key)||(video&&seenVideos.has(video)))continue;
+        seenSongs.add(key);if(video)seenVideos.add(video);uniqueFound.push(hit);
+      }
+      uniqueFound.sort((a,b)=>a.card.artist.localeCompare(b.card.artist,'de')||a.card.title.localeCompare(b.card.title,'de'));
+      const searchCards=uniqueFound.map((hit,i)=>({...hit.card,number:i+1}));cache.set('__search',searchCards);played.set('__search',new Set());$('useSearchSet').disabled=!searchCards.length;
+    $('searchStatus').textContent=uniqueFound.length+' eindeutige Treffer ('+(found.length-uniqueFound.length)+' Duplikate ausgeblendet)' +(failures.length?' · Nicht geladen: '+failures.join(', '):'');
+    for(const [resultIndex,hit] of uniqueFound.entries()){const row=document.createElement('div');row.className='mixrow';
       const text=document.createElement('span');text.textContent=hit.card.artist+' – '+hit.card.title+' ('+(hit.card.year||'?')+') · '+hit.label+' · Nr. '+hit.card.number;
       const btn=document.createElement('button');btn.textContent='▶ Abspielen';btn.type='button';
       btn.onclick=async()=>{$('setSelect').value='__search';await selectSet();play(cache.get('__search')[resultIndex]);$('adminPanel').open=false;window.scrollTo({top:0,behavior:'smooth'})};
