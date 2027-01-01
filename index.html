@@ -5,6 +5,10 @@
 <details id="solutionPanel"><summary>Lösung anzeigen</summary><p id="solutionText">Noch keine Karte gespielt.</p></details><details id="tipsPanel"><summary>Tipps</summary><p id="tipText"></p></details>
 <details id="videoPanel"><summary>Video anzeigen</summary><div id="player"></div></details>
 <details id="mixPanel"><summary>Mix zusammenstellen</summary><p class="muted">Wähle selbst, wie viele Karten aus jeder Mix-Playlist gezogen werden sollen.</p><div id="mixRows"></div><p id="mixTotal">Gesamt: 0 Karten</p><button id="createMix">Mix erstellen und auswählen</button><p id="mixMessage" role="status"></p></details>
+<details id="gamePanel"><summary>Spiel organisieren</summary>
+<div id="gameSetup"><label>Anzahl der Spieler (1–10) <input id="gamePlayers" type="number" min="1" max="10" value="2"></label><label>Anzahl der Runden (1–50) <input id="gameRounds" type="number" min="1" max="50" value="5"></label><div id="gameNames"></div><button id="gameStart" type="button">Spiel starten</button></div>
+<div id="gameActive" hidden><p id="gameTurn" style="font-weight:bold"></p><div id="gameScores"></div><div id="gameQuestion" hidden><h3>Lied erkannt?</h3><p class="muted">Wähle Lied, Interpret und/oder Jahr. Alles = 3 Punkte, Nein = 0 Punkte.</p><div id="gameChoices"><button type="button" data-score="title">Lied</button><button type="button" data-score="artist">Interpret</button><button type="button" data-score="year">Jahr</button><button type="button" data-score="all">Alles</button><button type="button" data-score="none">Nein</button></div><p id="gameChoiceStatus"></p><button id="gameAward" type="button">Punkte vergeben</button></div><button id="gameReveal" type="button" hidden>Lied erkannt?</button><button id="gameNext" type="button" hidden>Nächster Spieler</button><p id="gameResult"></p><button id="gameStop" type="button">Spiel beenden</button></div>
+</details>
 <details id="adminPanel"><summary>Adminbereich</summary><label><input type="checkbox" id="randomStart" checked> Zufällige Startsekunde (45–70)</label><br><label>Manuelle Startsekunde <input type="number" id="startSecond" min="0" value="0"></label><br><label>Spieldauer in Sekunden (0 = unbegrenzt) <input type="number" id="duration" min="0" max="600" value="15"></label>
 <label>Tipp-Länge für Titel und Interpret <select id="tipLength"><option value="1" selected>1 Buchstabe</option><option value="2">2 Buchstaben</option><option value="3">3 Buchstaben</option></select></label><br><hr><h3>🔎 Suche in allen Kartensets</h3>
 <p class="muted">Titel, Interpret und Jahr können einzeln oder kombiniert gesucht werden.</p>
@@ -22,9 +26,9 @@ function message(s){$('status').textContent=s}function secondsLeft(){return Math
 function normalize(a){if(!Array.isArray(a)){a=a.songs||a.cards||a.tracks||a.items||a.data||a.entries||a.set||Object.values(a).find(Array.isArray)}if(!Array.isArray(a))throw Error('Unbekanntes Kartenset-Format');return a.map((s,i)=>({number:Number(s.number??i+1),artist:s.artist??s.Artist??'',title:s.title??s.Title??'',year:Number(s.year??s.Year)||null,youtube_id:s.youtube_id||((s.youtube_url||s.URL||'').match(/[?&]v=([\w-]{11})/)||[])[1]||''})).filter(s=>s.youtube_id)}
 async function load(path){if(cache.has(path))return cache.get(path);const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error(path+' konnte nicht geladen werden ('+r.status+')');const a=normalize(await r.json());cache.set(path,a);return a}
 function showTips(){const t=$('tipText');if(!current){t.textContent='Noch keine Karte gespielt.';return}const decade=current.year?Math.floor(current.year/10)*10+'er':'unbekannt';t.textContent='Titel: '+(current.title.slice(0,Number($('tipLength').value)||1)||'?').toUpperCase()+' · Interpret: '+(current.artist.slice(0,Number($('tipLength').value)||1)||'?').toUpperCase()+' · Jahrzehnt: '+decade}function renderOptions(){const sel=$('setSelect');regular.forEach(([name,path])=>sel.add(new Option(name,path)));sel.add(new Option('Mein Mix','__mix'));sel.add(new Option('Suchergebnis','__search'));}
-async function selectSet(){stopLimit();manualPaused=false;pendingVideo=null;playToken++;if(player)player.pauseVideo();const key=$('setSelect').value;try{currentSet=(key==='__mix'||key==='__search')?(cache.get(key)||[]):await load(key);if(!currentSet.length)throw Error('Keine Karten im Kartenset');played.set(key,played.get(key)||new Set());$('setStatus').textContent=currentSet.length+' Karten verfügbar';$('cardNumber').value=currentSet[0].number;current=null;closeSolution();message('Kartenset ausgewählt.')}catch(e){currentSet=[];$('setStatus').textContent=e.message;message(e.message)}}
+async function selectSet(){if(game.active)stopGame();stopLimit();manualPaused=false;pendingVideo=null;playToken++;if(player)player.pauseVideo();const key=$('setSelect').value;try{currentSet=(key==='__mix'||key==='__search')?(cache.get(key)||[]):await load(key);if(!currentSet.length)throw Error('Keine Karten im Kartenset');played.set(key,played.get(key)||new Set());$('setStatus').textContent=currentSet.length+' Karten verfügbar';$('cardNumber').value=currentSet[0].number;current=null;closeSolution();message('Kartenset ausgewählt.')}catch(e){currentSet=[];$('setStatus').textContent=e.message;message(e.message)}}
 function stopLimit(){stopStatusTicker();if(stopTimer){clearTimeout(stopTimer);stopTimer=null}}
-function scheduleLimit(){stopLimit();if(fullSong||remainingMs<=0)return;timerStartedAt=Date.now();const token=playToken;stopTimer=setTimeout(()=>{if(token!==playToken||fullSong)return;remainingMs=0;stopTimer=null;stopStatusTicker();player.pauseVideo();message('Zeit abgelaufen. Mit „Zu Ende spielen“ fortsetzen.')},remainingMs)}
+function scheduleLimit(){stopLimit();if(fullSong||remainingMs<=0)return;timerStartedAt=Date.now();const token=playToken;stopTimer=setTimeout(()=>{if(token!==playToken||fullSong)return;remainingMs=0;stopTimer=null;stopStatusTicker();player.pauseVideo();message('Zeit abgelaufen. Mit „Zu Ende spielen“ fortsetzen.');gameSongFinished()},remainingMs)}
 function pauseLimit(){if(stopTimer){remainingMs=Math.max(0,remainingMs-(Date.now()-timerStartedAt));stopLimit()}}function ensurePlayer(){if(!apiReady){message('YouTube-API lädt …');return false}if(!player){player=new YT.Player('player',{height:'315',width:'560',videoId:'',playerVars:{playsinline:1,rel:0},events:{onReady:onPlayerReady,onStateChange:onState,onError:onPlayerError}})}return ready}
 function onPlayerReady(){ready=true;if(pendingVideo){const v=pendingVideo;pendingVideo=null;startVideo(v)}else message('YouTube-Player bereit.')}
 function onPlayerError(e){stopLimit();message('YouTube-Fehler '+e.data+' beim Abspielen.')}
@@ -32,7 +36,7 @@ function onState(e){
  const state=e.data;
  if(state===YT.PlayerState.BUFFERING){pauseLimit();stopStatusTicker();message('YouTube puffert … Spielzeit angehalten.');return}
  if(state===YT.PlayerState.PAUSED){pauseLimit();stopStatusTicker();return}
- if(state===YT.PlayerState.ENDED){pauseLimit();stopLimit();remainingMs=0;message('Wiedergabe beendet.');return}
+ if(state===YT.PlayerState.ENDED){pauseLimit();stopLimit();remainingMs=0;message('Wiedergabe beendet.');gameSongFinished();return}
  if(state===YT.PlayerState.PLAYING){
   if(manualPaused){pauseLimit();player.pauseVideo();return}
   if(!fullSong&&remainingMs>0&&!stopTimer)scheduleLimit();
@@ -82,28 +86,24 @@ $('createMix').onclick=()=>{const chosen=[];for(const input of $('mixRows').quer
   }
   $('tipLength').addEventListener('change',showTips);$('searchBtn').onclick=searchAll;$('useSearchSet').onclick=async()=>{if(!cache.get('__search')?.length)return;$('setSelect').value='__search';await selectSet();$('adminPanel').open=false;window.scrollTo({top:0,behavior:'smooth'});};
   for(const id of ['searchTitle','searchArtist','searchYear'])$(id).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();searchAll()}});
-  // Admin-Einstellungen bleiben beim Kartensetwechsel erhalten und werden lokal gespeichert.
-  function restoreAdminSettings(){
-    try{const saved=JSON.parse(localStorage.getItem('holkstar-admin-settings-v1')||'null');
-      if(!saved)return;
-      if(typeof saved.randomStart==='boolean')$('randomStart').checked=saved.randomStart;
-      if(Number.isInteger(saved.startSecond)&&saved.startSecond>=0)$('startSecond').value=saved.startSecond;
-      if(Number.isInteger(saved.duration)&&saved.duration>=0&&saved.duration<=600)$('duration').value=saved.duration;
-      if([1,2,3].includes(saved.tipLength))$('tipLength').value=String(saved.tipLength);
-    }catch(e){console.warn('Admin-Einstellungen konnten nicht geladen werden.',e)}
-  }
-  function saveAdminSettings(){
-    try{localStorage.setItem('holkstar-admin-settings-v1',JSON.stringify({
-      randomStart:$('randomStart').checked,
-      startSecond:Math.max(0,Math.floor(Number($('startSecond').value)||0)),
-      duration:Math.max(0,Math.min(600,Math.floor(Number($('duration').value)||0))),
-      tipLength:Number($('tipLength').value)||1
-    }))}catch(e){console.warn('Admin-Einstellungen konnten nicht gespeichert werden.',e)}
-  }
-  restoreAdminSettings();
-  for(const id of ['randomStart','startSecond','duration','tipLength']){
-    $(id).addEventListener('change',saveAdminSettings);
-    $(id).addEventListener('input',saveAdminSettings);
-  }
-  renderOptions();selectSet();initMix();loadYouTubeAPI();
+function restoreAdminSettings(){try{const v=JSON.parse(localStorage.getItem('holkstar-admin-settings-v1')||'null');if(!v)return;if(typeof v.randomStart==='boolean')$('randomStart').checked=v.randomStart;if(Number.isInteger(v.startSecond)&&v.startSecond>=0)$('startSecond').value=v.startSecond;if(Number.isInteger(v.duration)&&v.duration>=0&&v.duration<=600)$('duration').value=v.duration;if([1,2,3].includes(v.tipLength))$('tipLength').value=String(v.tipLength)}catch(e){}}
+function saveAdminSettings(){try{localStorage.setItem('holkstar-admin-settings-v1',JSON.stringify({randomStart:$('randomStart').checked,startSecond:Math.max(0,Math.floor(Number($('startSecond').value)||0)),duration:Math.max(0,Math.min(600,Math.floor(Number($('duration').value)||0))),tipLength:Number($('tipLength').value)||1}))}catch(e){}}
+restoreAdminSettings();for(const id of ['randomStart','startSecond','duration','tipLength']){ $(id).addEventListener('change',saveAdminSettings);$(id).addEventListener('input',saveAdminSettings)}
+
+const game={active:false,names:[],scores:[],rounds:0,turn:0,choices:new Set(),phase:'setup'};
+function makeGameNames(){if(game.active)return;const n=Number($('gamePlayers').value);const box=$('gameNames');const old=[...box.querySelectorAll('input')].map(x=>x.value);box.replaceChildren();if(!Number.isInteger(n)||n<1||n>10)return;for(let i=0;i<n;i++){const label=document.createElement('label');label.textContent='Spieler '+(i+1)+' ';const inp=document.createElement('input');inp.type='text';inp.maxLength=40;inp.style.maxWidth='180px';inp.value=old[i]||'Spieler '+(i+1);label.append(inp);box.append(label,document.createElement('br'))}}
+function drawScores(){const box=$('gameScores');box.replaceChildren();const title=document.createElement('strong');title.textContent='Punktestand: ';box.append(title);game.names.forEach((name,i)=>{const line=document.createElement('div');line.textContent=name+': '+game.scores[i]+' Punkte';box.append(line)})}
+function gameSongFinished(){if(!game.active||game.phase!=='playing')return;game.phase='question';$('gameQuestion').hidden=false;$('gameReveal').hidden=true;$('gameChoices').querySelectorAll('button').forEach(b=>b.style.outline='');game.choices.clear();$('gameChoiceStatus').textContent='Bitte Antwort auswählen.';}
+function playGameTurn(){if(!game.active)return;const n=game.names.length;const round=Math.floor(game.turn/n)+1;const idx=game.turn%n;game.phase='playing';$('gameQuestion').hidden=true;$('gameNext').hidden=true;$('gameResult').textContent='';$('gameTurn').textContent='Runde '+round+' von '+game.rounds+' · '+game.names[idx]+' ist dran';
+ const key=$('setSelect').value;let seen=played.get(key)||new Set();let available=currentSet.filter(c=>!seen.has(c.number));if(!available.length){seen.clear();played.set(key,seen);available=currentSet}if(!available.length){stopGame();message('Keine Karten verfügbar.');return}play(available[Math.floor(Math.random()*available.length)]);$('gameReveal').hidden=Number($('duration').value)!==0;}
+function stopGame(){game.active=false;game.phase='setup';$('gameSetup').hidden=false;$('gameActive').hidden=true;}
+$('gamePlayers').addEventListener('input',makeGameNames);
+$('gameStart').onclick=()=>{const n=Number($('gamePlayers').value),rounds=Number($('gameRounds').value);if(!Number.isInteger(n)||n<1||n>10||!Number.isInteger(rounds)||rounds<1||rounds>50){message('Spielerzahl 1–10 und Rundenzahl 1–50 eingeben.');return}if(!currentSet.length){message('Bitte zuerst ein Kartenset auswählen und laden.');return}game.names=[...$('gameNames').querySelectorAll('input')].map((x,i)=>x.value.trim()||'Spieler '+(i+1));if(game.names.length!==n){makeGameNames();message('Bitte Spielernamen prüfen.');return}game.scores=Array(n).fill(0);game.rounds=rounds;game.turn=0;game.active=true;$('gameSetup').hidden=true;$('gameActive').hidden=false;drawScores();playGameTurn();};
+$('gameReveal').onclick=()=>{if(game.active&&game.phase==='playing'){stopLimit();if(player)player.pauseVideo();gameSongFinished()}};
+$('gameChoices').onclick=e=>{const b=e.target.closest('button[data-score]');if(!b||game.phase!=='question')return;const k=b.dataset.score;if(k==='all')game.choices=new Set(['title','artist','year']);else if(k==='none')game.choices.clear();else{if(game.choices.has(k))game.choices.delete(k);else game.choices.add(k)}$('gameChoices').querySelectorAll('button').forEach(x=>{const v=x.dataset.score;x.style.outline=(game.choices.has(v)||(v==='all'&&game.choices.size===3)||(v==='none'&&game.choices.size===0))?'3px solid white':''});$('gameChoiceStatus').textContent=game.choices.size+' von 3 Punkten ausgewählt.'};
+$('gameAward').onclick=()=>{if(!game.active||game.phase!=='question')return;const idx=game.turn%game.names.length;const points=game.choices.size;game.scores[idx]+=points;drawScores();game.phase='awarded';$('gameQuestion').hidden=true;$('gameResult').textContent=game.names[idx]+' erhält '+points+' Punkte.';$('gameNext').hidden=false;$('gameNext').textContent=game.turn+1>=game.rounds*game.names.length?'Ergebnis anzeigen':'Nächster Spieler';};
+$('gameNext').onclick=()=>{if(!game.active||game.phase!=='awarded')return;game.turn++;if(game.turn>=game.rounds*game.names.length){game.phase='finished';$('gameNext').hidden=true;const high=Math.max(...game.scores);const winners=game.names.filter((_,i)=>game.scores[i]===high);$('gameTurn').textContent='Spiel beendet nach '+game.rounds+' Runden';$('gameResult').textContent=(winners.length===1?'Gewonnen hat ':'Gleichstand: ')+winners.join(', ')+' mit '+high+' Punkten!';return}playGameTurn()};
+$('gameStop').onclick=()=>{stopLimit();if(player)player.pauseVideo();stopGame()};
+makeGameNames();
+renderOptions();selectSet();initMix();loadYouTubeAPI();
 </script></body></html>
