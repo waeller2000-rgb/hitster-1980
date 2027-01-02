@@ -10,7 +10,7 @@
 <div id="gameActive" hidden><p id="gameTurn" style="font-weight:bold"></p><div id="gameScores"></div><div id="gameQuestion" hidden><h3>Lied erkannt?</h3><p class="muted">Wähle Lied, Interpret und/oder Jahr. Alles = 3 Punkte, Nein = 0 Punkte.</p><div id="gameChoices"><button type="button" data-score="title">Lied</button><button type="button" data-score="artist">Interpret</button><button type="button" data-score="year">Jahr</button><button type="button" data-score="all">Alles</button><button type="button" data-score="none">Nein</button></div><p id="gameChoiceStatus"></p><button id="gameAward" type="button">Punkte vergeben</button></div><button id="gameReveal" type="button" hidden>Lied erkannt?</button><button id="gameNext" type="button" hidden>Nächster Spieler</button><p id="gameResult"></p><button id="gameStop" type="button">Spiel beenden</button></div>
 </details>
 <details id="adminPanel"><summary>Adminbereich</summary><label><input type="checkbox" id="randomStart" checked> Zufällige Startsekunde (45–70)</label><br><label>Manuelle Startsekunde <input type="number" id="startSecond" min="0" value="0"></label><br><label>Spieldauer in Sekunden (0 = unbegrenzt) <input type="number" id="duration" min="0" max="600" value="15"></label>
-<label>Tipp-Länge für Titel und Interpret <select id="tipLength"><option value="1" selected>1 Buchstabe</option><option value="2">2 Buchstaben</option><option value="3">3 Buchstaben</option></select></label><br><hr><h3>Power-Modus</h3><label><input type="checkbox" id="powerEnabled"> Power-Modus einschalten</label><br><label>Anzahl der Lieder <input type="number" id="powerCount" min="1" step="1" value="10"></label><label><input type="checkbox" id="powerEndless"> Endlos</label><br><label><input type="checkbox" id="powerFullscreen"> YouTube im Vollbild anzeigen</label><p class="muted">Start über „Zufällige Karte“ oder „Karte abspielen“. Die Spieldauer muss größer als 0 sein.</p><hr><h3>🔎 Suche in allen Kartensets</h3>
+<label>Tipp-Länge für Titel und Interpret <select id="tipLength"><option value="1" selected>1 Buchstabe</option><option value="2">2 Buchstaben</option><option value="3">3 Buchstaben</option></select></label><br><hr><h3>Power-Modus</h3><label><input type="checkbox" id="powerEnabled"> Power-Modus einschalten</label><br><label>Anzahl der Lieder <input type="number" id="powerCount" min="1" step="1" value="10"></label><label><input type="checkbox" id="powerEndless"> Endlos</label><br><label><input type="checkbox" id="powerFullscreen"> YouTube im Vollbild anzeigen</label><p class="muted">Start über „Zufällige Karte“ oder „Karte abspielen“. Die Spieldauer muss größer als 0 sein.</p><hr><details id="historyPanel"><summary>Protokoll</summary><label>Anzahl der zuletzt abgespielten Lieder <input id="historyCount" type="number" min="1" max="10000" value="100"></label><p id="historyStatus" class="muted"></p><ol id="historyList"></ol></details><hr><h3>🔎 Suche in allen Kartensets</h3>
 <p class="muted">Titel, Interpret und Jahr können einzeln oder kombiniert gesucht werden.</p>
 <label>Titel <input id="searchTitle" type="search" placeholder="Songtitel" style="max-width:180px"></label>
 <label>Interpret <input id="searchArtist" type="search" placeholder="Interpret" style="max-width:180px"></label>
@@ -40,6 +40,7 @@ function onState(e){
  if(state===YT.PlayerState.PLAYING){
   if(manualPaused){pauseLimit();player.pauseVideo();return}
   if(!fullSong&&remainingMs>0&&!stopTimer)scheduleLimit();
+    recordPlaybackOnce();
   listeningStart();if(game.active&&game.phase==='playing')showGameQuestion();
   startStatusTicker();
  }
@@ -131,6 +132,16 @@ $('gameStop').onclick=()=>{stopLimit();if(player)player.pauseVideo();stopGame()}
   }
   $('powerStop').onclick=()=>{stopPower();stopLimit();manualPaused=true;if(player)player.pauseVideo();message('Power-Modus gestoppt.');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})};
   $('powerEndless').onchange=()=>{$('powerCount').disabled=$('powerEndless').checked};
+  const historyKey='holkstar-playback-history-v1',historyCountKey='holkstar-playback-history-count-v1';
+  let playbackHistory=[],loggedPlayToken=null;
+  try{const h=JSON.parse(localStorage.getItem(historyKey)||'[]');if(Array.isArray(h))playbackHistory=h.filter(x=>x&&typeof x.title==='string'&&typeof x.artist==='string').slice(0,10000)}catch(e){}
+  try{const n=Number(localStorage.getItem(historyCountKey));if(Number.isInteger(n)&&n>=1&&n<=10000)$('historyCount').value=n}catch(e){}
+  function historyLimit(){const n=Number($('historyCount').value);return Number.isInteger(n)&&n>=1&&n<=10000?n:100}
+  function renderHistory(){const list=$('historyList');list.replaceChildren();const entries=playbackHistory.slice(0,historyLimit());$('historyStatus').textContent=entries.length+' von '+playbackHistory.length+' gespeicherten Wiedergaben';for(const item of entries){const li=document.createElement('li');li.textContent=item.title+' – '+item.artist+' ('+(item.year||'Jahr unbekannt')+')';list.append(li)}}
+  function saveHistory(){try{localStorage.setItem(historyKey,JSON.stringify(playbackHistory))}catch(e){console.warn('Protokoll konnte nicht gespeichert werden.',e)}}
+  function recordPlaybackOnce(){if(!current||loggedPlayToken===playToken)return;loggedPlayToken=playToken;playbackHistory.unshift({title:String(current.title||''),artist:String(current.artist||''),year:current.year||null});playbackHistory.length=Math.min(playbackHistory.length,10000);saveHistory();renderHistory()}
+  $('historyCount').addEventListener('change',()=>{const n=historyLimit();$('historyCount').value=n;try{localStorage.setItem(historyCountKey,String(n))}catch(e){}renderHistory()});
+  renderHistory();
 makeGameNames();
 renderOptions();selectSet();initMix();loadYouTubeAPI();
 </script></body></html>
